@@ -1,0 +1,16 @@
+{
+  "total_raw": 270,
+  "dup_title": 116,
+  "no_date": 0,
+  "too_old": 102,
+  "gate1_fail": 8,
+  "gate2_fail": 15,
+  "passed": 29,
+  "gate2_samples": [
+    "Form 144 Archer-Daniels-Midland Company For: 28 November By Investing.com - Investing.com Nigeria",
+    "Form 4 Bunge Global SA: Mark N. Zenuk (Director) For: 24 November - Investing.com Canada",
+    "What time does Walmart open on Black Friday? - AL.com",
+    "Walmart, Amazon Face Surprising Shopping Shift - Yahoo Finance",
+    "Walmart won't resort to 'gimmicks' to get Black Friday shoppers in early - Business Insider"
+  ]
+}
