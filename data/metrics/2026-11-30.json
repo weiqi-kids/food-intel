@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-30",
+  "total_events": 37,
+  "by_company": {
+    "adm": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "tyson": {
+      "count": 5,
+      "sentiment_avg": 0.2
+    },
+    "uni_president": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "walmart": {
+      "count": 7,
+      "sentiment_avg": 0.0
+    },
+    "costco": {
+      "count": 9,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 24,
+      "sentiment_avg": 0.08
+    },
+    "food_safety": {
+      "count": 4,
+      "sentiment_avg": 0.12
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

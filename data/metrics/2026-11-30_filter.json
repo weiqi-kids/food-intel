@@ -1,0 +1,16 @@
+{
+  "total_raw": 266,
+  "dup_title": 102,
+  "no_date": 0,
+  "too_old": 96,
+  "gate1_fail": 11,
+  "gate2_fail": 15,
+  "passed": 42,
+  "gate2_samples": [
+    "Soybeans Pause After Friday's Surge as Archer-Daniels-Midland (NYSE:ADM) and Bunge (NYSE:BG) Eye Cru",
+    "Wheat Reverses Friday's Gain, Easing Costs for General Mills (NYSE:GIS) and Archer-Daniels-Midland (",
+    "Form 144 Archer-Daniels-Midland Company For: 28 November By Investing.com - Investing.com Nigeria",
+    "Amazon vs. Walmart: Where Would You Invest $1,000 Today? - The Motley Fool",
+    "Walmart, Amazon, and Target set holiday returns policies - TheStreet"
+  ]
+}
