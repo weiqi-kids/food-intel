@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:12:28.356720Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-02-003",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Scientific breakthrough could result in inexpensive Salmonella vaccine for chickens",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/scientific-breakthrough-could-result-in-inexpensive-salmonella-vaccine-for-chickens/"
+    },
+    {
+      "rank": 2,
+      "event_id": "adm-2026-12-02-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer Daniels Midland (NYSE:ADM) Stock: Insider Regina Jones Sells 1,429 Shares - MarketBeat",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVpVSm1Qc1Jjd3RWM0kzSFVLMUhqZ3UtWk0wVzdxb0ZaYjVyb0tTd2FqVXYtaF9xclJCWmpiZjlaeVFxdEdaWC1ROGtOZnhacWFkeUFFaWdfYjZhUGdTUTR6c2VMV21JNld2cGlJcWVHWWlaaWlfaUx1andjaVdHTUlvOERNODd0WWpYaTBkVGlZbjVSUzBWQ0xzTDhEMjF2SFdrYmFHelFqNk5xMlV2bE52dFh5cy1NOENqc2x3QUJxa29rVS1kalR5VktjZXpwOFpuRw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Indonesia moves to curb food inflation through regional cooperation - ANTARA News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_inflation",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOczExcGMxcnZZbHR4Q2hMZU5vTkt4YTF2T09LMXdwTUQ3bUFVNl9ndDFORmdNT0F2b19fa1V4eHlrMEZIUksxRUQyTkx4MDdXc1dhbkp1dS1iV1VvYTQ4eDlWRm55QVpzR29EMGFoZjRkUUtSOU05LTg3eGJGUnRuVnNJS0FISF92SE9oVE5oZGxkNTNkZDJIN3VYbXdDczF3YzJNLWRGUnTSAa4BQVVfeXFMUDFqWFpmcXkzeVhmOUR0Z1FidjFLbWpFeHBVaW1zdFlYZlM2b2RsTXE5QklrRUsxeTFVVURVd3pReUJoODZhUC1pMkJFSnV2S05zdkFzNkNWd2V0X3pNSktmYWt6OXFrTFBKRkhVX0gtTEZuU2xoYktfQnYzRTlxLVd6Q0Z1c0pyajJhUWRfRlR3cmpXeC0tREJNaE1LNHVYT0R5MlhGamt4UFZoWkdn?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Australia sees rise in foodborne infections and 265 outbreaks",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/australia-sees-rise-in-foodborne-infections-and-265-outbreaks/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-02-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "WHO picks Australian lab to help with pathogen surveillance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/who-picks-australian-lab-to-help-with-pathogen-surveillance/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.21,
+      "sentiment_7d_avg": null
+    },
+    "food_inflation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.38,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "adm",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      },
+      {
+        "id": "food_safety",
+        "count": 2
+      },
+      {
+        "id": "food_inflation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 263,
+    "dup_title": 94,
+    "too_old": 91,
+    "gate1_blocked": 8,
+    "gate2_blocked": 13,
+    "passed": 57,
+    "pass_rate": "33.7%",
+    "gate2_block_rate": "7.7%",
+    "gate2_samples": [
+      "Soybeans Pause After Friday's Surge as Archer-Daniels-Midland (NYSE:ADM) and Bunge (NYSE:BG) Eye Cru",
+      "Form 4 Bunge Global SA: Christopher Mahoney (Director) For: 25 November - Investing.com Canada",
+      "What's the Work-Life Balance Like at Mondelēz International 2026? - Built In",
+      "Amazon, Walmart, Target face a $1 trillion problem shoppers may pay for - TheStreet",
+      "Amazon and Walmart’s theft problem is actually yours - TheStreet"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為ADM相關動態：「Scientific breakthrough could result in inexpensive Salmo...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Scientific breakthrough could result in inexpensive Salmonella vaccine for ch...（食品安全、產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Archer Daniels Midland (NYSE:ADM) Stock: Insider Regina Jones Sells 1,429 Sha...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

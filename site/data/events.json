@@ -1,5 +1,976 @@
 [
   {
+    "id": "adm-2026-12-02-001",
+    "date": "2026-12-02",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Archer Daniels Midland (NYSE:ADM) Stock: Insider Regina Jones Sells 1,429 Shares - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVpVSm1Qc1Jjd3RWM0kzSFVLMUhqZ3UtWk0wVzdxb0ZaYjVyb0tTd2FqVXYtaF9xclJCWmpiZjlaeVFxdEdaWC1ROGtOZnhacWFkeUFFaWdfYjZhUGdTUTR6c2VMV21JNld2cGlJcW",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVpVSm1Qc1Jjd3RWM0kzSFVLMUhqZ3UtWk0wVzdxb0ZaYjVyb0tTd2FqVXYtaF9xclJCWmpiZjlaeVFxdEdaWC1ROGtOZnhacWFkeUFFaWdfYjZhUGdTUTR6c2VMV21JNld2cGlJcWVHWWlaaWlfaUx1andjaVdHTUlvOERNODd0WWpYaTBkVGlZbjVSUzBWQ0xzTDhEMjF2SFdrYmFHelFqNk5xMlV2bE52dFh5cy1NOENqc2x3QUJxa29rVS1kalR5VktjZXpwOFpuRw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-002",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "food_inflation",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Indonesia moves to curb food inflation through regional cooperation - ANTARA News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOczExcGMxcnZZbHR4Q2hMZU5vTkt4YTF2T09LMXdwTUQ3bUFVNl9ndDFORmdNT0F2b19fa1V4eHlrMEZIUksxRUQyTkx4MDdXc1dhbkp1dS1iV1VvYTQ4eDlWRm55QVpzR29EMGFoZj",
+    "sources": [
+      {
+        "name": "google_news_food_prices",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOczExcGMxcnZZbHR4Q2hMZU5vTkt4YTF2T09LMXdwTUQ3bUFVNl9ndDFORmdNT0F2b19fa1V4eHlrMEZIUksxRUQyTkx4MDdXc1dhbkp1dS1iV1VvYTQ4eDlWRm55QVpzR29EMGFoZjRkUUtSOU05LTg3eGJGUnRuVnNJS0FISF92SE9oVE5oZGxkNTNkZDJIN3VYbXdDczF3YzJNLWRGUnTSAa4BQVVfeXFMUDFqWFpmcXkzeVhmOUR0Z1FidjFLbWpFeHBVaW1zdFlYZlM2b2RsTXE5QklrRUsxeTFVVURVd3pReUJoODZhUC1pMkJFSnV2S05zdkFzNkNWd2V0X3pNSktmYWt6OXFrTFBKRkhVX0gtTEZuU2xoYktfQnYzRTlxLVd6Q0Z1c0pyajJhUWRfRlR3cmpXeC0tREJNaE1LNHVYT0R5MlhGamt4UFZoWkdn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-003",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "food_safety",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Scientific breakthrough could result in inexpensive Salmonella vaccine for chickens",
+    "summary": "<p>Poultry science researchers in Arkansas have developed a way to improve the effectiveness of animal vaccines against salmonella.</p><p>The scientific breakthrough could help reduce the incidence of",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/scientific-breakthrough-could-result-in-inexpensive-salmonella-vaccine-for-chickens/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-004",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Australia sees rise in foodborne infections and 265 outbreaks",
+    "summary": "<p>Australia has reported a year-on-year increase in reports of 12 diseases that may be transmitted by food.</p><p>There were 48,030 reports in 2020; 51,294 in 2021; and 55,284 in 2022. Reports of foo",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/australia-sees-rise-in-foodborne-infections-and-265-outbreaks/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-005",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "WHO picks Australian lab to help with pathogen surveillance",
+    "summary": "<p>The World Health Organization (WHO) has enlisted the help of an Australian lab to tackle foodborne infections.</p><p>The University of Melbourne&#x2019;s Microbiological Diagnostic Unit Public Heal",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/who-picks-australian-lab-to-help-with-pathogen-surveillance/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-006",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "food_safety",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Granola recalled because of undeclared peanuts",
+    "summary": "<p>Following a consumer complaint of an allergic reaction, KIND is recalling its Oats &amp; Honey with Toasted Coconut Granola because it may contain undeclared peanuts.&#xa0;</p><p>Individuals with a",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/granola-recalled-because-of-undeclared-peanuts/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-01-001",
+    "date": "2026-12-01",
+    "companies": [
+      "adm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "ADM turns to biotechnology to navigate protein supply risks - Supply Chain Dive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNcE5yRjdKV2c5dTMzcHBPQWtpSUxuY2ZDS2NDbHhtNkV3ZkVqOVpucENoN3dNclB6NlBrYnl6RWNwX29IbXF1Rk1Ec25INWc1RUVVZlBrN2U3cnlPbC1HNVppS3dOMHdxXzZCc01ibW",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcE5yRjdKV2c5dTMzcHBPQWtpSUxuY2ZDS2NDbHhtNkV3ZkVqOVpucENoN3dNclB6NlBrYnl6RWNwX29IbXF1Rk1Ec25INWc1RUVVZlBrN2U3cnlPbC1HNVppS3dOMHdxXzZCc01ibW81cmxSVWZjRXNJMjRSZXpxbVcyZGN5a3VkNmVFeDg0RDRrNGxrNmVDaDZGNGFwYkRPSElyU0FVUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-01-002",
+    "date": "2026-12-01",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Archer-Daniels-Midland Company (ADM) latest stock news and headlines - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFByNVVqeEVuNkpiWmNZajQ2TVk4YTB6U1hNZW9jZEtlUzJJbUhUZEhrUGdnbXRvVUo1SUdEOG0tanNUOW9SaW1qX1NtNFQ2NGt6VXdFRWpYQQ?oc=5\" target=\"_blank\">Archer-Da",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByNVVqeEVuNkpiWmNZajQ2TVk4YTB6U1hNZW9jZEtlUzJJbUhUZEhrUGdnbXRvVUo1SUdEOG0tanNUOW9SaW1qX1NtNFQ2NGt6VXdFRWpYQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-003",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What's behind Archer Daniels Midland's latest stock surge? - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUFEWjZfeUFiWVltR0JXdTU3RGl5Y1BRWkVXSUdPUl9vZXNOVFF1cjlDY0Y4RE5uRjhFdE9abjdkMktUak44dXk5UGtTRTR4VnVFZjdiNWw5cTRYWjV6d19LNk5OeXhnQU5YLUJQNV",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUFEWjZfeUFiWVltR0JXdTU3RGl5Y1BRWkVXSUdPUl9vZXNOVFF1cjlDY0Y4RE5uRjhFdE9abjdkMktUak44dXk5UGtTRTR4VnVFZjdiNWw5cTRYWjV6d19LNk5OeXhnQU5YLUJQNVJmTGVVOVFCWDNWZTQtbFNjcXNzRVJhMEhqcUU1U2ZoQldnM3BCQkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-01-004",
+    "date": "2026-12-01",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bunge global director buys $441,850 in company stock By Investing.com - Investing.com Nigeria",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWVyZERScGE0MW5JbWp6UXJ4WGlldFJoYVFlWGM2MXV1WnZIX3JfMFI5VGRxY0d0UWFaVDZNWDNyOWFsWjhJenRid25WZzBqZzJFV0Y4bmRVRmpHb0RBRTg0T1diUDJxM2NMckZ3aG",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWVyZERScGE0MW5JbWp6UXJ4WGlldFJoYVFlWGM2MXV1WnZIX3JfMFI5VGRxY0d0UWFaVDZNWDNyOWFsWjhJenRid25WZzBqZzJFV0Y4bmRVRmpHb0RBRTg0T1diUDJxM2NMckZ3aGlJbFNua2lsSnd4WFlfSlFVcFQzOVRkTnBOUERzZE9EQmVGMEtWWEpxai1QTHZZS2tmb25KTk5IbnQxQ2JaX0JMQw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-01-005",
+    "date": "2026-12-01",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "3 Stocks for Higher U.S. Sugar Tariffs Including Bunge Global - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDZnbWc2VVl2SklTUzZiSGFINW1OMURBMWJSNUFNcFZvdnpJT2gxTlJWMnA0bUNnSGM0dmNjdWNzN0dRaHlGVXJvMjNHNU03QzVtODFDUVAxNzEzV2lmang3SXJPOHdPRmx4Ml8yU0",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDZnbWc2VVl2SklTUzZiSGFINW1OMURBMWJSNUFNcFZvdnpJT2gxTlJWMnA0bUNnSGM0dmNjdWNzN0dRaHlGVXJvMjNHNU03QzVtODFDUVAxNzEzV2lmang3SXJPOHdPRmx4Ml8yU0YxT3UwRFRvbE1pdzJDeUt6Q0lMMmZuS21pLWhTTjZqTm52TlQxaF9jUw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-01-006",
+    "date": "2026-12-01",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Bunge: 3 Key Takeaways for Long-Term Investors - The Globe and Mail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVo0TTFac2l2bFhOVGtBMng5dndtTTlST1hSemY2M0VtSUZvNHI1cDQzZFdxMVJfT0JvZ2dCUC0wdVppNk5vYjliWVBMUko1QTVMMEt4WVI0S0VPNDkxQW1vaFF3Nm9ucHpZYVFsaz",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVo0TTFac2l2bFhOVGtBMng5dndtTTlST1hSemY2M0VtSUZvNHI1cDQzZFdxMVJfT0JvZ2dCUC0wdVppNk5vYjliWVBMUko1QTVMMEt4WVI0S0VPNDkxQW1vaFF3Nm9ucHpZYVFsazJRTFlfbzdXQ3hQb0FoS0NCZVR6RXFrcVZwdGozZjQtNENCaklqZnZ3XzQ1R3NTMDFDQlhBbXFGQTF6SENZaEJNcTVnZEhUbXc1MXFLWlNVLVJuWWRTaGhhZDhR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tyson-2026-12-01-007",
+    "date": "2026-12-01",
+    "companies": [
+      "tyson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Feeder Cattle Bounce From a Three-Week Low as JBS (NYSE:JBS) and Tyson Foods (NYSE:TSN) Track Corn and Imports - kalkine.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g5aFYzemtoZ2dZMTR1cVFkZFpDNmptZE1NVkMxTkdDWDdHU3VNOFBDWV9lRHZTeDBPMGlWODJVR1FpUHhpVWs4WVpic3dabUFJQ3p3anlMRlR2WjVZSlNkUlZuc3psRzBOYWx5dT",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3g5aFYzemtoZ2dZMTR1cVFkZFpDNmptZE1NVkMxTkdDWDdHU3VNOFBDWV9lRHZTeDBPMGlWODJVR1FpUHhpVWs4WVpic3dabUFJQ3p3anlMRlR2WjVZSlNkUlZuc3psRzBOYWx5dTdic3BoalVRNkc0UnFBaEVNTTVvX3dEeDFjYkNkX1pMeHB1azdXQWFmNTY5MFBVaVp1U2psR1UtcHZCUC1lYlVlVlU1QTkwLW1QaURoS3ZBVUt1cGFOem9vNWRuQ01uSVdMVGI4MQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tyson-2026-12-01-008",
+    "date": "2026-12-01",
+    "companies": [
+      "tyson"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Tyson takes steps to boost beef supply as production reset shows promise - Supply Chain Dive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXh2OXcyekNNR1lnX0VIOFUxbVpDMU51VWdqSy14UWxuU1p6Mi1UY1NtMVVtaVNRYzNGYjU1dk5kVHpteDBGcHU5cTdXaVROQVlzNV9wcEt6bzBsVUJNYlBjV3RuS2RSN1NhQzIwN3",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXh2OXcyekNNR1lnX0VIOFUxbVpDMU51VWdqSy14UWxuU1p6Mi1UY1NtMVVtaVNRYzNGYjU1dk5kVHpteDBGcHU5cTdXaVROQVlzNV9wcEt6bzBsVUJNYlBjV3RuS2RSN1NhQzIwN3BFbU1xeTY5eWZMMzRaS09UR2VjUEdRWGVCTGpFc3dTYTA5bDJsMkl3ZjlONHBkYnpvQjBKcGFRcjNMaUIzY0k5YlByaXMyb2VT?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tyson-2026-12-01-009",
+    "date": "2026-12-01",
+    "companies": [
+      "tyson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tyson plans to ramp up production at a major beef plant, after widespread meatpacking closures - Nebraska Public Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSG1tWVFkbHRYVk83V3ppclEtbWRGTVlnMkt4c2U1b1NDQ2swOWJOYnBMMnNLdlc1RDZ6eWUyM18xYUVFRFBHR2RocGZZeWFOc0wwZy05Nm51MWNLTzZfTEZkN0l6VXZtOFJ0bkRRcl",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSG1tWVFkbHRYVk83V3ppclEtbWRGTVlnMkt4c2U1b1NDQ2swOWJOYnBMMnNLdlc1RDZ6eWUyM18xYUVFRFBHR2RocGZZeWFOc0wwZy05Nm51MWNLTzZfTEZkN0l6VXZtOFJ0bkRRcl9EN0tnb2tVbjBkVHZucXZYQk9OU3NtQkwtMkxGYlY5aWJhNU5yOS1rQURvNjh3NEUwRkI0UHdtbl9vY1hhdHVhSnRvZ2pHVW9VX2xCNFU2aDdHcjFic0tZcnhINkRodklEbnJEU0VVNi1OWFRuWE4xWExR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "mondelez-2026-12-01-010",
+    "date": "2026-12-01",
+    "companies": [
+      "mondelez"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mondelēz International launches new packaging innovation for its Cadbury Dairy Milk Advent Calendar (90g) - Retail Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0xycjVGbjJGN1NEU255S05xenEwNXNXNHR1LW1ZMEN1YjJZZGxveFA3QTFHd2J4eGd1cEI2Y3J6ZFBjN052VE1NRmxJVHJ5QnA4UnVoWkFNV3pUenBJTzl3b2NPQ0syRUtualJtZ0",
+    "sources": [
+      {
+        "name": "mondelez",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb0xycjVGbjJGN1NEU255S05xenEwNXNXNHR1LW1ZMEN1YjJZZGxveFA3QTFHd2J4eGd1cEI2Y3J6ZFBjN052VE1NRmxJVHJ5QnA4UnVoWkFNV3pUenBJTzl3b2NPQ0syRUtualJtZ0xUWlA0WUM3ci1ya2hrYTI3WVRBU1FCeFd4bzFTdm1ZM0hoemJsM00zN2JQUC1xak81Wm00Y0UwekM2TFN5aHZNOGw4UmtYN1lBbFNiQ3JHR2hEbm9pa1hxOUx3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "uni_president-2026-12-01-011",
+    "date": "2026-12-01",
+    "companies": [
+      "uni_president"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Taiwan's High-Dividend ETFs Stage Comeback in 2026 as Uni-President Taiwan High Dividend Momentum (00939) Tops Yuanta Taiwan 50 (0050) with Nearly 60% Total Return - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9reDRUMHIzajQzNVFIQTFPS1R5bk4wRHR5czNBQ0NVal93c2JrTHY2anpHX25hU0RnTTF1X1VMRm5GamViN0R5LW1QUnpuVk1jYkk0N2VlVVBkZnlUQ1BaMTdQcFl1d0dJeDZKUV91cH",
+    "sources": [
+      {
+        "name": "uni_president",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9reDRUMHIzajQzNVFIQTFPS1R5bk4wRHR5czNBQ0NVal93c2JrTHY2anpHX25hU0RnTTF1X1VMRm5GamViN0R5LW1QUnpuVk1jYkk0N2VlVVBkZnlUQ1BaMTdQcFl1d0dJeDZKUV91cHRhQkprNmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-01-012",
+    "date": "2026-12-01",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Don't buy into latest Walmart gift card giveaway scam - Snopes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xS01KMzE1bFpQcUtXdjI5a2FNcWtyTXZTdEV2ekdMNzhyZjRKdV9hcEpTUGtDaUVKczhfT09xLUtrVEd3MUp6Z3BibjZVZG1lbFFqLUpES01OUWJxcDNTdk4yM2JVOGpR?oc=5\" tar",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xS01KMzE1bFpQcUtXdjI5a2FNcWtyTXZTdEV2ekdMNzhyZjRKdV9hcEpTUGtDaUVKczhfT09xLUtrVEd3MUp6Z3BibjZVZG1lbFFqLUpES01OUWJxcDNTdk4yM2JVOGpR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-01-013",
+    "date": "2026-12-01",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Walmart Will Add $48B in Sales This Year: How CEO John Furner Will Keep That Momentum Up - WWD",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDZGbnNCZEZzQmNWTXgyaHBsZENYQnlSREduUjlDWE5VRFJQWGdnaGdIMUtZcnZGaDFTU0VXOWhvU2hmekNIbHpHeUtMZnhvOW5BZE9Oa25OR2V1SzhRZXkxSEIySEUtRk5tWktwZU",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDZGbnNCZEZzQmNWTXgyaHBsZENYQnlSREduUjlDWE5VRFJQWGdnaGdIMUtZcnZGaDFTU0VXOWhvU2hmekNIbHpHeUtMZnhvOW5BZE9Oa25OR2V1SzhRZXkxSEIySEUtRk5tWktwZUJUc01mUG5obVNaUldWQWgwQ2ZUdFhuZk9FaS1JemZabkh0QUVianRfVzFJdnY5LUFS?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-01-014",
+    "date": "2026-12-01",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart Opens Next-Generation Stores in Mexico - Progressive Grocer",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBwLTYyRjFIalE2SVE5Q2dYMDZGME1kdFVsUmpvYktvcC1NZ21oczJSbVE5YndzQUlsZkRWMWxzOW9JN3AtdlU2bDRnVVdJaWdPZ050MjhNdjdoUHlaUy01eUtXdTI1NHYxUGlyTkJEdX",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwLTYyRjFIalE2SVE5Q2dYMDZGME1kdFVsUmpvYktvcC1NZ21oczJSbVE5YndzQUlsZkRWMWxzOW9JN3AtdlU2bDRnVVdJaWdPZ050MjhNdjdoUHlaUy01eUtXdTI1NHYxUGlyTkJEdXZXVFNOYm52WUVUUzNxdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-01-015",
+    "date": "2026-12-01",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Black Friday Shoppers Hit Amazon and Walmart, Then Kept Shopping - PYMNTS.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1BIeUVVRTdBalNrSEtXVEV2WVFIdVp2bUduWFFtbC1sWFlXVmxudURpVk1MbXVuRFBabGIxVjVrRlhuem41M1RIT1J2YW9ZVlVpNTJUbk5rNW5KcmxSd1duVmhnU3Q1WlppYVo5VX",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1BIeUVVRTdBalNrSEtXVEV2WVFIdVp2bUduWFFtbC1sWFlXVmxudURpVk1MbXVuRFBabGIxVjVrRlhuem41M1RIT1J2YW9ZVlVpNTJUbk5rNW5KcmxSd1duVmhnU3Q1WlppYVo5VXI2Q2VIenJTTEU1MElNRG5QbXNiemk2TG1rYXdYYk1WdkFCODNpUUFLQ3FtYmpJRTRabjYtb2J1eGV6WXlGZXA1ODhR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-01-016",
+    "date": "2026-12-01",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart unveils next-generation store formats in Mexico - Mass Market Retailers",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1doVmdKOUJVNmZJemVhVy1UbmxETU5TV1d6NHI4VjlEZDVUTlhhX1U5eDRHVnh2SXVHRTlxVnd5cWpkdHlza0ozM1RHUVNLb0FsbDFRdUV5OUwyOFBoaWFmaDNCemI5SHJicWgxUX",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1doVmdKOUJVNmZJemVhVy1UbmxETU5TV1d6NHI4VjlEZDVUTlhhX1U5eDRHVnh2SXVHRTlxVnd5cWpkdHlza0ozM1RHUVNLb0FsbDFRdUV5OUwyOFBoaWFmaDNCemI5SHJicWgxUXYyVklXN0Z5ZTR6TGpjRU5YRHBNZ1B2eVZYN1RwZUR1a3I1QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-01-017",
+    "date": "2026-12-01",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart starts remaking its Mexican stores as it chases 1,500 openings - PPC Land",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzMzS3M1TElWcnI5SFFvZGtYUXJFdmpfMG9uUGN2Wmw5Q2E3VnBULW51YjBBR0ZDVEgtLTE4SjU3M1RGcXhVSGNBdzRTVEJqdDBDQ3o4bWdOSnh4VGxWV0FHZU5kdmtlZFN0T0pha2",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzMzS3M1TElWcnI5SFFvZGtYUXJFdmpfMG9uUGN2Wmw5Q2E3VnBULW51YjBBR0ZDVEgtLTE4SjU3M1RGcXhVSGNBdzRTVEJqdDBDQ3o4bWdOSnh4VGxWV0FHZU5kdmtlZFN0T0pha21DNWlnaUtzQXVNNHJMeU5pbng1YkIyeFhXRng5TGZtUDFJdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-01-018",
+    "date": "2026-12-01",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "The shocking distances people drive (or fly) just to shop at Costco - USA Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNNGJsMlpGckVaMXFGLWlHVzVuN3ZtYXdrVnFsT1RRTEJkOHozd2FHa3R0b3ZwSTVJVzRYM3QtblV4eTBmdEtpN1MzLWotc0gwZkZTMlNTQVNUOElPSElqZHhEN3FmSm1jeWxpSTZoLT",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNGJsMlpGckVaMXFGLWlHVzVuN3ZtYXdrVnFsT1RRTEJkOHozd2FHa3R0b3ZwSTVJVzRYM3QtblV4eTBmdEtpN1MzLWotc0gwZkZTMlNTQVNUOElPSElqZHhEN3FmSm1jeWxpSTZoLTZza2pZNTk2b2JJb2dIX19IS2ZqTWN0U2FYRnpsaEJVa3hRYjNa?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-01-019",
+    "date": "2026-12-01",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Shoppers Are Already Saying This New Bakery Find Is Their Favorite One Yet - Food & Wine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5uaVpucmkwbjlTaU9IcTY3bEFoNy1xQ3JMbmY3NTYzbDVtVFJYc00zalRFem9QMFp0TlpMcGZkc0lTT2paR1NYcnU5Tmp4dGRLZWs2OVlnbHg1NHY4dEcwZ1lkX3lWc2VXUWtvYVZVWH",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uaVpucmkwbjlTaU9IcTY3bEFoNy1xQ3JMbmY3NTYzbDVtVFJYc00zalRFem9QMFp0TlpMcGZkc0lTT2paR1NYcnU5Tmp4dGRLZWs2OVlnbHg1NHY4dEcwZ1lkX3lWc2VXUWtvYVZVWHpkSEVfYWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-01-020",
+    "date": "2026-12-01",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "8 Kirkland Signature Products That Make a Costco Membership Worth It - Real Simple",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWtubnZCUWdnUUtZcFZkd25CRFBLOUFWNFRuaWNSRnNKYm1yb3E0YXJ6b0thZjlIbXRVM3ZNcmRfLVRXaXR2UDdZMHNiQ0xjWWQxSjVnU0tyTkxpaUJGVjhXaG9PdjVkem5WQW9RYT",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWtubnZCUWdnUUtZcFZkd25CRFBLOUFWNFRuaWNSRnNKYm1yb3E0YXJ6b0thZjlIbXRVM3ZNcmRfLVRXaXR2UDdZMHNiQ0xjWWQxSjVnU0tyTkxpaUJGVjhXaG9PdjVkem5WQW9RYTN1NEI5M1dra1p0SGJBNTRfZGFfT3NTQkVZUjh2ZkVic3V4S0N5RVlDRw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-01-021",
+    "date": "2026-12-01",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Join Costco for $65 and get a $45 Shop Card with this deal - SFGATE",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNd29FUE14X2taeE4zaFd1enlFamNEQXFjeW5TZS1tcllzLVRETVNnMTVOdXd0LWRXdWhrRno5UEJ6ZEdocWphc0ZUTE1jX0lPakRXTXpyck1KQklYUGxOekJ1bGg5c1I3NVhnRjRONW",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd29FUE14X2taeE4zaFd1enlFamNEQXFjeW5TZS1tcllzLVRETVNnMTVOdXd0LWRXdWhrRno5UEJ6ZEdocWphc0ZUTE1jX0lPakRXTXpyck1KQklYUGxOekJ1bGg5c1I3NVhnRjRONWNrUlhBZkJjem5Id2Yzcmc0S0NYQzZUNHlTWHB6bjM3MGY0dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-01-022",
+    "date": "2026-12-01",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco sued over return policy. What Arizona shoppers should know - azcentral.com and The Arizona Republic",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPQVV4OS16NlZKSm9jbXQyN29QNjV1UzV1eC0xVFUwRF9tMVRBLWYwZ1JUdngzRmhrZ1IwSHlpTTY3QVVzYktQU2ZoOE0ycHE3dXdwb3FiXzVoSzNnY3o2MWd6aVNObDdNcGE5TGdGam",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQVV4OS16NlZKSm9jbXQyN29QNjV1UzV1eC0xVFUwRF9tMVRBLWYwZ1JUdngzRmhrZ1IwSHlpTTY3QVVzYktQU2ZoOE0ycHE3dXdwb3FiXzVoSzNnY3o2MWd6aVNObDdNcGE5TGdGamFUem5hLTZjc2ttQTh6RW1FbFpVTmlWM2xIa0VNb284M1RJTkQyQzBB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-01-023",
+    "date": "2026-12-01",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "What Costco Wholesale Holders Bought Into - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjA4VWFzZHJvV0k4amF1OVdveWY5VVBUd3FaNW8zSFhoS3ZVRlYweGZ2RTBSTXNJa0lCOTZsd2MwRlZLdTM0UXpHZWNGX3BvTXB5c202bm1LSmZ3YnZQVmxHTFJ0SGgzZjc5UWFoZi",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNjA4VWFzZHJvV0k4amF1OVdveWY5VVBUd3FaNW8zSFhoS3ZVRlYweGZ2RTBSTXNJa0lCOTZsd2MwRlZLdTM0UXpHZWNGX3BvTXB5c202bm1LSmZ3YnZQVmxHTFJ0SGgzZjc5UWFoZi1WWHFtZEcySm1lekhITXR6RFV0R0pQRzFtT2FnLWRqNm9US0EtdmtYb0d1dUMxRldFVkJQdmdpSUIyZnpicUVxMUlkWnRnTjJ3NlItbVRrdUMyX3pa0gHKAUFVX3lxTFA0V2w3a0llRUp1RWtTbXhZTFpsREJvaVVkMVpkMDhvV1RQTmZtMW53a3JLcEFnYWd1eU1xV3lLU3E4aWtIYjRMYWgzSThkQ0ZRd2tETGc3UnpiV09VQkRMbnVUZUNZaml1UVlfa0NvV2d3U2pRQ0lSS0hSdUFqNkRkeDlGTjAzaUZ4QVNfTjNHTF9xUjZTWGo0eC12R0YzdG1ocHh1SEo3Xzh0eGtuVEtnM0VRRzhPQS1LaW1uTmNHNk5sckRtMGh0T3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-01-024",
+    "date": "2026-12-01",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Stocks Move Lower Ahead of December 10 Earnings - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRk5sLTZfWFNaUnVIQkFqYnN2YUFoMnBkN0dLeG1ZWUxERS04VUZsY2RhZ0NvWmxvTGlLSk5rUWwxUkxTUjFJSi15NVVudXNra2VJMWpuTWg3aklTNzRzejRwV3pNM2dKeXc?oc=5\" ",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zRk5sLTZfWFNaUnVIQkFqYnN2YUFoMnBkN0dLeG1ZWUxERS04VUZsY2RhZ0NvWmxvTGlLSk5rUWwxUkxTUjFJSi15NVVudXNra2VJMWpuTWg3aklTNzRzejRwV3pNM2dKeXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "coca_cola-2026-12-01-025",
+    "date": "2026-12-01",
+    "companies": [
+      "coca_cola"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Coca-Cola hires pharma vet for CFO",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/us63QqDZuw9Ajh-l62cvSuYqbtmLajmQ4hpZly88CKw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTcyODAzLmpwZ19y",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "general_mills-2026-12-01-026",
+    "date": "2026-12-01",
+    "companies": [
+      "general_mills"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "General Mills brings Cinnamon Toast Crunch to the snack aisle",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/gD3Ue50GIHVV1m6eEZ9wBateV1tiqQbeZSiHgIh_-5w/g:nowe:42:381/c:2911:1645/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaW5uYW1vbl9Ub2F",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/cinnamon-toast-crunch-snack-cereal-general-mills/875900/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-027",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Ferrero’s Blue Bunny overhauls ingredients list in 10 most popular flavors",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ATO3f9lsJynD4Adr0HtNBk7-mhudczEcKon5F7Ujna4/g:nowe:643:853/c:1801:1017/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BMDAzX0MwMDNfMT",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/ferrero-reformulation-ingredients-make-america-healthy-again/875888/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-028",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Conagra to reorganize into three units amid food industry shake-up - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJnZzltUzhfbUJMREpRUHpHUjF5OGduS3ZPSEhSLUN1ZGYwNHBoOXJUR3hGeE1VSFcwVmtBZzA5RFQ2MWN3TVMwQXJmX1ljX2I3cnVnU0hPeGpBQWdoaXlDRThGNER3RlllV1lLWk",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXJnZzltUzhfbUJMREpRUHpHUjF5OGduS3ZPSEhSLUN1ZGYwNHBoOXJUR3hGeE1VSFcwVmtBZzA5RFQ2MWN3TVMwQXJmX1ljX2I3cnVnU0hPeGpBQWdoaXlDRThGNER3RlllV1lLWklqSTU4d09PZlhxeTBzNGFhNE5Nb1dLM21laERDclQtYU5KN05RMTA0cXJfV254cFRGUkw1VF9CYUhIRUJYRnhjOUY4eTQybURsM2g2YktEcEFNdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-029",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Conagra to reorganize into three units amid food industry shake-up - The Lufkin Daily News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNFlnTlR6UG8xV2FVUlpVaVp3Q1hkSURuUFI0N3FDU25falZpQ0pJNm8wd2VueURHbEZ5VS1aVE9hRnhvVVd4RnNaS2NvblN6czNodHI2eVdpSDlyUkFyc2lfVWRaQTBjNDQ5OEhYWF",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNFlnTlR6UG8xV2FVUlpVaVp3Q1hkSURuUFI0N3FDU25falZpQ0pJNm8wd2VueURHbEZ5VS1aVE9hRnhvVVd4RnNaS2NvblN6czNodHI2eVdpSDlyUkFyc2lfVWRaQTBjNDQ5OEhYWFJ1RkxGN2tEM0E4elZta0s3R2VNSU93RXhoeUFCZEx6TU1xUU1zZTJQWVJTdWpwdXBTM0N4Y3JIRmJ2UWl3R2ZiOVJFSGUzajRHX2lSZzF6eGc0YUpIbm9vMmpUS3B3bVRvNlRyZnAycVpBZlNkNGlqNUlsdUY0S28wVmJaVW44R0I0bjNRRTU1dlpB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-030",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Conagra to reorganize into three units amid food industry shake-up By Reuters - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOdk5sY2RMTldWbHRvamNMVkhIa0JrWGNva3dSSlNsaGRab2tTeDdXU05nN0twYWE4UWFRWkxhbnpqbGtEYVBVWm1sN0UxNnFqT2JvV29xNWs3LVdWU0pKMksyVWhxdWg0aFUtcEcwMj",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdk5sY2RMTldWbHRvamNMVkhIa0JrWGNva3dSSlNsaGRab2tTeDdXU05nN0twYWE4UWFRWkxhbnpqbGtEYVBVWm1sN0UxNnFqT2JvV29xNWs3LVdWU0pKMksyVWhxdWg0aFUtcEcwMjJPamlCRDZMazFEbjBublRBaGxEc0MyYWpJLTNrM1VldHl3WDFOQUNDWUNfTHAzV3RnVmV4Q0NJM3hJNG9HUFF6eWZrSzE2dXUtR0xaak9GMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-031",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "raw_material_cost",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Input Cost Index: Beef Ended a 7-Week Decline While ISM Input Prices Cooled - Food Industry Executive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUxuRXZGUmFDTE04ckwzSFFOak1rRllSamh5NHo4MEwtdk54ZlEwV3A5SThnVERKbU9sRXN5a0ZSSUVrLUF1aUZPd3JvQ0FLS05MZ3JMcDJvVlJoSTNqOE1aZXhQQ1lSa0dnaDQtZj",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUxuRXZGUmFDTE04ckwzSFFOak1rRllSamh5NHo4MEwtdk54ZlEwV3A5SThnVERKbU9sRXN5a0ZSSUVrLUF1aUZPd3JvQ0FLS05MZ3JMcDJvVlJoSTNqOE1aZXhQQ1lSa0dnaDQtZjJhY0h4S080MURaSy03SGdYd09NWGlrazVHbU9pN3UxYllzS2dFSHh4M0NPRDlVTC1LS0lGeXdsMHhDWnJMOTdsQ2UxeGFOSGdN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-032",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Impact Unleashed 2026 draws pet industry sustainability leaders - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPel96azFsTGwxUjhvcGJ2bHpfanNPRE1KeUhHSFhBQW9DaC1sUkNPcEJxekNLVnZIclJqMm5WWnFFZzF3Q1h1TlRYV2FGT1JQamhXYTNROU1aTXBVUEltQzR4Njk0MWFHV3dwZ3hjeU",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPel96azFsTGwxUjhvcGJ2bHpfanNPRE1KeUhHSFhBQW9DaC1sUkNPcEJxekNLVnZIclJqMm5WWnFFZzF3Q1h1TlRYV2FGT1JQamhXYTNROU1aTXBVUEltQzR4Njk0MWFHV3dwZ3hjeU85QTNsT2ZwUTFBY2tsNjViUWRkVkVKei0zcU9BTTliMmVNNVVBcURoaFZSYWFXeFFrTWxIQmhMSWE2a3BPZXptMEZCU1hodzROWHg1RFZVc2k0NHhHSGR2TjR0dXRmYjc4ZFQyMXVwOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-033",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UGA Food Science Bridges Classroom Learning and Industry Careers - Morning Ag Clips",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlRwMnRUcjJOYzFidzJqQm5hWmlQZUZnU2l3cUQ0THhiNVVRNGUzSGZxZ0M4cjNyOWp6MTM1Tm4zMzhlaVJYREh5TjJXOGxQeVhzRnYwd01oY2o0eE10RFl1YWNKNkk4Vk5BQVlRSE",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlRwMnRUcjJOYzFidzJqQm5hWmlQZUZnU2l3cUQ0THhiNVVRNGUzSGZxZ0M4cjNyOWp6MTM1Tm4zMzhlaVJYREh5TjJXOGxQeVhzRnYwd01oY2o0eE10RFl1YWNKNkk4Vk5BQVlRSEcwck9Qb2xJZGU1NUtaaVA3OW9naUVKUldjcVpSa1dEZ3hFa2ZNbm1mUXJBZTg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-034",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Washington food companies eliminate hundreds of jobs as manufacturing layoffs hit multiple cities - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZUpyT2Vzd2tFQXp4ME1zZTllOFpkRFlZVWluMVExbDVGanFLNGVwMC03UEJsTjl5QXdkdzZkT0JQNWNQdl9fODExRW5TS1ZaZVZGdVdsM0VHLW0yek5MbXVUS3A2WW9UMTAtVHVrSl",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZUpyT2Vzd2tFQXp4ME1zZTllOFpkRFlZVWluMVExbDVGanFLNGVwMC03UEJsTjl5QXdkdzZkT0JQNWNQdl9fODExRW5TS1ZaZVZGdVdsM0VHLW0yek5MbXVUS3A2WW9UMTAtVHVrSlgxc0l1ZnhoM1VXNlJUNmZUOV9yanVCSklMR0JkVWpZSmpfNFZ3YXdUNHFnWnRQRVNkaGRnTlc5dEhGT1JqdlJKOW1HQUctRURaM3FpcnFJWWRTa3NuaWZYRnlqRGZpTXZMQ0l2dTZWQmJnRXBoQzhxM09sMGR5ZGlTS24xdUVIeXFvcm1uUWNz?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-035",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dalziel Acquires Beacon Foods, Deepening Its Reach Across the F&B Supply Chain - Food & Beverage Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHdjdXUtb3VFeU5wYnpjLTB2cGNPZUNQbkt1YlkxSDdrSTR6MDd1UWY1dGFXdFFsNVJNV2g4dzJmOHl5dWNiMGpMU0ZDc3cwbVhaY0M0Vm5RemFtQUk0Zk10b2dZM25XT1MyeEV3?o",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56NHdjdXUtb3VFeU5wYnpjLTB2cGNPZUNQbkt1YlkxSDdrSTR6MDd1UWY1dGFXdFFsNVJNV2g4dzJmOHl5dWNiMGpMU0ZDc3cwbVhaY0M0Vm5RemFtQUk0Zk10b2dZM25XT1MyeEV3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-036",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Undeclared Allergens Slip Between Ingredient Approval and Finished-Product Labeling - Food Industry Executive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOWDdQMDJvNWg0X3VPcUZINzBOX3lZcWFvQjY2RlJzQXhrdE5hM1d3NnJZU0NyYlRIcm9QNlhHTVR1eXN5QjRrSklzcTBKZzd6bkQ1dWhsRVg5bVQzSkkxVGQya1NxODdZdXlhN2Fmem",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWDdQMDJvNWg0X3VPcUZINzBOX3lZcWFvQjY2RlJzQXhrdE5hM1d3NnJZU0NyYlRIcm9QNlhHTVR1eXN5QjRrSklzcTBKZzd6bkQ1dWhsRVg5bVQzSkkxVGQya1NxODdZdXlhN2FmemhoV2ZOX25VVmJISF9JY01WZVZoZG5mVmlYN1g0RUM3ZXROZ1RoX1BDZGxtN0dvbGZqTi1UMGVwdEZTSmJFUHJMMnhnUzBoZzdwMXMwUmJZa2ZIcThiNnBZQ0FB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-037",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Zoomark 2027 pet trade show nearly 90% booked - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOanhoeWhZX0ZCSGR0UUJOLW9VczMtNlExMUN0dEs0MnJ2aVcxVi1QdUxWeXJTTlg5S3cxS1Q5aFNPS3dDcGJzWERFNzNsNEJsa3BKOUdBWmthRjQ3SDdldVhtTmNqMk54dHFuZGVva0",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOanhoeWhZX0ZCSGR0UUJOLW9VczMtNlExMUN0dEs0MnJ2aVcxVi1QdUxWeXJTTlg5S3cxS1Q5aFNPS3dDcGJzWERFNzNsNEJsa3BKOUdBWmthRjQ3SDdldVhtTmNqMk54dHFuZGVva0Jzd0g1ZEJNaGFEMUJFY0VlYnZEc09lV1JDOVVocVE2QlhBNUxXRU12RkdybHhweTJMX0ZqUzMzaWxjQmk2NXBES1FjNmI3RFdwZkRhNVZ3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-038",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Montego Pet Nutrition, Marltons Pet Care name new leadership - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUFh4TE5Tb1pXVUEzOTJ4SF8xdWFGTGo3bEQydTA4RVE4X1pxM0tVQnl0SV84LWptZGRqSXV3WnI2dkpScGpaNk9xWmFHUmc3ODctcFl1TXdLMTFsbTNFWEtWNE81UlcyYks0SUs1ZV",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUFh4TE5Tb1pXVUEzOTJ4SF8xdWFGTGo3bEQydTA4RVE4X1pxM0tVQnl0SV84LWptZGRqSXV3WnI2dkpScGpaNk9xWmFHUmc3ODctcFl1TXdLMTFsbTNFWEtWNE81UlcyYks0SUs1ZVBxOHF0R21wNUhXa1NSd19zYUFlTGFTNVZNN0JjcHQzTVI2ZFJyQ3pCYjNTMjZxYVBXQkxrSWJ6Q1hFeW9YU2lfaURNTkRQWUp1MUVXUGNubUlJRktrWjNTV0ptS1EzRmpZNFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-039",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Petsense round-up raises nearly $100,000 for service dogs - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkI1dF9nRkR5aHFCQ25Jd1RabkpKYURXcHVyLWhkdnAwVGo5UGkwTWNUM2tFMjJkTlBHTVJnRWFxaHl1OUZTb09DTzJoUTRsOExNN1JtQnAycl9Eam1DUENsNzVhQmlXM1gwOHNIS2",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWkI1dF9nRkR5aHFCQ25Jd1RabkpKYURXcHVyLWhkdnAwVGo5UGkwTWNUM2tFMjJkTlBHTVJnRWFxaHl1OUZTb09DTzJoUTRsOExNN1JtQnAycl9Eam1DUENsNzVhQmlXM1gwOHNIS2dKQlhCcEdIZUhCRnAyT3NUUXlXOWRpVmpLdkVCR0NVbklSbHRtODIxRERZVmRfZDlHRFdubk1WMDJRX0tCU3JNbTRGWkpYaUtPdEpzYWxlODh5RksyMjJJOXBoZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-040",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Purina, RedRover fund 11 pet-friendly domestic violence shelters - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPME5CX09qN2h0S2ZlNzB0TlcxNS1zR2dqRTdFYWxMMU5ydkpMRTZpU2FNM2RPc1FuRHgtZnJYd1VrckRMZm5iRXdIQ0JCSG8yU3ZQeE1Bb1ByZVZhTjBBS2wyVldEZVYxTTEwYi1nSE",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPME5CX09qN2h0S2ZlNzB0TlcxNS1zR2dqRTdFYWxMMU5ydkpMRTZpU2FNM2RPc1FuRHgtZnJYd1VrckRMZm5iRXdIQ0JCSG8yU3ZQeE1Bb1ByZVZhTjBBS2wyVldEZVYxTTEwYi1nSEJYUDRWQ0JyZ19kWFFqbDJxaW1CWEZGTU9YOWlPYm5Rd1IwazYtT3RsUWc4S3NISVFYaEcyaF9kdEtJbVk1RnliVkJmNWJCN3FHZTBFUkt0VWhvSWNHTUw0RWdORlBaNUlKQ0RfSUx3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-041",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Food Sends UK Shop Price Inflation to 33-Month High, BRC Says - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2prb1BQNTdVWmpLT0xkaWpDNXhtWV83VndGMnJuSjFqZE5pYW16OFR1YzJ5eTl3VFRKU0pXai1ra05qTmQ5V3g5ZVA3WVBwY0RuX1BCclBybHJBQktOQXdUNng1eUdUT3ZsSE5FZT",
+    "sources": [
+      {
+        "name": "google_news_food_prices",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2prb1BQNTdVWmpLT0xkaWpDNXhtWV83VndGMnJuSjFqZE5pYW16OFR1YzJ5eTl3VFRKU0pXai1ra05qTmQ5V3g5ZVA3WVBwY0RuX1BCclBybHJBQktOQXdUNng1eUdUT3ZsSE5FZTBWWTZCWXpyamkzODIzOWtBOFV0UzNSeDFwTzJLTzJxQVc4MXBPbl9ETGhRbHNySFFndzA3ZWYtVmJYSDhnSGJsbw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-042",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "food_inflation",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Food Inflation Skyrockets, Prices of Some Essential Commodities Double as Compared to Last Year - TheWire.in",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0lsclJuY0haekFqZnV6blZSV1VQQUROSGxpVV9oa0piYTlFNDdZZG5GNFFrZFR5ZUtwS1hHOW00VDhOeHlTNEJUc0tXZVItMndGc1hCclk0VnNWTkRhN2VsWE5KZ2IyU3J3MWpLQk",
+    "sources": [
+      {
+        "name": "google_news_food_prices",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0lsclJuY0haekFqZnV6blZSV1VQQUROSGxpVV9oa0piYTlFNDdZZG5GNFFrZFR5ZUtwS1hHOW00VDhOeHlTNEJUc0tXZVItMndGc1hCclk0VnNWTkRhN2VsWE5KZ2IyU3J3MWpLQkJlRDFtbFdPeEU5S3M0TUpTamNhZzlNMkRPN05kbV9hS0pUM3QxeDVMejR2WGNscFlBdm1kRlVSTWpMMkVHNXpUN0YwTmRPeDdRcWZqVWxWblpXRTZ3RkowUjZ6RdIB0AFBVV95cUxORXBORTNKcmM3RzFKam1XZzdtVUNtS3BnM1hSSjVLdTBRU0t4YkNiSU5wQ0xJUEV3SlQ1WldMMXJQb2ZTeUlKOVhXVmN4aEd3emVYNS1rQk1La1lKYkpKXzV6SG9lcUJuQW1fRjlNTHRJczR6eU9tRjZEcG9KZS1JdnRhYkJDblR2TGt4VWhWSllKWkMwLXQzS052RTZEXzNULVppQVBtdmJtSVZVSEZnM2RLT2ZTYjBuZzVRRXRzbk55ZDhaRGFwRnVTcGxqSks1?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-043",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "food_inflation",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "High food prices and transport charges push up Uganda’s inflation to 7.2 per cent - Daily Monitor",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVDZIUllsOXpVNmlON1JJYXA5aDRubEdQQ3A4eDQ0VjhlY2swc0IxV1NCeGlZOHpvSTZzanZ4Q2FpYUZRMU15OVpBbjhOcWVfTEotODlQd0stSFJLMnJXSHRUWTBqYWVuMi1Qc25PU1",
+    "sources": [
+      {
+        "name": "google_news_food_prices",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVDZIUllsOXpVNmlON1JJYXA5aDRubEdQQ3A4eDQ0VjhlY2swc0IxV1NCeGlZOHpvSTZzanZ4Q2FpYUZRMU15OVpBbjhOcWVfTEotODlQd0stSFJLMnJXSHRUWTBqYWVuMi1Qc25PU1JtLWpfeWRieVpnb0FqQXBiZVlxbEliSXYxdktobkF6Si1EbTFRRkRyT3pwSmVJOF9ERFR0VnRTMTdYM2dWOU5SVHJqRzNLT3VXbFdMVGhaSXg3LUhIejJtRkJfY2VQS0h6aGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-044",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A response to Bill Marler’s Project 2027: FDA cannot inspect its way to a safe global food supply",
+    "summary": "– OPINION –",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/a-response-to-bill-marlers-project-2027-fda-cannot-inspect-its-way-to-a-safe-global-food-supply/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-045",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New CDC research shows almost 1 million illnesses a year come from animal contact",
+    "summary": "<p>A new study in CDC&#x2019;s journal Emerging Infectious Diseases,&#xa0;<a href=\"https://wwwnc.cdc.gov/eid/article/32/12/26-0787_article?ref=foodsafetynews.com\">Estimated Illness Linked to Animal Co",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/new-research-shows-almost-1-million-illnesses-a-year-come-from-animal-contact/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-01-046",
+    "date": "2026-12-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UK report reveals enforcement and control trends",
+    "summary": "<p>False meat content declarations in sandwiches and non-compliant Dubai chocolate are examples of incidents UK authorities had to deal with this past year, according to a recently released report.</p",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/uk-report-reveals-enforcement-and-control-trends/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "adm-2026-11-30-001",
     "date": "2026-11-30",
     "companies": [
@@ -691,6 +1662,82 @@
       {
         "name": "food_safety_news",
         "url": "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-on-imports-because-of-salmonella-pesticides-illegal-colors/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-11-30-038",
+    "date": "2026-11-30",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "consumer_spending",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "I trust Walmart receipts more than consumer confidence surveys - Washington Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNMVl0U2RpZks0LVhXaXp6elBYcTV2VmxQZnFSLWdWS1RoWUJZQm5Oc2pJZmFCRjlvYjY4bEVIZVZDUkN6QVhHZmRuMGh6RVRNcXlCVnNxRmhxblpmenlNcll6Y2VmVFRLYW9jcnBQZz",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMVl0U2RpZks0LVhXaXp6elBYcTV2VmxQZnFSLWdWS1RoWUJZQm5Oc2pJZmFCRjlvYjY4bEVIZVZDUkN6QVhHZmRuMGh6RVRNcXlCVnNxRmhxblpmenlNcll6Y2VmVFRLYW9jcnBQZzR3dlpzWWlUWjU5VWN0WFc4dTJVRFZuYkZKMkNDYzZVREhiZ3RUVk9aTC1jVmVqdWcwOHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-11-30-039",
+    "date": "2026-11-30",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco (COST) Hit With C$9 Million Lawsuit Over Alleged Return Policy Impact - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPalBCQl9RT3E3VWQ4dmxvemI3d0xwTHFyaThPQ2N5Nms4WkowN1FGZnNjRC1JaGstdWlfazdJMWlKSmFoYXNvTjVHWThoNEF3d25YU25LOXZfTHladVlrWW5VN1V1U2w0YTQxRUVkQk",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalBCQl9RT3E3VWQ4dmxvemI3d0xwTHFyaThPQ2N5Nms4WkowN1FGZnNjRC1JaGstdWlfazdJMWlKSmFoYXNvTjVHWThoNEF3d25YU25LOXZfTHladVlrWW5VN1V1U2w0YTQxRUVkQkJSWUlrY1NkNGpvNUEwRUNjQ0kyOWoyYjYwNXlXa1E2YVlnLTQ0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-040",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "food_safety",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A Food Industry Defense Lawyer Asked for a Food Safety NTSB in 2021. Shawn Stevens Got There Before I Did. - Marler Blog",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLXJNVl9na0FpU1IxZmRRYmxLbk5QaVNNV2MyVVVaR2VHR2dvY24yTmVlWEF3a1Nlb3ViN0wxekVDcVFCM05iS21hdUZxLVRONW5wRXlyN1hrMW1Vc2VyOWx5TkJmQU1COWhhb1VIdk",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLXJNVl9na0FpU1IxZmRRYmxLbk5QaVNNV2MyVVVaR2VHR2dvY24yTmVlWEF3a1Nlb3ViN0wxekVDcVFCM05iS21hdUZxLVRONW5wRXlyN1hrMW1Vc2VyOWx5TkJmQU1COWhhb1VIdkExWEdHMzdSY1NYSWJWeTBiMFMtVm9sLVVueUNsZUFoaTl4YXhPTlp3ZFY4Rk52Z1p6bnlOdE5HTXFZSDIyNUxnUGNXUjRrNTc3STFFSGd4LWd4RW9PMldIeElocDZnQXY1azY2VEFjaW5Ydw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-041",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How a Family-Owned Oil Maker Got Employees to Embrace AI - Food Industry Executive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPczhQY0YzZ0hVcnpuRHpOb3BMWldoWkQ1OEtrMlYtTFJaUGg3cElXN1BHQXJNS1JIbkJpVGlUMU5wbDdoTnRDdkdNZUdtZm8ybkVNeHZhUkx6LU5jRnNvUnNxLWtjajl0bzZKYi14Yk",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczhQY0YzZ0hVcnpuRHpOb3BMWldoWkQ1OEtrMlYtTFJaUGg3cElXN1BHQXJNS1JIbkJpVGlUMU5wbDdoTnRDdkdNZUdtZm8ybkVNeHZhUkx6LU5jRnNvUnNxLWtjajl0bzZKYi14Yk1DSWlEUWFNYUVDd3N3UFl0Zk9sMmU0TTlwNTZqaEdsdnJKaHBUNmVxNEFZUE1aR3ls?oc=5",
         "type": "rss"
       }
     ]
@@ -3667,6 +4714,27 @@
       {
         "name": "food_dive",
         "url": "https://www.fooddive.com/news/Dole-closing-plants-california-fruit-layoffs/875787/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "coca_cola-2026-11-25-058",
+    "date": "2026-11-25",
+    "companies": [
+      "coca_cola",
+      "bunge"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Zevia, Bunge Global, and Coca-Cola Consolidated shares skyrocket, what you need to know - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekFqRDBUSGdWS3Qyb0RpTnhiQWp2RVh1M1pNazdhTl9MVEFQd0lxc1hqLUZ6Rm5ZdnU3VGMxNUNuck90STRaUnQ1ejRRaGx5T01PdVZlRjUtQ0F0YUtRbHZCZ3VzX3FqX0ZpX1dNQn",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekFqRDBUSGdWS3Qyb0RpTnhiQWp2RVh1M1pNazdhTl9MVEFQd0lxc1hqLUZ6Rm5ZdnU3VGMxNUNuck90STRaUnQ1ejRRaGx5T01PdVZlRjUtQ0F0YUtRbHZCZ3VzX3FqX0ZpX1dNQnB5bGtjRGRyTnI2TFIyeG9McWJYSWJyRU5RWjVlYUozMEhZN3JJUnRlNHF4VndJRGhUOXBDczYxYkFMTDJMRTVpcXczTndralM4Mm5lYzlYYTZvd0hDVHJuMGg4V0t0WUFJWXdGc050SkcwM3h3SEE?oc=5",
         "type": "rss"
       }
     ]
