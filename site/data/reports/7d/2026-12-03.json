@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-03",
+  "date_range": {
+    "start": "2026-11-27",
+    "end": "2026-12-03"
+  },
+  "generated_at": "2026-12-03T09:36:06.004229Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "costco-2026-12-02-017",
+      "date": "2026-12-02",
+      "title": "Costco has a pricing weapon Walmart and Target can’t equal - TheStreet",
+      "importance_score": 0.95
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 67,
+      "last_week": 121,
+      "week_over_week_change": "-45%",
+      "sentiment_this_week": 0.08
+    },
+    "food_safety": {
+      "this_week": 12,
+      "last_week": 13,
+      "week_over_week_change": "-8%",
+      "sentiment_this_week": 0.14
+    },
+    "earnings": {
+      "this_week": 3,
+      "last_week": 3,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "food_inflation": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "tyson": {
+      "event_count": 9,
+      "sentiment_avg": 0.11,
+      "rank": 3
+    },
+    "walmart": {
+      "event_count": 22,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "costco": {
+      "event_count": 25,
+      "sentiment_avg": 0.08,
+      "rank": 1
+    },
+    "adm": {
+      "event_count": 5,
+      "sentiment_avg": 0.1,
+      "rank": 4
+    },
+    "uni_president": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 5
+    },
+    "mondelez": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 207,
+        "last": 247,
+        "change_pct": -16.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-27",
+      "event_count": 30,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-11-28",
+      "event_count": 22,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-29",
+      "event_count": 16,
+      "sentiment_avg": -0.06
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 42,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 49,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 31,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 17,
+      "sentiment_avg": 0.12
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-27 ~ 2026-12-03）共 207 則事件，重點為「Costco has a pricing weapon Walmart and Target ...」。Uni-President表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "泰森食品",
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "沃爾瑪",
+        "reason": "本週出現 22 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "好市多",
+        "reason": "本週出現 25 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
