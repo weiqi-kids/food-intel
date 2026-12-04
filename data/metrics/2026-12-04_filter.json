@@ -1,0 +1,16 @@
+{
+  "total_raw": 267,
+  "dup_title": 103,
+  "no_date": 0,
+  "too_old": 100,
+  "gate1_fail": 8,
+  "gate2_fail": 15,
+  "passed": 41,
+  "gate2_samples": [
+    "Archer-Daniels Midland Co (ADM.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance UK",
+    "What's the Company Culture Like at Mondelēz International 2026? - Built In",
+    "What's the Work-Life Balance Like at Mondelēz International 2026? - Built In",
+    "Amazon, Walmart, Target face a $1 trillion problem shoppers may pay for - TheStreet"
+  ]
+}

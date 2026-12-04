@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:33:11.692470Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "costco-2026-12-04-006",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club - Zacks Investment Research",
+      "companies": [
+        "costco",
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFlWanpoZ2lxZnJNekJBN21lRGd5RGNKR3VXMDNiYnVQUVZTVGFOdzhzRWR0TEpBN05oTlkxU0hfVDYwZ29IWGNMelBtalc0WmlNMExHZ0lISTM1MmlORE1Ldk40Ymc5TVVwNW9BLXppUklLamxsNGJNU3VBQjJ1bFhQeFpIaEVTbG04NVM2emp6MTRHYXJMV1hiQkxPWUpYdEt6dng2WTFSY0N1YTN1YUpB?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "bunge-2026-12-04-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Form 4 Bunge Global SA: Kellie Sears (Chief Human Resources Officer) For: 1 December - Investing.com Canada",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRk1Da21CTURiNUNabjlOY0hoM3pKYndxMF8wU1gtY3lXRzA1bkJBd09uZk5fMEFIQlJoUWljaEpvVzcxTHFVV2VlUXBOWURGQVMyQWRRLU1aZ0tWRHFxZG1NbjVRY2pER1lxQ2s2YkFwUW9hRWh0RGVpZ192RTFIeDNsdVFJNGtxODg5VEwtckw3WTQ1NGdKZFhQb0NmUV8xbjVOSmQ3N1E5eUl2WF8xcDNhS3ViQjlyaTFHQ3JZZFZLUWtJamdyZVlTVDY3czVFTGp5d2hiSGc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "walmart-2026-12-04-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Walmart added new stores in 2026: Here are the locations and plans for the future - Cleveland.com",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzJlWU5PY3k2VW5lVXZCWXlrLXpUUWM0akVPelpfUmxxelk1VWphOTJ5R3hiZlhvU1hRUFZSS0c3ZkxCTEZJckQ4NzcwcTdlLVZZVE9PdGx2enRxZVZoSjVVbVFvalNyd1g1ZndSZmFhYy1BVHYzNUo4MDJITkNjanpDeGJGQnpjcWt2cVhJbHFFNkl2YmxyLTU5M3hvdkhCZFpkUlNzTkVxRE1keUVUR0ZLTjdYRTNsNlVEVGFSZFMzd9IB1gFBVV95cUxPM1RoYm1kcFNFRENpT2VNU2tueXd4a2tXWmpyZEd0eXFzUDU4NC1JZ2Z1elJ2T19vdmNMV3BZeUZPYlNqdUNOV25Za2tCQUdvdG1MUHl2MGIxQXRVUHdvRXYyejZxU1hkNDFNNjNmeHp2SkJ5VURvU29CZGlRT0xlcWRXOWN2Q09lQ3RHellySEFHQ1RNbXk0OTZRSzhndXY5NUlIWms4bjNsVzFSb2VkWG1OYXJEYTZmOE1rUmZMdW5BM25QdUg4c2RXQmp1R2pBdXJPaDFR?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "walmart-2026-12-04-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Walmart's Growth Strategy: Supply Chain Modernisation - Supply Chain Digital",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTRHV1l4WUQyYXNoRXFrVldEY3hDNTFCTW03RS1ZSVM5TlFPaUxqamphcE9NTzVzbm5hXzhMc0RKdGhkSFNSbUx1d3U0Xy1rN0pWM0EyamhnZU9WOUhidy1HbjB6SUFsOUhSZTByTGp3M3ZBcEpmbXdaWXFEN05Jd1hQWndLcFUxbGlJSEVxaGY1WWRId3FfSjlkMW1PV2U3My1n?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "costco-2026-12-04-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Costco Stock Is Gaining Friday: What's Going On? - Benzinga",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFZGSnJSMXE3S1NzRWJQNEMwd3NqZVkzSEpSVi1zMEtHRWc5VXAtQTZYTHZ0ZVJVZW51UzZVcUluM2xCcURzS2hlUlVpazNsNTNYR0ZTeUNkQlFwbXVtWC1WWnJFSU1hbFNZRGMwUVVnN1ItRURNMkVzUVk4T2FJbVRmbnh6aFVCekRoMjVkbngxLXYwOW9wRXVLTmV6a3JUTDNJMGtyMGF1Zw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 17,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 17,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 4
+      },
+      {
+        "id": "walmart",
+        "count": 3
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 17
+      },
+      {
+        "id": "food_safety",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 267,
+    "dup_title": 103,
+    "too_old": 100,
+    "gate1_blocked": 8,
+    "gate2_blocked": 15,
+    "passed": 41,
+    "pass_rate": "25.0%",
+    "gate2_block_rate": "9.1%",
+    "gate2_samples": [
+      "Archer-Daniels Midland Co (ADM.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance UK",
+      "What's the Company Culture Like at Mondelēz International 2026? - Built In",
+      "What's the Work-Life Balance Like at Mondelēz International 2026? - Built In",
+      "Amazon, Walmart, Target face a $1 trillion problem shoppers may pay for - TheStreet"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為好市多、沃爾瑪、Bunge相關動態：「The Zacks Analyst Blog Highlights Costco, Walmart and BJ'...」。主要關注主題為產業通用、食品安全，市場情緒中性。",
+    "signals": [
+      {
+        "text": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club - Z...（產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Form 4 Bunge Global SA: Kellie Sears (Chief Human Resources Officer) For: 1 D...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
