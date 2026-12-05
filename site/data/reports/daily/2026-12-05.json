@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:42:19.022533Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "walmart-2026-12-05-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Why Walmart, United And More Are Under FTC Investigation For Surveillance Pricing - Engadget",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUF9lb2dNby1jZHg3YUx6dWo2OU5mSGRaWTUzR3BqSnF3ZkVoNk1xTE41elZpM240UklqLV9VOTZtc0hnMHMtc3JPTGdKT1V4Yi1ZSWFxUGdwSERDTGI4b1hxTzIzOWhRWGg2T3pPc19KVDlUVHdvUnItTDZaeVJXMkZDQzFSYnVzMkJ4MHowcTQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-05-009",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Consumer complaints of undeclared allergens lead to USDA warning for chicken sausages",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/consumer-complaints-of-undeclared-allergens-lead-to-usda-warning-for-chicken-sausages/"
+    },
+    {
+      "rank": 3,
+      "event_id": "tyson-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tyson Foods publishes executives’ 2026 compensation; founder’s grandson gets $67.24 million as board chairman - The Arkansas Democrat-Gazette",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWFVlTndFT09IWTlaeFQ0RXJGdEZoNlduWUZWMUpuWEM2c2pXQnl6WHpaMXd1TTk4UmR1TXpKTzVOSXlKTEM5OVlWSWxsWFlPamgyRXdzZ2tIZV96bEdkSHZmemFEUzFvd3FfVXpPMlFPS0NRbzRPX0lzWVBBY3ZDQ2g0ZFZ1UENvbFU2eDdyS3BuSW1H?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tyson-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Trial date set for Tyson Foods semi driver accused of stabbing another semi driver in the face - KCJJ",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJzc3hBRjZOUTljX1plU1AxcmVVWGxIQXlPd3ZFOUhHZ1NxZlNubjFiZlNYdm9nVjdDQTBrRGJnS1BpTXV5bkRmNHhfUG5nQlJzSU40NTVETk82elE5aVcyMVIxWW1mQ2xfdUFXdUM4OGpmZkFMYk1seTBtcGd4M3djeDBwRlV1b2pxem9kUjNXZXZwLXhGQlRKdWJjWmxhaGc1ZGFoMkl6OW5SQ2JnMXlkdFJIVTlQTlYxQThWNFJ0N2wxc0xFdFJQUQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "costco-2026-12-05-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "9 New Costco Finds to Upgrade Your Holidays — From Cozy Dinners to Crowd-Pleasing Appetizers - Food & Wine",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hUUY4aXMtOFFSVE4zVk8tUzhGdnZvTG5fWW41Zm9vTjZ6NUVFTm91S2JQWHV4a2wzdWRwYkdyVnFTRTZ3RDdmWTFwSE40MjZUbkRSc01QYmtlcjVyN3JGOWpONHNaOGNnLW9aV2p5YWlfbUh0RkE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    },
+    "health_wellness": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 10,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 9,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 4
+      },
+      {
+        "id": "tyson",
+        "count": 2
+      },
+      {
+        "id": "walmart",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 8
+      },
+      {
+        "id": "food_safety",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "health_wellness",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 267,
+    "dup_title": 118,
+    "too_old": 83,
+    "gate1_blocked": 7,
+    "gate2_blocked": 24,
+    "passed": 35,
+    "pass_rate": "23.5%",
+    "gate2_block_rate": "16.1%",
+    "gate2_samples": [
+      "Soybeans Pause After Friday's Surge as Archer-Daniels-Midland (NYSE:ADM) and Bunge (NYSE:BG) Eye Cru",
+      "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance UK",
+      "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg.com",
+      "Bunge to exit sugar trading after long market slump - Bloomberg (BG:NYSE) - Seeking Alpha",
+      "Bunge Global Plans Sugar-Trading Exit After Prolonged Slump - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 10 則事件，焦點為好市多、泰森食品、沃爾瑪相關動態：「Why Walmart, United And More Are Under FTC Investigation ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Why Walmart, United And More Are Under FTC Investigation For Surveillance Pri...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Consumer complaints of undeclared allergens lead to USDA warning for chicken ...（食品安全、產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
