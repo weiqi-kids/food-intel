@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:43:19.655921Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "costco-2026-12-06-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "How Much Do Costco Memberships Really Contribute to Profit? - Nasdaq",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFhiYUt0U01oN0Y5RjlIY1ljNWFQTVQ4U1dPdWg2bDB3Z2ZhQzRLazZoS1p4SVBDcWZnTkJCcGpnVGxZMnBsa01uY0ZXTXlGc01fTFA3b3UtaWdaM2FZN2FSanN3RkNJbWxRSUpHcU1odDE3MS1DdE5Ya3l4RU5ZaVY2a0NvS0RmX1NBakUxTDU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "costco-2026-12-06-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "How Much Do Costco Memberships Really Contribute to Profit? - Yahoo Finance",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWNUWWVyYjBHMlBZR0cxWXBBMXZZRVd1U0thbzJVSERhRjF0ZVJ5aFVNN2JjMHJKTlhyZ29iZzduRFRoc2ZxYk9aREt4RW5DTVlDeEhjYTZsWnk3bzlPaHU5WHBCSTZpcDhRZVFGWFRraDRvUUxDakZrVmN0TnJDdGtsRlBKM1NqMm5ySnA3elI4VFVTWE1SUm5tV1RvTmZhTnhpa202bEVOQQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "costco-2026-12-06-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "How Much Do Costco Memberships Really Contribute to Profit? - The Motley Fool",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc09NWThISXloSDlfTTktb0xEMFRBd2pDSTUtWUVLNV9wWjB1QThPTWw3YVNiUGdMVEFPYlJMWWEyY2pidEFUeTc1V0xuWUJaMnFiY2w0cVdMVzgyYmt0S0tnWkk0V2RDSzltaGdDcDVQNXo0UWpXNXcwTlFlQnd4dEQ3ZlE0ckVzc0RrNW5EaTkxbDU5b2lUcXdYc3NjaU9UTXdj?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-06-008",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Cheese recalled in Canada because of positive test for Listeria",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/cheese-recalled-in-canada-because-of-positive-test-for-listeria/"
+    },
+    {
+      "rank": 5,
+      "event_id": "walmart-2026-12-06-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Dorchester County Sheriff s Office hosts debut Hero Holiday Shopping event at Walmart - WCIV",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMjFuSkFyRzZXeUtDQ3RCRUtvdHYzRERSbFZyX3BmZmpTSzdVY0pWQzdhZ3hhODhjSnlpZi1yUkJ1QmNReGhfVHhhclpJVzY5bXFLbWxWcDAycDVTaGZBYVE5ZzIyT3dHNDl2RmlvR3drMGphSlFGNGhLbEZ4SXkzbVNmNUJROWpDRXdmX3N6VG1jNjhHTUU3NVdRdkxIb205cVRFeFJ2UjNYRnNpRmFVQ0JqaG1Rak0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.33,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 7,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 6
+      },
+      {
+        "id": "walmart",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "earnings",
+        "count": 3
+      },
+      {
+        "id": "food_safety",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 267,
+    "dup_title": 125,
+    "too_old": 88,
+    "gate1_blocked": 9,
+    "gate2_blocked": 24,
+    "passed": 21,
+    "pass_rate": "14.8%",
+    "gate2_block_rate": "16.9%",
+    "gate2_samples": [
+      "Archer-Daniels-Midland Has Gained More Than 15% This Year, but $1,000 From a Decade Ago Is Worth Les",
+      "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance UK",
+      "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg.com",
+      "Bunge Global Plans Sugar-Trading Exit After Prolonged Slump - TradingView",
+      "Bunge Global to exit sugar trading as global market downturn weighs on earning - ChiniMandi"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為好市多、沃爾瑪相關動態：「How Much Do Costco Memberships Really Contribute to Profi...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "How Much Do Costco Memberships Really Contribute to Profit? - Nasdaq（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "How Much Do Costco Memberships Really Contribute to Profit? - Yahoo Finance（法說會）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
