@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:10:55.292291Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-07-032",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "FDA cites two New York seafood companies for HACCP, sanitation violations",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/fda-cites-two-new-york-seafood-companies-for-haccp-sanitation-violations/"
+    },
+    {
+      "rank": 2,
+      "event_id": "adm-2026-12-07-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland Company (ADM) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMk1hZUJVVkJtdm5MQjctQ2s4UmRjMEJVVUNYc1FUZXk0dlI1RzNJazIwb0dlT3VydHV6WGhSbU5hbEpQZjlmeGl5Q1VJcDZFdzY2Ym56M2xra2FQdGQxYjQwMXdMeHhzZWhOWGlkdHBkRGxlbFpIbnViZ1hORFpSWmVvYnotTzlfSU53cU1jTXE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "adm-2026-12-07-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland price shows more negative signs - Forecast today - 07-12-2026 - Economies.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWlBSZmplRl9WaFVZNi1ZSFZUWU9DRWhNQnZMR0tCb2xnUGk0LU4tUnFZTWp4WDB6clVkVHdGd1Qwelo0MjYzeW8xMUZ5YlJtbFZjLTh1dF93MHdkcEFEeXphM05SNEFRcF9xR0FWbWo2Q3FOMmt1bklBUjBhTGN4RHNndWRFQXJMUUsyQUdXTEwzN091YlU3N2ZUMzJTaTFSUW9ZcnNQeFVPQTZJVDVsXzYyV01McHZBcFJTbU5rRmoycy1SOWNUVjhleTRyRnRoRFZ6SU92TWtCQnFxS0xPXw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "mondelez-2026-12-07-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mondelēz International elevates Sagar Malik to Ecom Marketing Lead - Biscuits, Beverages & Candy - Exchange4Media",
+      "companies": [
+        "mondelez"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQy0zUWZCOVF1OGRiUXgySy1QTWx3M2pRdHZ6UEVPRnM1dlJUUnNzeFkzYUVzWkNETlNjQjVpU05ZTVA0WElNUXlzMkFIcmZaR3VCSHQzUGxfcjJNSG9xcjVNMjg2NGxuYTRWaVdLRXRBVmZ0U09qdU1kN0k4Z0V2R09HNDZzUnR2d0JlYTRYMGpVQklsZjBDTE42WG1yWnNpSm1ta3NBYTlNTWcxVGlzeWFKV3l0SENXaER5YlRJcTZlMXhYek9COVktdnJ5TGJ4NEdZb0VhVFFVM2RBR19saDdhb0VXS0Nnc1U0?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "walmart-2026-12-07-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Walmart highlights holiday toy trends and must-have gifts - Mass Market Retailers",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa3pKS19IdzROcG8xT2c5LTlQbS1SeWFHLXU1U2RvOGw0dWFRWU0wUE8xZVRZYkZXWVRZSWpaM0NDVHZfNVQ3QnF1Xzl6ZkNRc09jT3BGMFEyMFg4SmFaM0hFZnJpQzl1dGlldFNyV3o5RG5hRzZDMFJZb1dDUjFzcmtLYmtIV3pLaHhuNU1UU1B3Vzhz?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "consumer_spending": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "food_inflation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 34,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 29,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "walmart",
+        "count": 8
+      },
+      {
+        "id": "costco",
+        "count": 8
+      },
+      {
+        "id": "adm",
+        "count": 2
+      },
+      {
+        "id": "mondelez",
+        "count": 1
+      },
+      {
+        "id": "general_mills",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 25
+      },
+      {
+        "id": "food_safety",
+        "count": 4
+      },
+      {
+        "id": "consumer_spending",
+        "count": 1
+      },
+      {
+        "id": "food_inflation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 266,
+    "dup_title": 106,
+    "too_old": 83,
+    "gate1_blocked": 8,
+    "gate2_blocked": 28,
+    "passed": 41,
+    "pass_rate": "25.6%",
+    "gate2_block_rate": "17.5%",
+    "gate2_samples": [
+      "Archer-Daniels-Midland Has Gained More Than 15% This Year, but $1,000 From a Decade Ago Is Worth Les",
+      "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance Australia",
+      "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance UK",
+      "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg.com",
+      "Bunge Global, Nestle Place First Resources on Grievance Lists Over Deforestation Concerns - marketsc"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 34 則事件，焦點為沃爾瑪、好市多、ADM相關動態：「FDA cites two New York seafood companies for HACCP, sanit...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "FDA cites two New York seafood companies for HACCP, sanitation violations（食品安全、產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Archer-Daniels-Midland Company (ADM) Options Chain - Yahoo Finance - Yahoo! F...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

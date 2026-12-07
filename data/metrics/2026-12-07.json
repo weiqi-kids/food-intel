@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "total_events": 34,
+  "by_company": {
+    "adm": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "mondelez": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "walmart": {
+      "count": 8,
+      "sentiment_avg": 0.0
+    },
+    "costco": {
+      "count": 8,
+      "sentiment_avg": 0.06
+    },
+    "general_mills": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 25,
+      "sentiment_avg": -0.02
+    },
+    "food_safety": {
+      "count": 4,
+      "sentiment_avg": -0.25
+    },
+    "consumer_spending": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "food_inflation": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
