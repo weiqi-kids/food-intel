@@ -1,0 +1,16 @@
+{
+  "total_raw": 268,
+  "dup_title": 87,
+  "no_date": 0,
+  "too_old": 82,
+  "gate1_fail": 15,
+  "gate2_fail": 29,
+  "passed": 55,
+  "gate2_samples": [
+    "Archer-Daniels-Midland Has Gained More Than 15% This Year, but $1,000 From a Decade Ago Is Worth Les",
+    "Archer Daniels Midland (ADM) PT Lowered to $80 at Barclays - StreetInsider",
+    "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance Australia",
+    "Bunge Global, Nestle Place First Resources on Grievance Lists Over Deforestation Concerns - Moomoo",
+    "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg.com"
+  ]
+}

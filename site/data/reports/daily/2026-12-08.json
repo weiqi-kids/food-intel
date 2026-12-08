@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:54:50.395381Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "walmart-2026-12-08-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants - The Motley Fool",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYi1XcTdFMGtISUZsbDhZN1YxTFhLUzJrMGdCbkxEZ2IwenZoS0RFRjM5VFZhRGFCc1B2ZWhJRFRRNXA0OHBNUlY4OGhtWE1fNS0zRHA4YndRUjlhNTBOcTFKQU5IcW9tTVI2YjRZcjRKUnNDQkhGdVR2QmJsYjlsUjQxMklpR1JXTDZ1SktwNVdobVE3eXZrRGk3WkFaSWdjenI0OU1hNGhnazdmbEhJN0hRdURWaGhnMmxOc05vM0ZxOU1QbzNMcFJzRQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "costco-2026-12-08-027",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Costco Wholesale's Fiscal Q1 Earnings Have Limited Upside Potential, Oppenheimer Says - marketscreener.com",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMGE0MldhSG5kVVhKNDFoOS02elNzUTJDc1IyMDFOVXZrUXF1djhaZkxTNlVmSFhSU2hSMHRVak90RjlrbEp4anowY2N3ZmYzaEtrNE01SE9ZMHpsa0wyM0JEenlsSHIxS0dYRmtYeFdWaUg3cmJUeUVHWk5lSHY4cHB1QlpoX1E4TkY1N2g3RmFQN0hkd2tTOGFGMmVMWmVyTHN3NUUyT0lpUndDSjVSUThRZjBVMWY0bkVOZERJODVLeDAyVXRrby1vREZ4NUJTX2RR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-08-037",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Egypt’s food industry exports hit record $6.8bn in 2025 - Daily News Egypt",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdnQ5SFJONU1KX0pXSGMtNXNBbWlRU0tfUTJTbmpaa2RIU1M0S3NyT3lEcFJwOUVDZEJVbzc4UlA2R3YzdEdIVXpwSVdtcWRTVm9Fb21PeW5WcWFoWVhyT1VVMEVuZUwtVUp0Vk83ZWpYVVU5QVZlT1FyYTgxRjhKOWlzM05aS1Nmam9aZEEtc182NjczUS1R?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-08-045",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "California Dairies turns down three FDA requests for wider milk powder recall",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/california-dairies-turns-down-three-fda-requests-for-wider-milk-powder-recall/"
+    },
+    {
+      "rank": 5,
+      "event_id": "adm-2026-12-08-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Barclays Adjusts Archer-Daniels-Midland Price Target to $80 From $90 - marketscreener.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1dqZ3hKdVk4T1Y2YWNjQ09yUlpON3NkeUlVaTNDT0dETHpEZjJGdFVjY2c3UERqbUpJU1lVZVBNc3VXSVI0VWo1WjZYMVIxdnFkR1BleWJnZ3E4RWpKMlhmSEFMVkNzb1lxMTh2T0tDdWpkTkZmN1RVVlRfLXlIS1VNTlprV0g3TGJzMXRuT3U5THJldWt6RXp1SmlNQ0NzUnZvak9pTFhJcnBfOFAwWGV5UHh6S0dXSzc0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 45,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 8,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "health_wellness": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_inflation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 50,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 44,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "walmart",
+        "count": 11
+      },
+      {
+        "id": "costco",
+        "count": 7
+      },
+      {
+        "id": "tyson",
+        "count": 4
+      },
+      {
+        "id": "adm",
+        "count": 3
+      },
+      {
+        "id": "bunge",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 45
+      },
+      {
+        "id": "food_safety",
+        "count": 8
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "health_wellness",
+        "count": 1
+      },
+      {
+        "id": "raw_material_cost",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 268,
+    "dup_title": 87,
+    "too_old": 82,
+    "gate1_blocked": 15,
+    "gate2_blocked": 29,
+    "passed": 55,
+    "pass_rate": "30.4%",
+    "gate2_block_rate": "16.0%",
+    "gate2_samples": [
+      "Archer-Daniels-Midland Has Gained More Than 15% This Year, but $1,000 From a Decade Ago Is Worth Les",
+      "Archer Daniels Midland (ADM) PT Lowered to $80 at Barclays - StreetInsider",
+      "Archer-Daniels-Midland Company (1ADM.MI) Seasonal returns chart - Yahoo Finance Australia",
+      "Bunge Global, Nestle Place First Resources on Grievance Lists Over Deforestation Concerns - Moomoo",
+      "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 50 則事件，焦點為沃爾瑪、好市多、泰森食品相關動態：「Amazon.com vs. Walmart: What Revenue Trends Tell Investor...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail...（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Costco Wholesale's Fiscal Q1 Earnings Have Limited Upside Potential, Oppenhei...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "原物料成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
