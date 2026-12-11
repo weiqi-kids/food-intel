@@ -1,0 +1,16 @@
+{
+  "total_raw": 270,
+  "dup_title": 104,
+  "no_date": 0,
+  "too_old": 84,
+  "gate1_fail": 15,
+  "gate2_fail": 23,
+  "passed": 44,
+  "gate2_samples": [
+    "What Does Archer Daniels Midland (ADM) Need To Prove After SEC Settlement? - Simply Wall St",
+    "Archer-Daniels-Midland Has Gained More Than 15% This Year, but $1,000 From a Decade Ago Is Worth Les",
+    "ADM - Archer Daniels Midland Co Latest SEC Filings - Finviz",
+    "SEC enforcement chief explores lessons learned from ADM accounting case - CFO Dive",
+    "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg"
+  ]
+}

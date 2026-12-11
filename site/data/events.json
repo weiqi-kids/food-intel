@@ -1,5 +1,768 @@
 [
   {
+    "id": "costco-2026-12-11-001",
+    "date": "2026-12-11",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco tops quarterly estimates on resilient demand heading into holidays - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnhDSF93VUllRkViRnhLbExEMEYtVDBuaWtUZW5VT2hnMXBFWEZGY3hrNzBLOENhU1RsWVdpY3lQSmZ0SnpZWTZxLURNNHBZTDhhOUF4cVV6VURDYi0zVTNGcEZZZ0tpeFZGcnQwRE",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnhDSF93VUllRkViRnhLbExEMEYtVDBuaWtUZW5VT2hnMXBFWEZGY3hrNzBLOENhU1RsWVdpY3lQSmZ0SnpZWTZxLURNNHBZTDhhOUF4cVV6VURDYi0zVTNGcEZZZ0tpeFZGcnQwREtEU0RsVmxPV2k2ZzZXeF9CelVRYmFtVEtlSW83WFBvSV92eDhuVm1xWG5OcUVfRk9yRFVoa1RYUzFHODhPOUk4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-10-001",
+    "date": "2026-12-10",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Archer Daniels Midland (ADM) Stock Moves -1.10%: What You Should Know - Nasdaq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjFNRTZ6SmVydGhRNXVHVEZCWHhGWWdKN2lnUmk5ZExrcUQ1bE1ic0NLX3lSaTdENlRMZXY0N2dWZklaVTM2dXRaTjZ2UWN2T0xuaUpwV1p1cTJrOHJnZmZhS09JeUZzMUtCU0RxY2",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjFNRTZ6SmVydGhRNXVHVEZCWHhGWWdKN2lnUmk5ZExrcUQ1bE1ic0NLX3lSaTdENlRMZXY0N2dWZklaVTM2dXRaTjZ2UWN2T0xuaUpwV1p1cTJrOHJnZmZhS09JeUZzMUtCU0RxY2lwTS02Tm9uWHRmVnRaakdLOGpaM2x0NzV0SmhsRk1TNHpDRkROaC02ejN2MA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-10-002",
+    "date": "2026-12-10",
+    "companies": [
+      "adm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Is Archer-Daniels-Midland (ADM) Undervalued After The Broadwing Energy Approval? - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGFXelVUaHJDYjEzS3pFMV9FWFREeTZnc25vem9RMlptb0NLRUs2b1o3SDJFVjI3NmxNVjhaaHdjVEJPanBaZldrZElZdTRrMnY4VWhnV2hhMS1EQjRIcXNaakdNRWpTa0prOG5MeX",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGFXelVUaHJDYjEzS3pFMV9FWFREeTZnc25vem9RMlptb0NLRUs2b1o3SDJFVjI3NmxNVjhaaHdjVEJPanBaZldrZElZdTRrMnY4VWhnV2hhMS1EQjRIcXNaakdNRWpTa0prOG5MeXN3OFJPXzg1S0FRQnNfbDZHZ1g1d1BZMUl6QWJoY2d4RXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-10-003",
+    "date": "2026-12-10",
+    "companies": [
+      "adm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Archer Daniels Midland : Proposed ADM Carbon Capture and Storage Expansion Reaches Public Review Stage - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGcxT28zaVl6TEhSbGZIdVhCM0hRdHdZMXc4LU5abkJQVkZTVEstSno3ZzFXclN3a04xbHpESlliWFZ0UFBsTUdrdGpzQkkyVml2WjBOdll4NUFmT1ZoOExUUHJLMEJCTFpkc0hDTG",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTGcxT28zaVl6TEhSbGZIdVhCM0hRdHdZMXc4LU5abkJQVkZTVEstSno3ZzFXclN3a04xbHpESlliWFZ0UFBsTUdrdGpzQkkyVml2WjBOdll4NUFmT1ZoOExUUHJLMEJCTFpkc0hDTGZLTHliUEpJclRJcE9ucEJYU1o5UDVLWk9fb0RaNkRDQU5jLU94QXBYUlYzRi1TZzZpcEhVTkN3R09xLVVxSVEySmY3b1BiaVMyUU1uUzU2Ymh3bHhHUlc4cmlXM1NUYnlSUnFRcUp0NWRKT2Q4X2tzMFlETFB0dw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-10-004",
+    "date": "2026-12-10",
+    "companies": [
+      "adm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTQ0MXVFSm14a2ZfTEE3VWdWNG9LejVhVWxTdzU5NWdaMUdIbTZIclZOQkROOThNWU1PYTNocEpHZG51MGozd0xqcjBhR2dpaTVXaWpfSkJaX2JWSmdoQ2dJUW9jbFh3dWVtOWZwdU",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeTQ0MXVFSm14a2ZfTEE3VWdWNG9LejVhVWxTdzU5NWdaMUdIbTZIclZOQkROOThNWU1PYTNocEpHZG51MGozd0xqcjBhR2dpaTVXaWpfSkJaX2JWSmdoQ2dJUW9jbFh3dWVtOWZwdUc1WWZQVVVYRjhCVGJGcXJ4TG1WMFk5bEQwb1JvU01iel9mQ01STWVNRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-10-005",
+    "date": "2026-12-10",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Bunge Global (NYSE:BG) Builds Supply Chain Transparency With Latest Expansion - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQZjZmTXN5WU1XdjhkdXFZUy1rS2t6NkI5dVNkdmpiNXdDVzdSbTFKdmlKTTlHVEpacnpIQUtsYVV2WHFoek5YOVoxZk9XVW1pSWRRU3Awbk1Sb21ES05GdXFtdVNmY2pEdFNxSWRvZl",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZjZmTXN5WU1XdjhkdXFZUy1rS2t6NkI5dVNkdmpiNXdDVzdSbTFKdmlKTTlHVEpacnpIQUtsYVV2WHFoek5YOVoxZk9XVW1pSWRRU3Awbk1Sb21ES05GdXFtdVNmY2pEdFNxSWRvZlhrTVc2Z2NHVG4yb1poSUNHYkwzNnZmczNBczRwR3FPRlVkRXhOWUNIX0RFemUzVDQ4Zm85M1JMZzZUM1lodzdBYVVlLVlnZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tyson-2026-12-10-006",
+    "date": "2026-12-10",
+    "companies": [
+      "tyson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tyson Foods chairman receives $67.2 million in 2026 compensation - Winston-Salem Journal",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzdSY0h2RlV0eXRFak96YlV1WEJMT0hFVlNCeXdSemtYTXFGb2NiV085V0tnSGhiN0pyZDJLYXlHMkhZQ2g4ODBYVll6U19jem52V0Via0hlNnNnMEE0UjhKQTY2d1BCSGpsNFFnaD",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzdSY0h2RlV0eXRFak96YlV1WEJMT0hFVlNCeXdSemtYTXFGb2NiV085V0tnSGhiN0pyZDJLYXlHMkhZQ2g4ODBYVll6U19jem52V0Via0hlNnNnMEE0UjhKQTY2d1BCSGpsNFFnaDZXSFJSaHNMbHhDQXFsUkdQbEtMVXlGYnF3c0llWWt2M1hKVnBWZDVN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-007",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Mondelēz Expands Sustainability Pact With Circulate Capital - ESM Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUtDazJCRC1XRWxHazlSd0JiWmQxS0JuRFJOMmhXTzZtd3I1enhfOWdkQ01Mc2tud0JHcXlmVEcwOEVTdmI1XzFHdmxEQmZKSmNkVy1IZDRXZFNsOG04dUwwMTlzZnlDZkNYMjhZdG",
+    "sources": [
+      {
+        "name": "mondelez",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUtDazJCRC1XRWxHazlSd0JiWmQxS0JuRFJOMmhXTzZtd3I1enhfOWdkQ01Mc2tud0JHcXlmVEcwOEVTdmI1XzFHdmxEQmZKSmNkVy1IZDRXZFNsOG04dUwwMTlzZnlDZkNYMjhZdGQtWS0xRWp6Z2xxbEEzaVBKNlQ0N1o5b0hQckYtNTdtd2VVdEVHdHFZY1RsZHl3NmVCMWlvMURtVXlWdHlPSnBwNVdDTlB1UTNrQ255QUp4LXB4UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "uni_president-2026-12-10-008",
+    "date": "2026-12-10",
+    "companies": [
+      "uni_president"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Uni-President Unit to Lease Kunshan Production Facility Through 2029 - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPSm1Xd005aXlXanhYZWpZU3FRZ1ZIMDhkWWpTd0FYT3lJVlVLSVNRSFI5dVhNazU2ZUVpOFpnOXNNV2VOT3diRF9vTUNLRmhtMVRoNy1NZHh0X29rNWFkZkF3cW96V2lXT3VTQ2ZQWT",
+    "sources": [
+      {
+        "name": "uni_president",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSm1Xd005aXlXanhYZWpZU3FRZ1ZIMDhkWWpTd0FYT3lJVlVLSVNRSFI5dVhNazU2ZUVpOFpnOXNNV2VOT3diRF9vTUNLRmhtMVRoNy1NZHh0X29rNWFkZkF3cW96V2lXT3VTQ2ZQWTYwMHUtUVhMbWJWNnM5MXlLT19PZEFjTTY1TW5uSlJuV2g5VTJLRVdFNTZXNERZRG5ZSlRGejBwU2hZQlRMOUpfaTl2bWZJZEs5ZlloTlh3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "wei_chuan-2026-12-10-009",
+    "date": "2026-12-10",
+    "companies": [
+      "wei_chuan"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "WEI CHUAN FOODS CORP. Investor Conference - December 9, 2026 - finance.biggo.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnkyQ3Y3VWZ6Qmt5eS1iQTk0czBCdGxzeU83TFd0cUJqVHpUbzdzQVVkMVRMN2ZGcEtWWHEySGpUZ2g5cU9FNURUWDNDYm9lOHpuVVBadEZGRU9iZ1gyeTRlcFE3WkJma1p0bl8xOD",
+    "sources": [
+      {
+        "name": "wei_chuan",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnkyQ3Y3VWZ6Qmt5eS1iQTk0czBCdGxzeU83TFd0cUJqVHpUbzdzQVVkMVRMN2ZGcEtWWHEySGpUZ2g5cU9FNURUWDNDYm9lOHpuVVBadEZGRU9iZ1gyeTRlcFE3WkJma1p0bl8xODFjZ0xlR0tmOFh5NlRKVS1VSw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-10-010",
+    "date": "2026-12-10",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Walmart’s LEGO Pokémon sale includes deals on collectible sets - AL.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ0h1M1hvTEE1WFdlcVRFODRQcjBEMDBpbkJGb3k3cXNLNjgxOGFJNG55dlREVldXQmtrUmVfVi1tZ09SNUJiQU5RblhBczluRUdXTExrX0dpMDQ4c2NIdXZkM2o5SmJRMUlnVGFsZF",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ0h1M1hvTEE1WFdlcVRFODRQcjBEMDBpbkJGb3k3cXNLNjgxOGFJNG55dlREVldXQmtrUmVfVi1tZ09SNUJiQU5RblhBczluRUdXTExrX0dpMDQ4c2NIdXZkM2o5SmJRMUlnVGFsZFZSbHBSOEptMWs2VC11UWRJNUJQdk96SnNEdWdsNTAtM09zY0tUanRXbXNxYmNqVTJQVDVjQtIBuAFBVV95cUxQM3dJR3EzU3k1U0I1OTdfMjlNVnhYdzBqd21jY1ZTcjlvZ2pHUUNMYTc2R1pZeEZvdUNXdGNZZk91YzFaMXdCcTJSc3B5RDU5Ukw0ZmhHbDdwV2t6NTZ6NmpncThaNUMtLXdSeXB1LTZKYTQ2Z09JUndfclJmZzN3Qkk4TGNmTUc3QlM0blEzRV9OUWRJQjRsYThUbFNWQW96Ny0zVUs3S1ZJdVo5UkhPWjhPekgxVndX?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-10-011",
+    "date": "2026-12-10",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Lowe’s to sell appliances on Walmart’s marketplace - Retail Dive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXBjRVpKNTQzSDZxUGFLV1JwRDdQY21CZnBCamxWM1hHRHhZQlQ0YWV1Nks5S01QX3UyNExmSVF4OU8tbXdGWDZIZ3F3aUlmeTFFT0tXY29ldV91dG8xN0Y0WjZJbUJaNnc4ejhick",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXBjRVpKNTQzSDZxUGFLV1JwRDdQY21CZnBCamxWM1hHRHhZQlQ0YWV1Nks5S01QX3UyNExmSVF4OU8tbXdGWDZIZ3F3aUlmeTFFT0tXY29ldV91dG8xN0Y0WjZJbUJaNnc4ejhickU0U3ZyZm40WXNwT3lEQURqZHloUUdXdDl4dTdSaW1n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is Walmart opening stores in 2027? Yes, and here’s where - lehighvalleylive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkR5LVZjY1pPM2d1Z0ludG0yYzBGT3NpTnRKOXFpeTNKODQ4aVJwR1BmMGdBVUFncWlXYVdscVhDbjE2Z21zVkFZU3FNS19uSHV2UVowOTZXRTFSLXR3ZkUtUWpXWVpyMkZ5Q1gxeW",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkR5LVZjY1pPM2d1Z0ludG0yYzBGT3NpTnRKOXFpeTNKODQ4aVJwR1BmMGdBVUFncWlXYVdscVhDbjE2Z21zVkFZU3FNS19uSHV2UVowOTZXRTFSLXR3ZkUtUWpXWVpyMkZ5Q1gxeW9KRFlja2xxS1RvMEVnbGVCU3pCeW5uZlRPZV9vYlFOclZKUnRLS3k3Q21fX1RqbzJuWjJES0NkVQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-10-013",
+    "date": "2026-12-10",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart (WMT): Advertising and Membership Are Adding to the Retail Moat - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOOENjX2EwU00yMTlMNVJXQzVQN05fM0tveG92blc0ZF9NVDVuenFud01LRHBXcTBYUGQ4NDZsTjhqZV9iQ0VHV2ozdmlQcnBVYmtILTY3RFJwTS1iaEJmc1VPdll3Z1AtYXJ6WGtqTF",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOENjX2EwU00yMTlMNVJXQzVQN05fM0tveG92blc0ZF9NVDVuenFud01LRHBXcTBYUGQ4NDZsTjhqZV9iQ0VHV2ozdmlQcnBVYmtILTY3RFJwTS1iaEJmc1VPdll3Z1AtYXJ6WGtqTFNTcnFYRVBUdXVORWxqaEx4R1Vhdm1EQXk5X0tnQUJPS05FV2wyc0JJcWpvMkt3dk9yc21ab0NYWmUtM0w3RXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-10-014",
+    "date": "2026-12-10",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Punxsy Woman Charged With Retail Theft After Allegedly Under-Ringing Items at Walmart - exploreJefferson",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMF9rTjd6VGpTSlBFZFZmSjU4NG5VLVRVVWJOQ0w0djNiUGExNmRzRTBwTlgyNEZONWplSHN1TFJGWExIRDNNYzdwMVRIRFdWMXM0aE92TjYyXzh4ZS1UTkp4aHNlYVRmMlcxQlNWWE",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMF9rTjd6VGpTSlBFZFZmSjU4NG5VLVRVVWJOQ0w0djNiUGExNmRzRTBwTlgyNEZONWplSHN1TFJGWExIRDNNYzdwMVRIRFdWMXM0aE92TjYyXzh4ZS1UTkp4aHNlYVRmMlcxQlNWWEFDU2hTTG02S3R3SkdVOWZ4Vm1FTXFFMlMxbXlkcm00bUw4MXoxb1dRMk1wUU9Tb2g3LW1tLTdhcTBlUzlsUk93b2Q0YzAxOUxaTUZpN2F5UXhPOEFjLS1TOVhaN0pWdlAyQ3JXVVlsM3pvbWwzaHc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-10-015",
+    "date": "2026-12-10",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart stores to make price tag change. What Californian should know - Salinas Californian",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTHQyMzZmTkVjZjhfRWRYcjhGYXZBT1VCZ1ZsdV9iWUxkaGUyUWczbnBuazRieTU0UUNfc2llTk0tOV9zdjJIb2ZwVExBU09Wc3pXTkludFRGeVk4b21JUWFsaDJZYm9BNE1xUzVKZD",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTHQyMzZmTkVjZjhfRWRYcjhGYXZBT1VCZ1ZsdV9iWUxkaGUyUWczbnBuazRieTU0UUNfc2llTk0tOV9zdjJIb2ZwVExBU09Wc3pXTkludFRGeVk4b21JUWFsaDJZYm9BNE1xUzVKZDZZdlMtY0QyTVdVUDR6UXNxOURpNnF3cVB1ZXVRZDB0OGl2eHotVldLc21fdUEwRjVGYjd2ZnlsUGVBUDZzNTlWYi0yZWNObmx6b3RfLUFWRVVCLWFKYWxXSlhEMkN6MThVaEk2R1Z0b054aFFRYkVZRWVR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-10-016",
+    "date": "2026-12-10",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart commits $500,000 to tornado and severe storm relief - Mass Market Retailers",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFlQU1JjRWNRZXFvejJzSW44UGFKVHR5dGhuYllydkpwWFNRTlVJN2JqNzZGQk43WnBfTTgtVHFlVU50UE1JSkttY0Y3MmVKNy1xbHc3UHpzb1Z4MmFmTDZmbEoyQzhLbi1NUjhJYW",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaFlQU1JjRWNRZXFvejJzSW44UGFKVHR5dGhuYllydkpwWFNRTlVJN2JqNzZGQk43WnBfTTgtVHFlVU50UE1JSkttY0Y3MmVKNy1xbHc3UHpzb1Z4MmFmTDZmbEoyQzhLbi1NUjhJYWlQWnRFazRIVFpzWDRpcFBQZjhRZTdYNkpwdnA5Y295a0tkSGo5QkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-017",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRTd5b1NLYTZ4blc2Nmw0azEzbDZSTk9yazk3cTJqWEJFeE9xWmNMeEZPaVZleEpfdkpLRDFHQnNaR1l6MVRmaUZXQkdzaVBhMFBWOTB6cThjU1pWR0IwNlE4ajdfSXphenJLZG9VV2",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRTd5b1NLYTZ4blc2Nmw0azEzbDZSTk9yazk3cTJqWEJFeE9xWmNMeEZPaVZleEpfdkpLRDFHQnNaR1l6MVRmaUZXQkdzaVBhMFBWOTB6cThjU1pWR0IwNlE4ajdfSXphenJLZG9VV21pbTV5Q2ZDY0dmUl96eHU0bEwxb1haY0RELS1LRUJpLWdVOVVKQ08xZGw4RXNyd0Q5ZEVRMENIcUZNc3BVbmUzT3hRR3ZVakVaZEU0U01PZ0JlR0lBZ0E1N0p6SDhkOGtneU9udFZuN2ZzWGZMTmdOdTNUTThtUE0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-018",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Wholesale Corp. Q1 2027 Earnings Call: Live Updates of $COST Earnings, Stock Forecast - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXRVWko5cWxrN3E0Z1dqS01LVVh6bExkYnR6blJ5T0NPM2NOZVJsMkdiaGlISG0xbGhUTUktcEJUMktRcERYcmY0MGNKVXp1aUpkS3puY0FJS3d6Um9VNVkwUXlDd1FmeE4yRXZkVU",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXRVWko5cWxrN3E0Z1dqS01LVVh6bExkYnR6blJ5T0NPM2NOZVJsMkdiaGlISG0xbGhUTUktcEJUMktRcERYcmY0MGNKVXp1aUpkS3puY0FJS3d6Um9VNVkwUXlDd1FmeE4yRXZkVUZ4T1JEOHlJNGtnbHlOWDBjWEpWdDNpOTczeTVFd1NCSmR5MkE0NEM0SG1R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-019",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Is Selling My Favorite Japanese Snack in a New Flavor—and I’m Stocking Up - Allrecipes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjg4T2pEU3lvVm4zQWl6akRrMGczX2YxNGVRWHc4dzBuakROdExxc29pSzR0ZExpaGFRTGU2dllDamdHMHlJbF9YaGl4aVFjSkhBd1lSanQyQnU2U0V6NjhjUXJidWR1OGpMVThzbU",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjg4T2pEU3lvVm4zQWl6akRrMGczX2YxNGVRWHc4dzBuakROdExxc29pSzR0ZExpaGFRTGU2dllDamdHMHlJbF9YaGl4aVFjSkhBd1lSanQyQnU2U0V6NjhjUXJidWR1OGpMVThzbUt4a19aNUJwT1UxdUFTZVNtcGNUQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-020",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Just Handed Shareholders Five Years of Dividends in One $30 Check. At 52x Earnings, Even a $1,200 Bull Pulled It From Top Picks. - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxNSnVGSEh1X3huUkF1RlFfeWZTQ1kzNDJjVlhoWVZ4YzR3NWw4VkVMbWQ5N2I1TXF1R0xxVlg3UmtUY29aUGJ6YXlsaWk3RXhaWWVKd1d6Um9oc3d2c2ppNWtjRVdDZEpPNWtrZG4wcl",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSnVGSEh1X3huUkF1RlFfeWZTQ1kzNDJjVlhoWVZ4YzR3NWw4VkVMbWQ5N2I1TXF1R0xxVlg3UmtUY29aUGJ6YXlsaWk3RXhaWWVKd1d6Um9oc3d2c2ppNWtjRVdDZEpPNWtrZG4wcllLVUJ5WUV4MjVyZlN3N0toTERYZWtwYlloZkU3Qlk4UUJ2TUVNUkwtRU5BRmZtTmIza3ZINHVhbGI0VHhFdkNzN3lvR0JIaVR0SVRHODR2Y3ktWmt5SHh3TEItLUxrcUk3ZWdUQkVPbG9UQ0gxY0FXbS1DNXNuMi01c0VZOGNTS1Fad2piVm41Mm8yaV9MaVZONWNF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-021",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "positive",
+    "title": "Costco Higher Profit Driven by U.S. Sales Growth - WSJ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQOG1oQ3BIaXA3ZHFxcUNuR0FObnlqSDA3cVhCanlnN2stLUowUE52ZWhscmdCR3dGQVlpV2R5VEVvaXNSMVJLYm92NjJYTUVFOWRPV0hNV1NFODRNWG1IbThjamRMOEVNNFJtdk9OU1",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOG1oQ3BIaXA3ZHFxcUNuR0FObnlqSDA3cVhCanlnN2stLUowUE52ZWhscmdCR3dGQVlpV2R5VEVvaXNSMVJLYm92NjJYTUVFOWRPV0hNV1NFODRNWG1IbThjamRMOEVNNFJtdk9OU1BmaGttYUZjUVJHTzBscF9ZX0tjeV9LQmJfM1dNRUlnUHF6UXlkX0VIUjdR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-022",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Costco Wholesale Fiscal Q1 Earnings, Revenue Rise - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPMktraW9NWU5wamdOMzNyRWIyVExOaFotNHQ0b3NzVERjWXBGM3ZuNjlGQ1NVM29KN3AyRFpxYVBFREFVUHMxa2VpVWVVS3dOdllXRFJxU3VkWjNlbFBCeVlNdkltNDU5S0g1OXRCd0",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMktraW9NWU5wamdOMzNyRWIyVExOaFotNHQ0b3NzVERjWXBGM3ZuNjlGQ1NVM29KN3AyRFpxYVBFREFVUHMxa2VpVWVVS3dOdllXRFJxU3VkWjNlbFBCeVlNdkltNDU5S0g1OXRCd0Rma0ZITHBhQ2pZR1ZPZW8tbHctbDBlM3lpUFZpYVJyYmtzRWplN3FLZ1o0cnhObWZnb2tv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-023",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco’s slowing membership growth puts a damper on earnings - Modern Retail",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGdjdmhkT2ExRVV2cnQ2ZXFoUlFHdEx0ZzNRXzBwQkkzU1E3bV82dDZZZF9xLTJoNmNLMHk4MFJpMlhQbGlsSVdvYlVEaVJhLWVtOTl1b2hjeTBReW1hZEszN0RkNTJhUGhuWUZsaW",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGdjdmhkT2ExRVV2cnQ2ZXFoUlFHdEx0ZzNRXzBwQkkzU1E3bV82dDZZZF9xLTJoNmNLMHk4MFJpMlhQbGlsSVdvYlVEaVJhLWVtOTl1b2hjeTBReW1hZEszN0RkNTJhUGhuWUZsaWxqaE14c0ZhLTdQMmVXcU50eVhvcXhKcWt1a1FtNkpMS0g3U00zaXp5b3V2SWlTOWlj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-024",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Costco: Fiscal Q1 Earnings Snapshot - KVUE",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUNiMWh0dnlwRkpfOGt5XzR0a0U3Q2ZRYWNRNTA0SlliSjBkSTkyVzJYbE4zZ1QtWkNzb3ZvNW03WTZPNFFxRHRDc19zMkRYRGxUMEhveHBhcWl0aW03SHZZdTJuWjVVWklXVnlXWn",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUNiMWh0dnlwRkpfOGt5XzR0a0U3Q2ZRYWNRNTA0SlliSjBkSTkyVzJYbE4zZ1QtWkNzb3ZvNW03WTZPNFFxRHRDc19zMkRYRGxUMEhveHBhcWl0aW03SHZZdTJuWjVVWklXVnlXWndZSVhiWjhwbVF5NHpmZ3oyejhzTFU1V1hVVU9kNzJQVElJTTNGMWZ1WlZfV3B2STd6SkhUeTRFWmdXWmJrNW9YU2pYQ05UMXpKNERoOFRYbmVncUVDc3pPUE43bTY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-025",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco profit jumps 26% on strong sales and one-time gains - Mass Market Retailers",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFIycm5uMzdhWTk1N1JRS1RnNXdZeTU5bldvOGR0aWtVQ2YwNld2T0I0NjY5RmJKTi1ia1JpeWVWblE2SENlUUFHUnR4MUVtV1BZT0U5bXdmTUZzN01HWGVJYzRWbFFRcXk4NThoRU",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFIycm5uMzdhWTk1N1JRS1RnNXdZeTU5bldvOGR0aWtVQ2YwNld2T0I0NjY5RmJKTi1ia1JpeWVWblE2SENlUUFHUnR4MUVtV1BZT0U5bXdmTUZzN01HWGVJYzRWbFFRcXk4NThoRUxXMGtQMTZWNkZyY3pSdGsydWRpckhCb0lDOUk4R3ZvWVpiemhD?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-10-026",
+    "date": "2026-12-10",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Costco Wholesale Q1 2027 Earnings Call Transcript - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEZqNzctQjhoNHlKTkE4Rk9lN0NRa3F4aFQwYjNaRlBxM0FvRVZuQzdZT00xdTVRTGJPR2N2d2tkTDhTWmh3eXJDYjVyckdLbzJxbENfV1dUdlpUeU9YRjBMY0dTbEZ4UEsyd2FvWm",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEZqNzctQjhoNHlKTkE4Rk9lN0NRa3F4aFQwYjNaRlBxM0FvRVZuQzdZT00xdTVRTGJPR2N2d2tkTDhTWmh3eXJDYjVyckdLbzJxbENfV1dUdlpUeU9YRjBMY0dTbEZ4UEsyd2FvWm5tQmZUSXBzTUlIZDJ0MDRrT200eThDSDRKajROMndOdUFfbi1aVXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-027",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Protein-maxxing for kids? How functional ingredients are changing children’s food",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/g8gqs9_S-oUI_nbjp3w6rh4nzSl8L_CtBBJTjUZ1E3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDg3NDYyMzQwLmpwZw==",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/functional-ingredients-kids-food-protein-probiotics/876988/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-028",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mars, Danone partner on regenerative dairy for ice cream and yogurt",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/hCd5R-3Vgs94A5Hi8cYuLCITC2k9QE1O5-llbQz-nms/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hc3NldHNfTVMyMDQ5MTU1XzAwMDAwMV9jcm9w",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/danone-mars-regenerative-agriculture-partnership/876952/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pepsico-2026-12-10-029",
+    "date": "2026-12-10",
+    "companies": [
+      "pepsico"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Of8ELo6tNNljTK44nOavd8TV7JPsSgkqBc5xxU9yMbI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzgzMjIwNDAwLmpwZ19y",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-030",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Alcohol consumption is falling. But there are still bright spots for c-stores.",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ej0ETK9Offp5XggrRV4kA89Qj8IrQLR7IlDkee_Jipg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTEwMzg0MTgxLmpwZw==",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/alcohol-consumption-is-falling-but-there-are-still-bright-spots-for-c-stor/876601/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-031",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Industrial CT Scanning Is Turning Food Texture Into Measurable Data - Food Industry Executive",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOX3hUeVVWVXVsdU9NOG5Hd0MwNW9wTk5JU2twM2NaSHVQNEM3MEs5ZnNhRXZRdGFsTmtpaHVlQXdLaEc4ZzhjbThVdmZBTEpRZXZ1TE95Szc3bFA4TmRPQy1BYXptQWFWdjFaLV9QTm",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX3hUeVVWVXVsdU9NOG5Hd0MwNW9wTk5JU2twM2NaSHVQNEM3MEs5ZnNhRXZRdGFsTmtpaHVlQXdLaEc4ZzhjbThVdmZBTEpRZXZ1TE95Szc3bFA4TmRPQy1BYXptQWFWdjFaLV9QTmJCb1Z3eFJnM1piT283VHVLel9OWHNQNTVOUzI1dnpfZFI5Rm5jS1Rta3drVzc0RTBZMGZTZDBYbjlBR18yXzVPMmkzbDU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-032",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mealworms, mushrooms, cultivated meat: Petfood Industry News Quiz Dec. 4-10 - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUlMd05hV3BMU0M0cVJqRnVFRUtIVmZsZFBlbTdHS0pQTVVtTmlBRTcwLWc4aEw5WEctMm1LVlpFTWFMcVRXYUpiQTNKWW1SSmk3VTRMZ0FGTWozWHlQS29tY1JEbTJGM0JsZEFnUF",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUlMd05hV3BMU0M0cVJqRnVFRUtIVmZsZFBlbTdHS0pQTVVtTmlBRTcwLWc4aEw5WEctMm1LVlpFTWFMcVRXYUpiQTNKWW1SSmk3VTRMZ0FGTWozWHlQS29tY1JEbTJGM0JsZEFnUFJaeGdodHhpQ0w3UGpSTzhGeWVXMDd0aXpTdGtBSU9PNmhjVEpFekJaQW1tZVJKSnZaQmFDb2R4QjB1TjFKMFE0MTdCR1FYYkNTX3FrUHlTZFJqZGl2ZmhycElJUjdlYWNkTHBLRHBlNzItV0tV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-033",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs - The Press Democrat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPeG9oTWJjV0lZbk5XYTlIUU1FcWJUNndkcTNuMWRpQWdBVGJNeHpSZmlEUXRnZTJBZHJSUklyRUVIemhjdWlqdmhYdUg1dG9WTFpGVEY4bk1mcVl1RDlhaTl6T3F3RzBFdi14UEhfNH",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeG9oTWJjV0lZbk5XYTlIUU1FcWJUNndkcTNuMWRpQWdBVGJNeHpSZmlEUXRnZTJBZHJSUklyRUVIemhjdWlqdmhYdUg1dG9WTFpGVEY4bk1mcVl1RDlhaTl6T3F3RzBFdi14UEhfNHlIa1BITDJkNkE3UEIxVEZHY0prLWFNNlpobGRBSzYxcHM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-034",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Global pet treats market forecast: $57.51B by 2031 - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUpubGpGblJWeklFdHJnbU14SkFfcGYwT0ZaMThscVNCel9ieC1xQkp1TnB2QTMtcWxJV3BhVHFXQkMxOUtESk1wLU9raVoxUFA0YkoyWnZ0VUZMUFpsd2RzSlZaYWxMdmhreWgzTW",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUpubGpGblJWeklFdHJnbU14SkFfcGYwT0ZaMThscVNCel9ieC1xQkp1TnB2QTMtcWxJV3BhVHFXQkMxOUtESk1wLU9raVoxUFA0YkoyWnZ0VUZMUFpsd2RzSlZaYWxMdmhreWgzTWt1bjUxVlNpX0EzWDlScFNVZTlTUlJiNFRMbk5oU1FFRmhDR0lONDBVQVh4c0pldGJIRERzTFh0aTNPMktBcTUzeGpkZUd4T3lYTjJsYlhocUI2VGJQdUtQVXFOd3BkeUNR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-035",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Maev launches shelf-stable bone broth dog food toppers - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNR0UxbUplZ2pCOHhoZlpiZVU1UWhZS1NrWVUzTEF1WWNKV3RIbm5Xd0NqQURRN3ZxSG9oaDRWZ1NrdHdyYXRxLVRjWkUwNVlIeEIxNnpjOEFDaDRxdTJEdE5HcGdUUE1YWnVpS0M4a1",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR0UxbUplZ2pCOHhoZlpiZVU1UWhZS1NrWVUzTEF1WWNKV3RIbm5Xd0NqQURRN3ZxSG9oaDRWZ1NrdHdyYXRxLVRjWkUwNVlIeEIxNnpjOEFDaDRxdTJEdE5HcGdUUE1YWnVpS0M4a1dLYmhIZWxXSUVLT2xiMDFUaDlhMC16cGw4eVhISjFvb0JDellSYnFtVGkwY1pvQW5SRjFUdmNLVHVLdWptenBYMUNkWTFtWGVmWjM0MGd2VW02MFhZUmt4UEZZU1M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-036",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Pet food industry rises to help people, pets - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQby1wNzJ2YTlSUDBsRWxZcGdBWEdiYzd0Qkc4NC1vam9wWnFJb3dFd3U1OEhBYkNaOV94NjBuWkh4OExHbmNPZk9SajczclQtMzNWazVzei1qX2NkbXJlQ3k5ZlR5NU1IcWJfZWlBWm",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQby1wNzJ2YTlSUDBsRWxZcGdBWEdiYzd0Qkc4NC1vam9wWnFJb3dFd3U1OEhBYkNaOV94NjBuWkh4OExHbmNPZk9SajczclQtMzNWazVzei1qX2NkbXJlQ3k5ZlR5NU1IcWJfZWlBWmZfY2Q1ZmdnT1JNc0d0UDVyYjVnREtBWHJHaElsc3JpU0hSVEVGME4xS00xdVFkQThfR3dmQnFLLVh0eWxZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-037",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "16 pet companies fund 50,000 pounds of plastic recovery - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0NyVVhuWEJfeG15TlFuVGVHM2UyVU1OcUtqWnZfNm9qQ0dRLW1OSV9XUmRuaXVOSmtoUVJ1bENoYWc2TFR1SWNVRFpfTXJOa21UTmxvdFVlS1NvWUtXTUpDSFpCUmhQWG1YNmp5YU",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0NyVVhuWEJfeG15TlFuVGVHM2UyVU1OcUtqWnZfNm9qQ0dRLW1OSV9XUmRuaXVOSmtoUVJ1bENoYWc2TFR1SWNVRFpfTXJOa21UTmxvdFVlS1NvWUtXTUpDSFpCUmhQWG1YNmp5YUVYYk1OVE1nem1yOUdJOUVfdXhkd3JMSV8tb3lNclNGRlpYVU1zdGRZZHZ4VTdmYUxqeDdKLTVySm5rcU5Fc2ltU1NKS0lidHN5Wk9ubG5VSjRBYmQzNUF6MVlMaw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-038",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cat supplement category looks to come into its own - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLVpqSzhRNkI5aGNVZ3RNXzBQQ2Z4WTlBcko1c1VKNXZWNWhyaUlDblpfQmt4V1FuX3BMOHZvR0RGU2JsV1ZZSTJ4V0dOcW8wY0k0Q25IM09DZHIxd1ZEenpBaVh0R08xX0QzS3g2S0",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLVpqSzhRNkI5aGNVZ3RNXzBQQ2Z4WTlBcko1c1VKNXZWNWhyaUlDblpfQmt4V1FuX3BMOHZvR0RGU2JsV1ZZSTJ4V0dOcW8wY0k0Q25IM09DZHIxd1ZEenpBaVh0R08xX0QzS3g2S0J6MlFjdjZsX1F5ODltc3ZwUTE1QzZXX1l1ZFQ3UW5YMy1pMXZ0UWtjcG1QNE1pZUlTRHZWSWVpOVhTcGJFVjg0cEZnMGxsU3JVb2VpUXlQUnNYN2dBamIwenJUWl9pSEZTUDBIblY3UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-039",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "food_safety",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Supplement testing finds no Salmonella after outbreak",
+    "summary": "<p>Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.</p><p>The outbreak was traced to an eggshell membrane supplement",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "adm-2026-12-09-001",
     "date": "2026-12-09",
     "companies": [
@@ -814,6 +1577,67 @@
       {
         "name": "food_safety_news",
         "url": "https://www.foodsafetynews.com/2026/12/ifc-publishes-updated-food-safety-handbook/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-09-044",
+    "date": "2026-12-09",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Archer-Daniels-Midland executive sells shares worth $93,649 - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNLTlzRURmMFN1a0xJYjF3SG1NVWRfLU93THlvczhOVHNjbGkxQlJuamxaVHBiYVhzWXQ2Y1RCU0FZd0s0VFpCUlUyX0Q2QnRzb0JoMmtObjBZRG9XNjNGa2VtVTJrY0NRaGYyLTRFcF",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLTlzRURmMFN1a0xJYjF3SG1NVWRfLU93THlvczhOVHNjbGkxQlJuamxaVHBiYVhzWXQ2Y1RCU0FZd0s0VFpCUlUyX0Q2QnRzb0JoMmtObjBZRG9XNjNGa2VtVTJrY0NRaGYyLTRFcFNhd0RpR0tETTVLNWxJTDVFUHM3SlNEZlQwMEFIVHpBVXhtNGhEb3V4SFdBMXRBYmRYLU9SV1Job0VOZHJLbkRFa0Y5bWNzZmxiNlpNSA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tyson-2026-12-09-045",
+    "date": "2026-12-09",
+    "companies": [
+      "tyson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tyson Foods vice chair Olivia Tyson joins GENYOUth board - WATTPoultry.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmk1REUzQldmcENmNy0zWEE5M3R6SGpsaGVsVVVWdU91WXM2NVhOdms1YmVkb2ZibFU3ZVdNMUFKOGJHa2RvSElDVFNPZ2xLaEVZYm1vWUtUV0FHaDZvcTBZcnYteDlRMDdJdWE2LW",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmk1REUzQldmcENmNy0zWEE5M3R6SGpsaGVsVVVWdU91WXM2NVhOdms1YmVkb2ZibFU3ZVdNMUFKOGJHa2RvSElDVFNPZ2xLaEVZYm1vWUtUV0FHaDZvcTBZcnYteDlRMDdJdWE2LW9PSmhoUmJpWS1ZTThZV1J4QjB4dGY1QzBSUVRZQlNtWWtTTG9pVTB5UFdKeXQzYnB2ZlF0MzBRQXJvOWM1b2JTT2pjbFZwb0JheGd5UnVURFpiRW9Qb0FDR2N5QnhxNzB0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-09-046",
+    "date": "2026-12-09",
+    "companies": [
+      "costco",
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amazon’s latest grocery move puts Walmart and Costco on notice - TheStreet",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2FZekhuVWI3UW9CQlJ2Ql9xUFg1NjF6MlhOWVF6VUlmSGxQVEI5OW1Qb0VHZ0JHQmZVellFc1NJLWpxRTBHRVJOd1h4Y29EOExJekIycnRGMW85SGN1UnJhRXMzVlJReURCanpvc0",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2FZekhuVWI3UW9CQlJ2Ql9xUFg1NjF6MlhOWVF6VUlmSGxQVEI5OW1Qb0VHZ0JHQmZVellFc1NJLWpxRTBHRVJOd1h4Y29EOExJekIycnRGMW85SGN1UnJhRXMzVlJReURCanpvc0UwX2pVU2o0OGNINEp4SlRJS0RxaFV6X3ZsMG5RVC1IYV8zVy1t?oc=5",
         "type": "rss"
       }
     ]
@@ -1946,6 +2770,26 @@
       {
         "name": "google_news_food_industry",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX25nOEpBUnRiVkdUTWlHa2F3ZW5qN1F3eW5VMkh2T2trUEt2LXB5VEVRLTdOeW5PR042UmhDNVMzNmJXTzNPVlR4S1MzV2VYbnpFc2ZxZzNxcEpWbWstTk90NUZTMWJEbUJXYjFVTGhPOVJxNU43a2lIOUctelMzei03LUE2Q1FyOFYyaVpxR05yd1JHN1hpQ1ZSSjh4UmNVbmU0Uk9GR3JUYU5qNE1uYlI2MDY1aDVOOXgwNHVJMFBoV1lEaHc2enNOTTM5aTBv?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-08-060",
+    "date": "2026-12-08",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart among stores ambushing shoppers with self-checkout ask for the holidays - The Sun",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHZYSjV1SGEzSkpuNC10TWQxSVpjN0xlNGNJazFZNjNWal91UUttR3NMQTZ3S1FTdmQ3OGRzTF9nOERJSTM5VEcxb2V0VnhRazlHckJBMnAwQ1lXMDh1OEctM1RtazdEaU9lelJ1WF",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHZYSjV1SGEzSkpuNC10TWQxSVpjN0xlNGNJazFZNjNWal91UUttR3NMQTZ3S1FTdmQ3OGRzTF9nOERJSTM5VEcxb2V0VnhRazlHckJBMnAwQ1lXMDh1OEctM1RtazdEaU9lelJ1WF8zSjg1OEtpOHRYMGEyX1hra0pPWGVmdGpiTzIzWg?oc=5",
         "type": "rss"
       }
     ]

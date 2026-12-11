@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:52:07.027427Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "costco-2026-12-11-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Costco tops quarterly estimates on resilient demand heading into holidays - Reuters",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnhDSF93VUllRkViRnhLbExEMEYtVDBuaWtUZW5VT2hnMXBFWEZGY3hrNzBLOENhU1RsWVdpY3lQSmZ0SnpZWTZxLURNNHBZTDhhOUF4cVV6VURDYi0zVTNGcEZZZ0tpeFZGcnQwREtEU0RsVmxPV2k2ZzZXeF9CelVRYmFtVEtlSW83WFBvSV92eDhuVm1xWG5OcUVfRk9yRFVoa1RYUzFHODhPOUk4?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 270,
+    "dup_title": 104,
+    "too_old": 84,
+    "gate1_blocked": 15,
+    "gate2_blocked": 23,
+    "passed": 44,
+    "pass_rate": "26.5%",
+    "gate2_block_rate": "13.9%",
+    "gate2_samples": [
+      "What Does Archer Daniels Midland (ADM) Need To Prove After SEC Settlement? - Simply Wall St",
+      "Archer-Daniels-Midland Has Gained More Than 15% This Year, but $1,000 From a Decade Ago Is Worth Les",
+      "ADM - Archer Daniels Midland Co Latest SEC Filings - Finviz",
+      "SEC enforcement chief explores lessons learned from ADM accounting case - CFO Dive",
+      "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump - Bloomberg"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為好市多相關動態：「Costco tops quarterly estimates on resilient demand headi...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "Costco tops quarterly estimates on resilient demand heading into holidays - R...",
+        "level": "green"
+      },
+      {
+        "text": "好市多為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
