@@ -1,0 +1,14 @@
+{
+  "total_raw": 25,
+  "dup_title": 13,
+  "no_date": 0,
+  "too_old": 0,
+  "gate1_fail": 4,
+  "gate2_fail": 3,
+  "passed": 5,
+  "gate2_samples": [
+    "FDA posts outbreak report, redacts names of companies involved",
+    "UKHSA silent on E. coli outbreak details",
+    "More patients identified in outbreak from oysters distributed to 16 states"
+  ]
+}

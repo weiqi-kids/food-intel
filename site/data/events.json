@@ -18,6 +18,102 @@
     ]
   },
   {
+    "id": "unknown-2026-12-11-002",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "YouTuber’s Joyride candy brand says Mondelēz lawsuit seeks to ‘shut down fair competition’",
+    "summary": "<p>The allegation comes a month after the food giant said Joyride was illegally copying its popular Sour Patch Kids.</p>",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/joyride-candy-says-mondelez-lawsuit-hurts-competition/877086/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "general_mills-2026-12-11-003",
+    "date": "2026-12-11",
+    "companies": [
+      "general_mills"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Food and beverage giants undergo wave of restructuring",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ETVoi8mKdyQF0-pHAdRPIX94VDrUZg5hcxFlUOZq8cE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUxMzI0Njk0LmpwZw==",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/food-bev-restructuring-hershey-general-mills/877068/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-004",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mars inks California solar deal to cut supply chain emissions",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/6ufF1q3sJGkg17VrW3KT08JGseFcx0mh-QtF9_1HrHo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTE4MzU0NzguanBn.web",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "pepsico-2026-12-11-005",
+    "date": "2026-12-11",
+    "companies": [
+      "pepsico"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Leftovers: Dortios Protein adds first new flavor | Sour Patch Kids get crunchy",
+    "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/3dNXFH7iTJ9BjagaoT-poqdgDg4xjtYSBIp5GoANdWM/g:nowe:0:292/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hc3NldHNfTVMyMDQ4",
+    "sources": [
+      {
+        "name": "food_dive",
+        "url": "https://www.fooddive.com/news/doritos-protein-sweet-spicy-chili-sour-patch-kids-crunch-kings-hawaiian-gingerbread/877070/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-006",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "food_safety",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Student meal provider fined after mass poisoning incident",
+    "summary": "In an attempt to cover their tracks, some UCSA catering staff provided falsified handwritten temperature records to food safety investigators.",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/student-meal-provider-fined-after-mass-poisoning-incident/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "adm-2026-12-10-001",
     "date": "2026-12-10",
     "companies": [

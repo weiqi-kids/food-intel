@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:00:23.156078Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 25,
+    "dup_title": 13,
+    "too_old": 0,
+    "gate1_blocked": 4,
+    "gate2_blocked": 3,
+    "passed": 5,
+    "pass_rate": "41.7%",
+    "gate2_block_rate": "25.0%",
+    "gate2_samples": [
+      "FDA posts outbreak report, redacts names of companies involved",
+      "UKHSA silent on E. coli outbreak details",
+      "More patients identified in outbreak from oysters distributed to 16 states"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-12 無食品產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
