@@ -1,14 +1,16 @@
 {
-  "total_raw": 25,
-  "dup_title": 13,
+  "total_raw": 295,
+  "dup_title": 116,
   "no_date": 0,
-  "too_old": 0,
-  "gate1_fail": 4,
-  "gate2_fail": 3,
-  "passed": 5,
+  "too_old": 89,
+  "gate1_fail": 20,
+  "gate2_fail": 18,
+  "passed": 52,
   "gate2_samples": [
     "FDA posts outbreak report, redacts names of companies involved",
     "UKHSA silent on E. coli outbreak details",
-    "More patients identified in outbreak from oysters distributed to 16 states"
+    "More patients identified in outbreak from oysters distributed to 16 states",
+    "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "SEC enforcement chief explores lessons learned from ADM accounting case - CFO Dive"
   ]
 }
