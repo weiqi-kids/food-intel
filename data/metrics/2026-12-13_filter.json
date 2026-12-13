@@ -1,0 +1,16 @@
+{
+  "total_raw": 269,
+  "dup_title": 118,
+  "no_date": 0,
+  "too_old": 89,
+  "gate1_fail": 15,
+  "gate2_fail": 16,
+  "passed": 31,
+  "gate2_samples": [
+    "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "SEC enforcement chief explores lessons learned from ADM accounting case - CFO Dive",
+    "ADM - Archer Daniels Midland Co Latest SEC Filings - Finviz",
+    "Bunge Global SA (BG) options chain - Yahoo Finance Australia",
+    "Mondelēz International appoints Pratik Mohta as VP, Assistant Treasurer - Exchange4Media"
+  ]
+}
