@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:14:26.683240Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mondelez-2026-12-15-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mondelēz International launches Trash Right Program in 26 Cainta public schools - Manila Standard",
+      "companies": [
+        "mondelez"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSThGRnR1LWhJUFdjMnBNeHVVblRxOUhsdmlmZzVaN0ZoNk8yUl9iWUEza2ZVbWFJV0o5Y0VFZ3FlcDIxbFcyS1ZMbjBfa21JVTlrUG50a1FlS21fUDJwQk1kNERZNHVKVlVTaVFBVURUYzlHS3NPUEZzMW41ZlFwdXlHLWREeTdIQ1BnbDZDMmZpbnpQZm5NOHMzMnN0WXE5S3UtV1JyWWpLTDVmLUh3YUtad3kzb2s3Tk5RaGZqVnF5a3NMLUhqSGpaYw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "costco-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "25 New Costco Products To Grab Before The Holidays, From Party Apps To Stocking Stuffers - BuzzFeed",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDRrS2o1Z0NDbEpTeWJRUWRnOUJlQVlnM2VlQ1N0WU95cTh4ZGV6Q3pPZUp6T01OQ3YwVENfejJjNVo0M0J0SUFVN0FEd2hqMVhLaF9nYi10YlVPU0RLcWJQZGE2eTFPeGhwc2xHdW92bW92Wl8weVQwUnY3TWdMMEwwbnY3SXJCckRVZ204aw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "costco-2026-12-15-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "2 Big Changes Coming To Costco In 2027 - BGR",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XaFV4TXlXMEpWWFl2M0VwZ3JVSkx6ZlAwUjlTZ09NQURkZ0JaZzl2S01mOTN3WG1nU2c1QXppSWJhWTVwNk1ySmhmZWJUT2oxOEN0UjRrNXVFa1dsdnVkQ2h3X0FMTm9P?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "costco-2026-12-15-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Costco buys 2 Issaquah buildings near headquarters once occupied by Microsoft - MyNorthwest.com",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BX3ptdi02T1l4OGNER2FUbW1VM2dVNmNmTzF1OFZyaUp6cWo1LTdBa0Nka0dudDRVajRvem9XQ2RveUZ0ZFdNdmpEdmQxTnZHWi1pV2VpUlI2Vnd6UC1vYkFxNWVjVWt0RnU5cHl4UThURWZmMHh6azJn?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "costco-2026-12-15-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Costco’s New Chocolate Dessert Might Be Worth A Trip On Its Own - Southern Living",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeXlDZF9aOW4yZFhCZFA0ZFJ3Qy1fX0JTbWFaRE43WHRVUkMtelkzTVh2OWx5dGc5Y0NGbWg0SEtYY3NoNF9qc2xrS2ZXSEljWWZ6ZlNIQVphYXEtUk40ZTJkZU1zUzVmUXhXZm1OMEU1TEhRbTBOdFk4MzdoVEhORg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 4
+      },
+      {
+        "id": "mondelez",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 249,
+    "dup_title": 100,
+    "too_old": 86,
+    "gate1_blocked": 13,
+    "gate2_blocked": 8,
+    "passed": 42,
+    "pass_rate": "28.2%",
+    "gate2_block_rate": "5.4%",
+    "gate2_samples": [
+      "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "SEC enforcement chief explores lessons learned from ADM accounting case - CFO Dive",
+      "Bunge Global SA (BG) options chain - Yahoo Finance Australia",
+      "Mondelēz International appoints Pratik Mohta as VP, Assistant Treasurer - Exchange4Media",
+      "MDLZ - Mondelez International, Inc. | News - OTC Markets"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為好市多、億滋相關動態：「Mondelēz International launches Trash Right Program in 26...」。主要關注主題為產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Mondelēz International launches Trash Right Program in 26 Cainta public schoo...",
+        "level": "green"
+      },
+      {
+        "text": "25 New Costco Products To Grab Before The Holidays, From Party Apps To Stocki...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
