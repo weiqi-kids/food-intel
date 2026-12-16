@@ -1,9 +1,55 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:20:28.418541Z",
+  "generated_at": "2026-12-16T18:32:29.676619Z",
   "top_events": [
     {
       "rank": 1,
+      "event_id": "tyson-2026-12-16-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Why Is Tyson (TSN) Down 0.4% Since Last Earnings Report? - Yahoo Finance",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS0VuNGlQa3pnaThzVGZJYU9GcEFhMDhqdy14eG1OeENISWhTME1PYmNqdE5tdWlRbHM3RXh3WUZXMGJ1WjQ4a2JWNS03UWlKdnl5dU80SVgwX2ZrWl9aYW5OM3RYN19LR1B5eTI0NDcyV0Vkb1FyR1BtSGZiQTVuM0pDUE5ZZlFqOXV2N0Z3?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-16-031",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Cheaper commodities may ease India's inflation in 2027, but El Niño clouds outlook: BofA - Firstpost",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGFSMjg5cEVsMVI3S1RfcHo5Y25US182V3hqUXVSM3AzSlpRMDZLN1plekNEaGxHa3hfTE5maks2NUVGaGNaYzByMWFJUEpIZW5TalhKM0FBM1hIN3BTVUdGaFZCaVRtYW5neDNqRXRka083N2F5LWhYQVZmamNUbzFHeER1cVRDTUE5c0ttWUJ4TEpWVG10bkhXSk92T2tud29xTWdKRmY1cVJ1UmlHMlEyeERpY1JMN0l3azhYT2J5LTNHNGNLR2ItbWoweVHSAdQBQVVfeXFMT25uaXJmdU54MW9HQ05NME1xcVlfMWVFSHFVWTNwY2NjM09jMXItRnFWWmY1VTRXR3lDaFFEUER6aFZ3Y05jd29GZTJfMUNOMkdEeFVST2dLYXA2TG1Scy14SWhaRFZtWFNRT0dfMHRPZkJHRlRGNmVObWI3MnFfMzFvUzhIbjgtbW5DOUZFSGlUc09LYWowUGNQRWFxcGtJbVFhZWYzMW9VSWM2bWN2VW5fbDFkWko2aHEwbGt1Z3lPNmxCMGl3Y0NJVHZzUmYzWkZOdUQ?oc=5"
+    },
+    {
+      "rank": 3,
       "event_id": "tyson-2026-12-16-001",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -25,7 +71,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdkFMRlFENnIwSENDLUlfcWhaNlVVU0ROY29CV284QXlyeElEczAwRTUxdXZrejBHbzdYMklyOUhyWVo0X3FTUUJ1RURrUzJTbmRZM0RnZmNpOXhIODZHUXd5bzV1VDUxMmpGTUx5UERHWWRYbTlRRGZoXzR5QlZwVHc3bXp1cGs2dVNDS0YwdVg5S2Y4ODlYSHpnb3NwUHRMSkY1TXJGNG9aOFpvTi1PSERpUkVvMWRha2M5alBaLWxzeHVNMDFCdVlJRlhlNEFyaHhOMlBGRDE5NVRYMzN0T1dMejFVaHQ5LVg4UldYQzR1STR6?oc=5"
     },
     {
-      "rank": 2,
+      "rank": 4,
       "event_id": "tyson-2026-12-16-002",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -47,7 +93,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEQwQVFPdjA0RGpUb0laSjZUR1ViOU5CTGV1dE82WFZPbU9rbG9meW84WF9fVFN4UzE0QmdYQ2VrbDAyQjZKZUZNNncwbVhmb3RSSll2MGtjUmdrYXVCa0dFVnJFaVN1cVBWOHVmRkRwY1p6NElOU0d6bHZnb1dnTlByVTFUZk1KVEJfMk9ObU83WEhJLUZF?oc=5"
     },
     {
-      "rank": 3,
+      "rank": 5,
       "event_id": "tyson-2026-12-16-003",
       "importance_score": 0.5,
       "importance_reasons": [],
@@ -67,32 +113,22 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vd0pqLThfakdZODRfUU9qbE1oU1MyZkhSY2FWNVJWT1VhU2w3dldvNThhck9DTUlTODFuSkFablh1aHI1aWtQRWlIeGV5ZlZfOTRvVkdLVmR6QjU3?oc=5"
-    },
-    {
-      "rank": 4,
-      "event_id": "walmart-2026-12-16-004",
-      "importance_score": 0.5,
-      "importance_reasons": [],
-      "title": "Walmart closes $6M deal for Vestavia site - The Business Journals",
-      "companies": [
-        "walmart"
-      ],
-      "related": {
-        "customers": [],
-        "suppliers": []
-      },
-      "topics": [],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.0
-      },
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY3JoLUo1SXlFOEZ0Y1FKY3NCOEVwYzJXY0kyTkhqWTNpbGxTLUtoVGQwdWpjNFBobTdQM0VKbkFScFVFU0xaRWxneGg4R0RwLS12WHdZWmNVVUVGTmpzS2k4SFlkSGhKekJ3LV9kRzh3c0l4MG5ieDRrZklpckdNbm1PWms0T3dJMW1jcml2Vkc?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "industry_general": {
-      "today": 3,
+      "today": 27,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -100,42 +136,78 @@
       "consecutive_weeks_rising": 0,
       "sentiment_today": 0.0,
       "sentiment_7d_avg": null
+    },
+    "raw_material_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
     }
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 4,
+    "total_events": 33,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 4,
-      "negative": 0
+      "neutral": 32,
+      "negative": 1
     },
     "top_companies": [
       {
         "id": "tyson",
-        "count": 3
+        "count": 15
       },
       {
         "id": "walmart",
-        "count": 1
+        "count": 6
+      },
+      {
+        "id": "costco",
+        "count": 2
       }
     ],
     "top_topics": [
       {
         "id": "industry_general",
-        "count": 3
+        "count": 27
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "raw_material_cost",
+        "count": 1
+      },
+      {
+        "id": "food_safety",
+        "count": 1
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 268,
-    "dup_title": 102,
-    "too_old": 89,
-    "gate1_blocked": 8,
-    "gate2_blocked": 16,
-    "passed": 53,
-    "pass_rate": "31.9%",
-    "gate2_block_rate": "9.6%",
+    "total_raw": 526,
+    "dup_title": 210,
+    "too_old": 176,
+    "gate1_blocked": 13,
+    "gate2_blocked": 35,
+    "passed": 92,
+    "pass_rate": "29.1%",
+    "gate2_block_rate": "11.1%",
     "gate2_samples": [
       "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
       "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
@@ -146,15 +218,19 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 4 則事件，焦點為泰森食品、沃爾瑪相關動態：「Donnie King recounts journey from Tyson Foods retirement ...」。主要關注主題為產業通用，市場情緒中性。",
+    "summary": "今日共 33 則事件，焦點為泰森食品、沃爾瑪、好市多相關動態：「Why Is Tyson (TSN) Down 0.4% Since Last Earnings Report? ...」。整體情緒偏負面，需留意潛在風險。",
     "signals": [
       {
-        "text": "Donnie King recounts journey from Tyson Foods retirement to ‘coolest job on t...（產業通用）",
-        "level": "green"
+        "text": "Why Is Tyson (TSN) Down 0.4% Since Last Earnings Report? - Yahoo Finance（法說會）",
+        "level": "yellow"
       },
       {
-        "text": "Is Tyson Foods (TSN) Cheap Based On Future Cash Flow? - Yahoo Finance（產業通用）",
-        "level": "green"
+        "text": "Cheaper commodities may ease India's inflation in 2027, but El Niño clouds ou...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "原物料成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
       }
     ]
   },

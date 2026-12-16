@@ -1,11 +1,11 @@
 {
-  "total_raw": 268,
-  "dup_title": 102,
+  "total_raw": 526,
+  "dup_title": 210,
   "no_date": 0,
-  "too_old": 89,
-  "gate1_fail": 8,
-  "gate2_fail": 16,
-  "passed": 53,
+  "too_old": 176,
+  "gate1_fail": 13,
+  "gate2_fail": 35,
+  "passed": 92,
   "gate2_samples": [
     "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
     "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
