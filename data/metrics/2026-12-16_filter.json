@@ -1,0 +1,16 @@
+{
+  "total_raw": 268,
+  "dup_title": 102,
+  "no_date": 0,
+  "too_old": 89,
+  "gate1_fail": 8,
+  "gate2_fail": 16,
+  "passed": 53,
+  "gate2_samples": [
+    "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
+    "SEC enforcement chief explores lessons learned from ADM accounting case - CFO Dive",
+    "Bunge Global SA (BG) options chain - Yahoo Finance Australia",
+    "MDLZ - Mondelez International, Inc. | News - OTC Markets"
+  ]
+}
