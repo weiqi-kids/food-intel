@@ -1,0 +1,16 @@
+{
+  "total_raw": 208,
+  "dup_title": 99,
+  "no_date": 0,
+  "too_old": 69,
+  "gate1_fail": 10,
+  "gate2_fail": 13,
+  "passed": 17,
+  "gate2_samples": [
+    "Archer-Daniels-Midland (ADM), What Is Drawing Fresh Attention Now? - Simply Wall St",
+    "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+    "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
+    "Bunge Global SA (BG) options chain - Yahoo Finance Australia",
+    "Walmart is tapping creators to help it get a bigger slice of ad budgets - Business Insider"
+  ]
+}

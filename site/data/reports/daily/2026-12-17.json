@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:46:12.351605Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tyson-2026-12-17-004",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Is Tyson Foods Stock Outperforming the Dow? - Barchart.com",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbHlWeWRTcUkxTmdGZE5rTHFBV2EzUS0wemZ2TDlId2RYUUFtXzBhRVV4RHBDaUFmTlk5NVRtcm8tbFVnVGF6RnNiTzNlTElJMDBuUURnS0U1azRYdW5DRkFNZGtBS3R4Rnl1YUxvT0oyZ0t5MFYtTmZhUUhoLXd4T0pVdG1KczRYZEpQSXRmUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "adm-2026-12-17-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland Stock: 11 Straight Red Days, Down 10% - Trefis",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXZnak9FUmJ5R0xGcVBzSXV3RTB3RkdGU1U1Nks2VFhualdTa3o4M2xGelNnb245MVRFVml0eTgwaGZEb0p3UHFGTWtfQ1EtWUVmMVZ4eWotUENiSnQ0TUctTVVhZHE1bUlraTZKUXFuZXhGV0ltOHFpLW9ZUXVxYkJYMU5MUXpMQVdjTkpxMUduVUNTallVMTRtaUVlZmQwdzBoSkNOeG5obEs3aDB1bWFPblhYNGVV?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "bunge-2026-12-17-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Director Adrian Isman Buys 800 Shares of Bunge Global SA (BG) - GuruFocus",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDRMQmpjOGsyOXZEUncxWnYzU0UtdTh1MTI2aFhSQ0pMOFpYUnlWS0I5ME9JNUhKaXNuazlNbE5XRXE5UUpRamxaT1d5dEpSaE9Yb2JmT2gzaU9uOGc3elRGOXdfWUlBNG1hbG9TUVdZdllFdWxnTTRMdWhNblh4blJ2RmpKSUVMWkRwLTN0ZHZHdWFjUDJWZWZRZE4wRmM?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tyson-2026-12-17-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tyson Foods appoints executives to lead brand and commercial AI strategies - The National Provisioner",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNWtqUzNCNFo1cjk1Y2pQdGlnNUJNZUpYY21WcThPUFkyemgxcFdVSTdET0ZaMUdMS01PbklWT2plczNXVmxkMlpVNnNxZ1hnWngteHVVU0RRMEViNlZRbDdrZ0Z5SHZsaktSQTd2ZXJHb2lNaWpzdmtmMHcyNmtkV2xEUHRjNmFqUDQwck0tX0liM2MxSmRQR1dNY09kU0pldFpKODZXSnRRV0x1QzZKTEpLRl9fMDZOWTJLUVdtZVYwUQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "tyson-2026-12-17-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tyson taps new leaders for brand, AI strategy - Food Business News",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPREJldGFZTFY3SkN4QmVnMnNNN2haSU5STG9jYVBoY1VQWVY2NVdMbEVOaTJ0bWQ1cXR2ekdqVUYtZlVhaU9icTg5RC1Sd3BDdXpDQ3ZuOXE4a1hsUy1iMnFvbDEzTEdDUTZqcXR2UWI0Z2NUNV9zbklGS0ZpQU1kbXdLR04wR1BGSHJpODlGdEhpYTJyU293?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 13,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tyson",
+        "count": 3
+      },
+      {
+        "id": "adm",
+        "count": 1
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      },
+      {
+        "id": "mondelez",
+        "count": 1
+      },
+      {
+        "id": "walmart",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      },
+      {
+        "id": "food_safety",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 208,
+    "dup_title": 99,
+    "too_old": 69,
+    "gate1_blocked": 10,
+    "gate2_blocked": 13,
+    "passed": 17,
+    "pass_rate": "15.6%",
+    "gate2_block_rate": "11.9%",
+    "gate2_samples": [
+      "Archer-Daniels-Midland (ADM), What Is Drawing Fresh Attention Now? - Simply Wall St",
+      "Archer-Daniels-Midland: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
+      "Bunge Global SA (BG) options chain - Yahoo Finance Australia",
+      "Walmart is tapping creators to help it get a bigger slice of ad budgets - Business Insider"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為泰森食品、ADM、Bunge相關動態：「Is Tyson Foods Stock Outperforming the Dow? - Barchart.com」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Is Tyson Foods Stock Outperforming the Dow? - Barchart.com（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Archer-Daniels-Midland Stock: 11 Straight Red Days, Down 10% - Trefis（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
