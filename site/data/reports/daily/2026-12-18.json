@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:32:08.578136Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "costco-2026-12-18-005",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Costco, Walmart, Target and Home Depot will close all stores on Dec. 25. Here’s why - NJ.com",
+      "companies": [
+        "costco",
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEd4U3REUm1XTG01eVdlMHFrbzJxcFVJTGNETUpVUUlGS2p2WU9NejlXZkVBYzlWdGdXSHFNSnZfaWRzR3VySXFETEZCWjZOcDdHVzlBdkJEc1BBc0dIbXNERjdKUlFBTlhqcEo0ejdEOVczd2o4Rm5FRVJ3X3V6aTVZaFQ1bS11S3dwWTIwLXd6bXptQUtWamFTUG10X3UwQnhxNmJ2SzdPZkVFM0lHcmF2TDgxQdIBygFBVV95cUxNeEQzOXhsYVlCR1VrV19wbVVBTXRtMTk4TlpfNlp2V2xFaS16LXVuemRpRk5SS3dLNmtLbm5uVVZrcUQySnR1QzNONk0yd3ZrQzdrampkREpIekRSVWRNZUtfQVJfUkQ4bjRmODF4Mk0zbmZyZmxwLXdOVmdGOU5GZE53aGFlZ05faXVJazM2dzBFQlFzdnlOeGkwakNQYV9qTkhrUWlsTks0Wl9hcExnV2dZOE02bHhzSWFfdTdFdlRoaW5hd0lqMVVR?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-18-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Peak Amazon? The Retail Giant Sets a Record as Its Growth Cools - PYMNTS.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVhUT3h2SFBsUkpIWHZJdlRmSWNLWTNLUHFhZ3BjSjRZQjk1U1FrMTJZSWNaVHlZTkpWUFpTejBodEhCNXlaUkpjcHR5THFNNmdCZ3NiQTA4S08yX19VTnVqbWlGRnlOUFd3OHZFZFN1ODJYSkU4UmhfcUVvWnVqRkVpaTctRTZGOTVkVkJ3UFppUDhuR01mWktMTDdTZmZO?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "adm-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland or Rollins: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine - TIKR.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeTJZUnVZZm1zazRqeGV0STZNWW5aME1KcVVmVUp4ektDZmFwUWxicW0xMF9uTFhBTzR5ajE4dEk1U0o0RDl4XzhNYW51NDRxc29kd3htX3BQNWtrRll0VHdIZnlsSE1IT0UzaDZzT3VFZmVJX3o2Y2VEWlpTYnZkUHJJc0ptYU5WdWVsR1lDTTBGOWttOG1DR2oyUHU0dUg2R0RTS3cwem5GNnh4Q09CMC1QYkhBOU51eGp6eXNhZW0ybXRfX3IzUmRwZzI1U1plUHNxOXpEWmNOaWdjcU9hcGxpX1dzQ0tVNmo1YUZwZlFoMHAxTWdVM05qMGtBV0lsOFZlRkRLOA?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "bunge-2026-12-18-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bunge Global SA (BG) Stock Price and Data - Business Insider",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02QlEtVmdTSlhCRnlvUTJkWnpIOVRfNDNpT085SXdnTm40QWlFYlpJaDNvc1UtVzJra0Rua3BlQ29kVkRkNHNQVmtiUE82TFBjTmNNckNZWXh5R0pnNmdMMkxKbTIwUQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "bunge-2026-12-18-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Flat Meal, Firm Oil: Inside the Crush Trade Where Bunge Global (NYSE: BG) and Ridley Corporation (ASX: RIC) Stand on Opposite Sides - Kalkine",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRlluczV5V0JQR1dnMDhUb3ZaYkxsc0pNY2hncGZPNDhvNWFZaFd5LVkxWnRtNkxSSzhOYXVENGQ1cHVpWXhhSGFNWGRSZ25XLS1ySVYwSTF6dTc2LTA5OENoNUhEdDJoRGZUMVYwY1dpRXRwQ2p1T1A3N0pkcGFyU0pYYVBpbklEOUVTREFRWGZJUENzZ09FX3AwNk1MY1ZTdEo4NWxQTG9pdmctWk50Z21DYXpOQTkzTkVNbHhrVDYwWEU1QmFWNWRabUJUM01lX041SlY0Q28wbVhQUWY1RHRMd2JGSG1BZDVzM1VMLVpFSjAybVE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "health_wellness": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 18,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 16,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 6
+      },
+      {
+        "id": "walmart",
+        "count": 3
+      },
+      {
+        "id": "bunge",
+        "count": 2
+      },
+      {
+        "id": "adm",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "food_safety",
+        "count": 5
+      },
+      {
+        "id": "health_wellness",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 198,
+    "dup_title": 75,
+    "too_old": 55,
+    "gate1_blocked": 6,
+    "gate2_blocked": 19,
+    "passed": 43,
+    "pass_rate": "35.0%",
+    "gate2_block_rate": "15.4%",
+    "gate2_samples": [
+      "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+      "Archer-Daniels-Midland (ADM), What Is Drawing Fresh Attention Now? - Simply Wall St",
+      "Archer-Daniels-Midland Company (0JQQ.IL) Seasonal returns chart - Yahoo Finance UK",
+      "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
+      "Bunge Global SA (BG) options chain - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 18 則事件，焦點為好市多、沃爾瑪、Bunge相關動態：「Costco, Walmart, Target and Home Depot will close all sto...」。主要關注主題為產業通用、食品安全、健康趨勢，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Costco, Walmart, Target and Home Depot will close all stores on Dec. 25. Here...（產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Peak Amazon? The Retail Giant Sets a Record as Its Growth Cools - PYMNTS.com（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,92 +1,92 @@
 {
   "adm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "bunge": {
     "earliest": "2001-08-02",
-    "latest": "2026-12-17",
-    "count": 6382,
+    "latest": "2026-12-18",
+    "count": 6383,
     "history_complete": true
   },
   "ttet": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "nestle": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6844,
+    "latest": "2026-12-18",
+    "count": 6845,
     "history_complete": true
   },
   "coca_cola": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "pepsico": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "tyson": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "general_mills": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "mondelez": {
     "earliest": "2001-06-13",
-    "latest": "2026-12-17",
-    "count": 6417,
+    "latest": "2026-12-18",
+    "count": 6418,
     "history_complete": true
   },
   "uni_president": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "wei_chuan": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "standard_foods": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "kraft_heinz": {
     "earliest": "2015-07-06",
-    "latest": "2026-12-17",
-    "count": 2882,
+    "latest": "2026-12-18",
+    "count": 2883,
     "history_complete": true
   },
   "walmart": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "costco": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6781,
+    "latest": "2026-12-18",
+    "count": 6782,
     "history_complete": true
   },
   "etf_pbj": {
