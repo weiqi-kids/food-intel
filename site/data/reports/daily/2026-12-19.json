@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:43:35.195067Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "general_mills-2026-12-19-001",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Archer-Daniels-Midland or General Mills: The One Dividend Stock I’d Hold for the Next 20 Years - TIKR.com",
+      "companies": [
+        "general_mills",
+        "adm"
+      ],
+      "related": {
+        "customers": [
+          "general_mills"
+        ],
+        "suppliers": [
+          "adm"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXhzMzBvcXBTZUt0b0lEcXpISHFQYWhaMzF6czFkR3JYbDNNVHg2eU81bWhEeUdaS1lobzZSZGV3RWdsaXprMWl6OTZTc1pkWnNlTm9obnBLY1JROVY4dmY3RE9QSUNCVUVSMmlCeDNzY0xlcy1uNUxfZHhDRWNnQURnUkdUN1Z1RUJYTzlWTURvSFd6NUhKcElxdTd6eExSU2JzaUhma2FLdWxHRWdCS2ZzUk5wU2VDQVE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tyson-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tyson Foods (NYSE:TSN) Offers a High-Quality Technical Breakout Setup - ChartMill",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR1hJZHVzT2xUWFROV3Bzc0tWWVoxSk82cEpTX01iWDNlNmFjNklRRFRCZVQ1dG5ZUXZFRllfZWpoQXNvckxXQUhsMHJQSkxWTUR1UkFEbTdVWWpzSnE0NFRZZ2tqV1REN25kcGR3cVF6T0lLeFFHNlhTSXJIejRVZl9pOVFRN0laLXlyRXdWbExadW9DYmR3aks1RlBiQVBwMDl6QlFqbUxyb1J5Rk5VQkFKMkw4dFMw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "walmart-2026-12-19-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How Walmart became America’s trusted neighborhood store - CNN",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "walmart-2026-12-19-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Walmart to Go convenience store could be part of new Supercenter - Manteca Bulletin",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2dPcnh4alhyMkFOM2U5Z0hOWThhMHZ6Y21KSDRSZVdYZGFITENaLVMzRWtHN2EyOUJoZ1l0MjFjd1dILVRtMmN4c29qbXI3dzN1YnNVU245allPbGxXbjgwVnkzVWJ4ZFQ3b3JzSlJ3N3BLcE5QVDJZYTF2X3pTSWZBVXFkaTlXTjRqRTFWSU1yQVVoWkhhNmEwWnZxZW9VM2V3bVdEOEpDQWpKSHFkZlY5Yw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "walmart-2026-12-19-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "The Supply Side: John Furner reflects on his first year as Walmart CEO By Kim Souza - Talk Business & Politics",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEJXSmZiMk5hOEdwZE1CMzdLLUJ1RVdELTk4Rzd4aFNuaFFmNHhrdWlTQ2djeWNjMm5pcVZHWnlPQjREUnJJT3VXcFMxUlJmWUFLRlM1RzA0OUhrYmRDdWpMTzAtdUJ0bW1KQUt5cDFoVGxRYmEwWnQ0Y3pZaFlHeDVNMEhmZDAxVmRiOUk5NGZFQkR0QVZrQmdQU3JkV2pFR1RhQ01tX05aMGRWNlJPc3Naa2lFRWc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "walmart",
+        "count": 3
+      },
+      {
+        "id": "general_mills",
+        "count": 1
+      },
+      {
+        "id": "adm",
+        "count": 1
+      },
+      {
+        "id": "tyson",
+        "count": 1
+      },
+      {
+        "id": "costco",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "food_safety",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 267,
+    "dup_title": 110,
+    "too_old": 90,
+    "gate1_blocked": 10,
+    "gate2_blocked": 24,
+    "passed": 33,
+    "pass_rate": "21.0%",
+    "gate2_block_rate": "15.3%",
+    "gate2_samples": [
+      "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+      "Archer-Daniels-Midland (ADM), What Is Drawing Fresh Attention Now? - Simply Wall St",
+      "Archer-Daniels-Midland Company (0JQQ.IL) Seasonal returns chart - Yahoo Finance UK",
+      "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
+      "Bunge Global SA (Q23.SG) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為沃爾瑪、通用磨坊、ADM相關動態：「Archer-Daniels-Midland or General Mills: The One Dividend...」。主要關注主題為產業通用、食品安全，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Archer-Daniels-Midland or General Mills: The One Dividend Stock I’d Hold for ...（產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Tyson Foods (NYSE:TSN) Offers a High-Quality Technical Breakout Setup - Chart...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

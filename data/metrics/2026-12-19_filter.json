@@ -1,0 +1,16 @@
+{
+  "total_raw": 267,
+  "dup_title": 110,
+  "no_date": 0,
+  "too_old": 90,
+  "gate1_fail": 10,
+  "gate2_fail": 24,
+  "passed": 33,
+  "gate2_samples": [
+    "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+    "Archer-Daniels-Midland (ADM), What Is Drawing Fresh Attention Now? - Simply Wall St",
+    "Archer-Daniels-Midland Company (0JQQ.IL) Seasonal returns chart - Yahoo Finance UK",
+    "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
+    "Bunge Global SA (Q23.SG) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

@@ -91,14 +91,14 @@
   },
   "etf_pbj": {
     "earliest": "2005-06-23",
-    "latest": "2026-12-17",
-    "count": 5406,
+    "latest": "2026-12-18",
+    "count": 5407,
     "history_complete": true
   },
   "etf_vdc": {
     "earliest": "2004-01-30",
-    "latest": "2026-12-17",
-    "count": 5758,
+    "latest": "2026-12-18",
+    "count": 5759,
     "history_complete": true
   }
 }
