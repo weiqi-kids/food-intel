@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:57:32.847048Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "adm-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland or Bright Horizon Energy: Only One Gets My Dividend Dollars for the Next 20 Years - TIKR.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSTc5OTgzQmdOalpWUFNuTTYxZ3VXOEtoYkUyNGpQNExoTU5aWG83aUJCTWZRamJDWkRYdzFDNVAyR1ktOVc4aDZFR00xZGdkXzk5WnU4U2p2NDlqdGsxSjZXVll6TVhaVnF6b0x3c3JtTE9zNkRwcFMtbUpaOWowNXdXOWl5Tk42YW1kUUl5ak1BMjU3RlNfQTg0RFRjY3VJNkhoUkZOUGI1RlRad2pKOXZ3UWdyWGZSeDdJM2pOZjc5c05HWjdtODY1aE1SbS1oeHY5RmppSHJiTmpIRG1MNEVoa1VJMndUODhUUGNOWnRNNmRzeWJpTEdEMUIyUFV5ODJxSHBEQzBLQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "costco-2026-12-20-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Costco’s $18 Decorated Pyrex Food Storage Sets Are a Playful Way to Tackle Holiday Leftovers - Parade Magazine",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pcGdkRmxtQnFoMFg3N0dJaTdIUGhMZFVRek1YdWUzMnZIQkNNeHE3SC1MSUlHanQ5WXZrTVpIWXAwQlczZ2ppRTdxTHVIUXJDaTlQRTUyaWp2Zk1MWGxkaHdwcm9mMEJhczZvMndraFp1XzdaSzR6NDdR?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-20-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Sunday Edition: The Stockyards Act",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/sunday-edition-the-stockyards-act/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-20-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "GoMacro recalls granola bars after numerous consumer complaints",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/gomacro-recalls-granola-bars-after-numerous-consumer-complaints/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-20-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "organicgirl bagged salads recalled because of Listeria contamination",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "health_wellness"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.foodsafetynews.com/2026/12/organicgirl-bagged-salads-recalled-because-of-listeria-contamination/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "health_wellness": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "adm",
+        "count": 1
+      },
+      {
+        "id": "costco",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      },
+      {
+        "id": "food_safety",
+        "count": 2
+      },
+      {
+        "id": "health_wellness",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 265,
+    "dup_title": 122,
+    "too_old": 93,
+    "gate1_blocked": 9,
+    "gate2_blocked": 25,
+    "passed": 16,
+    "pass_rate": "11.2%",
+    "gate2_block_rate": "17.5%",
+    "gate2_samples": [
+      "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+      "Archer-Daniels-Midland Company (ADM) options chain – Yahoo Finance - Yahoo Finance Singapore",
+      "Archer-Daniels-Midland Company (0JQQ.IL) Seasonal returns chart - Yahoo Finance UK",
+      "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia",
+      "Bunge Global SA (Q23.SG) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為ADM、好市多相關動態：「Archer-Daniels-Midland or Bright Horizon Energy: Only One...」。主要關注主題為產業通用、食品安全、健康趨勢，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Archer-Daniels-Midland or Bright Horizon Energy: Only One Gets My Dividend Do...",
+        "level": "green"
+      },
+      {
+        "text": "Costco’s $18 Decorated Pyrex Food Storage Sets Are a Playful Way to Tackle Ho...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
