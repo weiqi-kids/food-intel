@@ -1,0 +1,16 @@
+{
+  "total_raw": 265,
+  "dup_title": 116,
+  "no_date": 0,
+  "too_old": 88,
+  "gate1_fail": 10,
+  "gate2_fail": 17,
+  "passed": 34,
+  "gate2_samples": [
+    "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+    "Archer-Daniels Analysis - Is ADM About to Rally? - Archer-Daniels-Midland (NYSE:ADM) - Benzinga",
+    "Archer-Daniels-Midland Company (ADM) options chain – Yahoo Finance - Yahoo Finance Singapore",
+    "Bunge Global SA (Q23.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Walmart and Target checkout totals will be altered under new law in US state starting January 1 - Th"
+  ]
+}
