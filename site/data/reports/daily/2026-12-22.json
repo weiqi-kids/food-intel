@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:25:44.073890Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tyson-2026-12-22-004",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Record-Low Feedlot Placements Lift Live Cattle Futures as Tyson Foods (NYSE:TSN) Tracks Beef Costs - Kalkine",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQakNIbmtpdm9YMGdvYnZ0Y0ptWDFkQ2Y3QmZXYWl4R01jRk1fY3k5LXlrRDRBZG1SZ1oyTXV0R19ZbDdzenZLeHNTck1wcjRJS0oyRG5yRjlQZ2hOUGMzQmNIZ2VMdmVxT0FhbmROb1FmYjdBcWlMUFVnOUExY1ZPTWxZSzdRR3IzblRraHlQVjI4VEJpTndfdmlwb21NT0hna2ZEOXFpb2llQnNqU1pvQUZyc2lXR0hhZF9RZWI4WXdqM1Zoc1R3RHVHVm5ibXlk?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "bunge-2026-12-22-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Is Bunge Global Stock Underperforming the Nasdaq? - Barchart.com",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjhpNE5IYUVlRU9sR3dUVHk4SFNWQ2p2UlZQMHZwMUV6dFZNQm1ya3BGNkdUQUZuYnFpZTRKVmpQXzJPMVRKUHFWNjJqV1J6QUNfNE5mRnBRWU5LNWRiN19EWl9xcEJoRzJVQW4tTXdSMnBCcUV2X24tdE0weV9qdGxpQUtsR3EtTV9MSFNaekFWVTUyTXZr?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tyson-2026-12-22-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Will a Beef Recovery Be Enough to Fuel Tyson Foods’ Turnaround? - Nasdaq",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0p3QzZEN0Rqd3lncnJGbFp2ZHNDNWNRa1ZEakpNMFpFVVIyYk5FOUVfNUM1RXVCWDUwT1poNTdyV2hVaVpBZU1pa05qVmpjVEZjMVhtbENzYmlUeDU3RTRzSDNvU1pWMEV3UktzdGY5ZEJ4cmpxVVFUY1NoMjdUN0Y0Y1BwUG1mYl9ibnpiZ2FWdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tyson-2026-12-22-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "NEWS IN BRIEF: Tyson chairman gifts shares to foundation; Allen’s to carry state water brand in stores - The Arkansas Democrat-Gazette",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3JScmJWZU5NS0o3R3BSNWRjOThLYS1pSEZvS2E0NWZ1VXplWDF3X0dfS2JrN05USi16Mm4waTBVdG1YYy1GOUNyY3Q2bE5Bd2R4UUZjcE1MUU9TNDVDbU1UdnMxWW92YnhRRk55aGo1SzNNdy1Ja2EtdXR2enZaaXpZSnlBRnVPbTFDVkMtYmRNODQ5WXRwTGlQTDRzZw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "walmart-2026-12-22-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Amazon, Walmart Deliveries Help Cash-Strapped Workers Cover Holiday Bills - Bloomberg.com",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkxPUnZJZE93c1BTd0JVTHJJWXIxWGtpOV8yUDlzOERJOF9hRUVWZUZjZHlTRXlrSkpDUThMVUNScHBrVG1UU2JlVHVHeFRVTnJPNFFxT3pyR3I2SnlUQnJkMDA0STNQa194d29LNHlIM3ZwT3U1OWJITHE3WTRHRURfV2NoQTNCVUtMMlgtVTVVcnNQT3I4eUtrb1dCcERHTEl5Y2tqZkQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 17,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.03,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_cost": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_inflation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 26,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 24,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 7
+      },
+      {
+        "id": "walmart",
+        "count": 4
+      },
+      {
+        "id": "tyson",
+        "count": 3
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 17
+      },
+      {
+        "id": "raw_material_cost",
+        "count": 2
+      },
+      {
+        "id": "food_inflation",
+        "count": 1
+      },
+      {
+        "id": "food_safety",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 265,
+    "dup_title": 111,
+    "too_old": 90,
+    "gate1_blocked": 11,
+    "gate2_blocked": 18,
+    "passed": 35,
+    "pass_rate": "22.7%",
+    "gate2_block_rate": "11.7%",
+    "gate2_samples": [
+      "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+      "Archer-Daniels Analysis - Is ADM About to Rally? - Archer-Daniels-Midland (NYSE:ADM) - Benzinga",
+      "Archer-Daniels-Midland Company (ADM) options chain – Yahoo Finance - Yahoo Finance Singapore",
+      "Bunge Global SA (Q23.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Walmart Express Delivery still offered for holiday gifts: Here’s the latest you can get it - Syracus"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 26 則事件，焦點為好市多、沃爾瑪、泰森食品相關動態：「Record-Low Feedlot Placements Lift Live Cattle Futures as...」。主要關注主題為產業通用、原物料成本、食品通膨，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Record-Low Feedlot Placements Lift Live Cattle Futures as Tyson Foods (NYSE:T...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Is Bunge Global Stock Underperforming the Nasdaq? - Barchart.com（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "原物料成本話題出現 2 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
