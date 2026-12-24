@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:15:41.523724Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tyson-2026-12-24-003",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Tyson Foods, ADM and Bunge: valuation risks and trade-relief upside compared - Investing.com",
+      "companies": [
+        "tyson",
+        "bunge",
+        "adm"
+      ],
+      "related": {
+        "customers": [
+          "tyson"
+        ],
+        "suppliers": [
+          "bunge",
+          "adm"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHNINk5IeExWY0VELUdQaUE2Z3FLR25UcEFXb3VobXhTQzhxSF9hS0NRTUpoTkhzbHhDR0JRR1VyRGNTMDJhT3otVFZ5T1NTTkdlenJDazlYWGVxQ2hBSWhsemlPd09veGJOcC1OMENEYkNHaWVBTThLNTA1NXh6aTJVajN3Y1NMaEdVWkIyMEVjY2hSeEhtMmZ6VGctTEpmb1BqdkhkYUtSS3FTeDNnRnoxd21UaU5jMVBrUUtYa2lxTlhGMWZCeWg3MWo0QVF2?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "walmart-2026-12-24-004",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Are stores open on Christmas Eve 2026? Holiday hours for Walmart, Costco, Target, Whole Foods, and more - Fast Company",
+      "companies": [
+        "walmart",
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazdkSDFUNXhCcV92OWhIRVVZdWxCOFFPWnRfVHFwbkZJYV9neWZrdmhpVjFsTW5wcms4aWdkR29LbzNDNzlrVWhzQ01xNDVZaFhRLXhrTUpzMWdMNmN3dnJxQm9YNW9ndGZwU3VXaTZQQ2F4Q3ZidTFUQ0hyVnh4clc3XzdFbjJSejRNVk1hR3RZOW1qeElTeERvSWtrM3NwaElwSVgyNUZPU29SaUllS0xfMm9TeEF1Wm9XQ3RTZUNXdmZDczBURDJENXhfN0Q2?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "adm-2026-12-24-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer Daniels Midland (NYSE:ADM) Stock Rating Cut to Hold (C) at Weiss Ratings - MarketBeat",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnhjUTlMWlJvdjZIMVBjOHlHRVRmYnJOSlBfeFF6WExEelc0UWpnWW5xeUxlTEdJZVJZN1p3d0Qwc0tYQXlQZkNBSjZNQXI1dHhYSjdrYlpXTFh3WVR0ZVplcUZJbkJ3dl9Lak1WTWRSMjhBV0tuRWVOTUpzZjB2LWt0al9zSmdXNTV3NGVOQnNyanY5Q0FqN1VtajBEV0NkNmdfX2VLSGtqdHFVVWdtdkdodmxlS3lyN3ZrclJEUldoWlo4U01mWXh0UHV5RlZ4OEZZ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "bunge-2026-12-24-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bunge Stock And Other US Agriculture Names Back In Focus After China Trade Truce - Yahoo Finance",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTl9FQ3Z0UGRhNXZRWDRUSm1JQjRwWWJLNE4zLWFhTExmNUIwbThZVkVlaUdpR1dGQVYwbFVBY1pRMHFOU3RzcGxmeDVWWEpSdDBwZWN0MGUxWlFfYVg0ZGlUaDBCaGN1Wm03S21SWlpfWkVMc0RoQ291MW51QW9IU2I1YlZVemZsSmdZYTBYNTRSS0lZMU5hQ1hBOUl1UQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "walmart-2026-12-24-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027? - The Motley Fool",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0JVR2lDZWNZX1FSQkRodzk4ckxvUHVPY1JmMWhjSTQxNm5Hb2NSbFAzbHhaNGcyenFRcXUycEEyOFNJXzR6SDJhY1ZwNW95VURISVlZRXVCMmktS2xVaE5Jdk5SSS1SdVRNMFhhSnFLd3FwTlBrNFFQb0Frbkl3ekdiUmpPS1E1YkFyeF80MF9JeUpoaVJNUi1UX1lGTVVmUVFsN014QlUyUktkRU1ld0hyV3VTaUNPZ1hwU1VHUG9rc19RT0JsSmI2TXByRGxC?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 20,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_inflation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "health_wellness": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 24,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 24,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 9
+      },
+      {
+        "id": "walmart",
+        "count": 4
+      },
+      {
+        "id": "adm",
+        "count": 2
+      },
+      {
+        "id": "bunge",
+        "count": 2
+      },
+      {
+        "id": "tyson",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 20
+      },
+      {
+        "id": "food_safety",
+        "count": 3
+      },
+      {
+        "id": "food_inflation",
+        "count": 1
+      },
+      {
+        "id": "health_wellness",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 268,
+    "dup_title": 111,
+    "too_old": 89,
+    "gate1_blocked": 13,
+    "gate2_blocked": 19,
+    "passed": 36,
+    "pass_rate": "22.9%",
+    "gate2_block_rate": "12.1%",
+    "gate2_samples": [
+      "Archer-Daniels-Midland Company Market Cap – HAM:ADM - TradingView",
+      "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+      "Archer-Daniels Analysis - Is ADM About to Rally? - Archer-Daniels-Midland (NYSE:ADM) - Benzinga",
+      "Archer-Daniels-Midland Company (ARDA.VI) Seasonal returns chart - Yahoo Finance UK",
+      "Archer-Daniels-Midland Company (ADM) options chain – Yahoo Finance - Yahoo Finance Singapore"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 24 則事件，焦點為好市多、沃爾瑪、ADM相關動態：「Tyson Foods, ADM and Bunge: valuation risks and trade-rel...」。主要關注主題為產業通用、食品安全、食品通膨，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Tyson Foods, ADM and Bunge: valuation risks and trade-relief upside compared ...（產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Are stores open on Christmas Eve 2026? Holiday hours for Walmart, Costco, Tar...（產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

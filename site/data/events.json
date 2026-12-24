@@ -1,5 +1,469 @@
 [
   {
+    "id": "adm-2026-12-24-001",
+    "date": "2026-12-24",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Archer Daniels Midland (NYSE:ADM) Stock Rating Cut to Hold (C) at Weiss Ratings - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnhjUTlMWlJvdjZIMVBjOHlHRVRmYnJOSlBfeFF6WExEelc0UWpnWW5xeUxlTEdJZVJZN1p3d0Qwc0tYQXlQZkNBSjZNQXI1dHhYSjdrYlpXTFh3WVR0ZVplcUZJbkJ3dl9Lak1WTW",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnhjUTlMWlJvdjZIMVBjOHlHRVRmYnJOSlBfeFF6WExEelc0UWpnWW5xeUxlTEdJZVJZN1p3d0Qwc0tYQXlQZkNBSjZNQXI1dHhYSjdrYlpXTFh3WVR0ZVplcUZJbkJ3dl9Lak1WTWRSMjhBV0tuRWVOTUpzZjB2LWt0al9zSmdXNTV3NGVOQnNyanY5Q0FqN1VtajBEV0NkNmdfX2VLSGtqdHFVVWdtdkdodmxlS3lyN3ZrclJEUldoWlo4U01mWXh0UHV5RlZ4OEZZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-24-002",
+    "date": "2026-12-24",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bunge Stock And Other US Agriculture Names Back In Focus After China Trade Truce - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOTl9FQ3Z0UGRhNXZRWDRUSm1JQjRwWWJLNE4zLWFhTExmNUIwbThZVkVlaUdpR1dGQVYwbFVBY1pRMHFOU3RzcGxmeDVWWEpSdDBwZWN0MGUxWlFfYVg0ZGlUaDBCaGN1Wm03S21SWl",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTl9FQ3Z0UGRhNXZRWDRUSm1JQjRwWWJLNE4zLWFhTExmNUIwbThZVkVlaUdpR1dGQVYwbFVBY1pRMHFOU3RzcGxmeDVWWEpSdDBwZWN0MGUxWlFfYVg0ZGlUaDBCaGN1Wm03S21SWlpfWkVMc0RoQ291MW51QW9IU2I1YlZVemZsSmdZYTBYNTRSS0lZMU5hQ1hBOUl1UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tyson-2026-12-24-003",
+    "date": "2026-12-24",
+    "companies": [
+      "tyson",
+      "bunge",
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tyson Foods, ADM and Bunge: valuation risks and trade-relief upside compared - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHNINk5IeExWY0VELUdQaUE2Z3FLR25UcEFXb3VobXhTQzhxSF9hS0NRTUpoTkhzbHhDR0JRR1VyRGNTMDJhT3otVFZ5T1NTTkdlenJDazlYWGVxQ2hBSWhsemlPd09veGJOcC1OME",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHNINk5IeExWY0VELUdQaUE2Z3FLR25UcEFXb3VobXhTQzhxSF9hS0NRTUpoTkhzbHhDR0JRR1VyRGNTMDJhT3otVFZ5T1NTTkdlenJDazlYWGVxQ2hBSWhsemlPd09veGJOcC1OMENEYkNHaWVBTThLNTA1NXh6aTJVajN3Y1NMaEdVWkIyMEVjY2hSeEhtMmZ6VGctTEpmb1BqdkhkYUtSS3FTeDNnRnoxd21UaU5jMVBrUUtYa2lxTlhGMWZCeWg3MWo0QVF2?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-24-004",
+    "date": "2026-12-24",
+    "companies": [
+      "walmart",
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Are stores open on Christmas Eve 2026? Holiday hours for Walmart, Costco, Target, Whole Foods, and more - Fast Company",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazdkSDFUNXhCcV92OWhIRVVZdWxCOFFPWnRfVHFwbkZJYV9neWZrdmhpVjFsTW5wcms4aWdkR29LbzNDNzlrVWhzQ01xNDVZaFhRLXhrTUpzMWdMNmN3dnJxQm9YNW9ndGZwU3VXaT",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazdkSDFUNXhCcV92OWhIRVVZdWxCOFFPWnRfVHFwbkZJYV9neWZrdmhpVjFsTW5wcms4aWdkR29LbzNDNzlrVWhzQ01xNDVZaFhRLXhrTUpzMWdMNmN3dnJxQm9YNW9ndGZwU3VXaTZQQ2F4Q3ZidTFUQ0hyVnh4clc3XzdFbjJSejRNVk1hR3RZOW1qeElTeERvSWtrM3NwaElwSVgyNUZPU29SaUllS0xfMm9TeEF1Wm9XQ3RTZUNXdmZDczBURDJENXhfN0Q2?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-24-005",
+    "date": "2026-12-24",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027? - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0JVR2lDZWNZX1FSQkRodzk4ckxvUHVPY1JmMWhjSTQxNm5Hb2NSbFAzbHhaNGcyenFRcXUycEEyOFNJXzR6SDJhY1ZwNW95VURISVlZRXVCMmktS2xVaE5Jdk5SSS1SdVRNMFhhSn",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0JVR2lDZWNZX1FSQkRodzk4ckxvUHVPY1JmMWhjSTQxNm5Hb2NSbFAzbHhaNGcyenFRcXUycEEyOFNJXzR6SDJhY1ZwNW95VURISVlZRXVCMmktS2xVaE5Jdk5SSS1SdVRNMFhhSnFLd3FwTlBrNFFQb0Frbkl3ekdiUmpPS1E1YkFyeF80MF9JeUpoaVJNUi1UX1lGTVVmUVFsN014QlUyUktkRU1ld0hyV3VTaUNPZ1hwU1VHUG9rc19RT0JsSmI2TXByRGxC?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-24-006",
+    "date": "2026-12-24",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kroger taps former Walmart leader for chief merchant role - Retail Customer Experience",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlc3TUczMmM1N18yODJIMG16SHg1dVN5NVFIQ0JraV82bTQ1dS1QZWtLb09vZ1R3d3d3dHR4Z0J1TW56dXlmVUl2STNXeml0X1RrM2VnbktTR3hNQ3VOVC0xdVlBY2YtSmlFX1RQOT",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlc3TUczMmM1N18yODJIMG16SHg1dVN5NVFIQ0JraV82bTQ1dS1QZWtLb09vZ1R3d3d3dHR4Z0J1TW56dXlmVUl2STNXeml0X1RrM2VnbktTR3hNQ3VOVC0xdVlBY2YtSmlFX1RQOTFmN3hsTUotbVI0TlJiUGtubTVYaGdEOEhwaldKM3AtaTNrWVd1MUFOb0ZxMGtNR1pfbllPSE1BUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-24-007",
+    "date": "2026-12-24",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Time Does Walmart Close Today? Christmas Eve Hours, Pickup Cutoffs and Whether Stores Open Christmas Day - International Business Times Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5nbGloS0d2bUIzMlZRcEg0cERTNTVCLXJhUFdfbnI2WmJFNFVIaTFtSFVPakwyTWQzeXNFcFRqWGxyeGVHLXRaRkI1dVUtM1F6TDdRcXZScFpTNlNSWVc4SzhmaWNIaHVfTHBiMi1VMU",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nbGloS0d2bUIzMlZRcEg0cERTNTVCLXJhUFdfbnI2WmJFNFVIaTFtSFVPakwyTWQzeXNFcFRqWGxyeGVHLXRaRkI1dVUtM1F6TDdRcXZScFpTNlNSWVc4SzhmaWNIaHVfTHBiMi1VMUxZRHd1U1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-008",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products — so far. - Business Insider",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUNUenFsRnJFVmNzc0ZCYkNxaHV3N3F2M1N0dzdnNFFjS0tlWWc3SXY3cVdKQUhDazI0UGdlTTVUcGNtSzdKSDlncHlYdmF5QXN0TjVqSmlnREp2N1c3aUc0SUFybzc0OX",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUNUenFsRnJFVmNzc0ZCYkNxaHV3N3F2M1N0dzdnNFFjS0tlWWc3SXY3cVdKQUhDazI0UGdlTTVUcGNtSzdKSDlncHlYdmF5QXN0TjVqSmlnREp2N1c3aUc0SUFybzc0OXhQZFBPcHV0elJwU1lBNXlUWlhlUDBtR25paw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-009",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "8 Kirkland Signature Drinks That Beat the Name Brands at Costco - Martha Stewart",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBSaWRXVkJtR0swT1ZIM0prbWpkcTE5clZKQ2J5R1E2elByRUFmc29GbnNwX1ByNmZFbWNsVE5Wa1JVaWlHSGVWSl9COTVfN0RhYVk2a3ZTYVluREg2cVBkOS11MTJxdEI3dV93Vkp6Z0",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSaWRXVkJtR0swT1ZIM0prbWpkcTE5clZKQ2J5R1E2elByRUFmc29GbnNwX1ByNmZFbWNsVE5Wa1JVaWlHSGVWSl9COTVfN0RhYVk2a3ZTYVluREg2cVBkOS11MTJxdEI3dV93Vkp6Z0p1bnFfbWJxRw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-010",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "3 Stocks That Deserve a Spot on Wall Street's Nice List - NewsBreak: Local News & Alerts",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVA4ZTViVGZwX2lBLVBTeC05alB5ZVVoemttWTZPQmNnWERYa2lJS0tNR1JTbUs4TE03RnQ3OFkwWkhCR3BuZS1zRkI1NlB3WnY3Q1Fib0dvRnI2Ny1WaWVhOXJ6cVBVamZRSDR2QS",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVA4ZTViVGZwX2lBLVBTeC05alB5ZVVoemttWTZPQmNnWERYa2lJS0tNR1JTbUs4TE03RnQ3OFkwWkhCR3BuZS1zRkI1NlB3WnY3Q1Fib0dvRnI2Ny1WaWVhOXJ6cVBVamZRSDR2QS1VbXc0TmhROFZiVWZZbHlaT1Mta0tUMUdCMTNtQVJDVjI4UWdvWklFaS14bFdEd3lNZVdiY0p3Q3JtVFJZbTZGMlB6YnFLT3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-011",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco says it’s slashing prices after tariff refunds to help strapped consumers. Which items can you snag on the cheap? - MoneyWise.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOX3l0TFdMOThLWmlra3dZTHRRNnAyVENtVDFZeTNuS29CaWUwZ3E1ZVNYWGcxVm5RU2pzSFp6aGVFZjVOaVVhR3VjS0JlZFl1MmtRUGR1Wkh5eEV2eVJuSk9GWXFpSXhpV1l1MEtpT2",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX3l0TFdMOThLWmlra3dZTHRRNnAyVENtVDFZeTNuS29CaWUwZ3E1ZVNYWGcxVm5RU2pzSFp6aGVFZjVOaVVhR3VjS0JlZFl1MmtRUGR1Wkh5eEV2eVJuSk9GWXFpSXhpV1l1MEtpT2RzcElPQVBGRTZqZ0k5ZnFOUkxUUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-012",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027? - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjFBbEFGcXVLcVFsRVA3T0xub2xJR0plS3hLZmlWQXE2eUFFLUkwbWVmYkNHaEUwdHNCLXpFaF9DcnVGRlBLNS1NOGdrU2dVX0lsTzhPZWZFeExGTkVTNWpRZ0YzTUVjYU9ZRjVyRE",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjFBbEFGcXVLcVFsRVA3T0xub2xJR0plS3hLZmlWQXE2eUFFLUkwbWVmYkNHaEUwdHNCLXpFaF9DcnVGRlBLNS1NOGdrU2dVX0lsTzhPZWZFeExGTkVTNWpRZ0YzTUVjYU9ZRjVyRER5NWtmSFpIc1pnajI3eUYtS01DSVg5YnhVeEhCVFU3TUg5dHBrS3RKbHBTejFxalVnTUxBRHo4TnJHLTdveGhJTWdPUENkRTkxQXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-013",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "food_inflation",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Lowers Grocery Prices After $489 Million U.S. Tariff Refunds - ClashReport",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPSk1FdGhSbnB1b1piQU9vbkNjSmxQZVdlcFpHNmx0X3RMc1RINlNRUjJ2SklqYzRDUG9DbnlBdXhZMWVMMVNITGszN0hiNGkyQS1ZRnYxN1ZIclNXckgtZ1Z0STA0NE9oMV90eHk1ZG",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSk1FdGhSbnB1b1piQU9vbkNjSmxQZVdlcFpHNmx0X3RMc1RINlNRUjJ2SklqYzRDUG9DbnlBdXhZMWVMMVNITGszN0hiNGkyQS1ZRnYxN1ZIclNXckgtZ1Z0STA0NE9oMV90eHk1ZGNwOFRSWkI0SkRra2pxcjlrN0xJQ0xQMlNmcWpjSnlkeVhxZW1PNzdrZzFTVEV5SHhkQTg4Z2psSkd4MU40VlY1U0M5T2ZadHRSckNYaXdoS3l1b0Fj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-014",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A Costco Wholesale (COST) Insider Sold Shares. How Much Do They Still Hold? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUdJbjZ6ZWd3WktVdTRjVEVYc2ctYVJhbC1lN3lDY3Y4ZTgxY291VnpWTEJ6c3hsYVRWejgxRXZXUzZKa3Q0dmZVVEJIakhJRE52TWh3VEZ1UnRTRG1IX1Ffb0tWbWtmVXZDdThXQW",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUdJbjZ6ZWd3WktVdTRjVEVYc2ctYVJhbC1lN3lDY3Y4ZTgxY291VnpWTEJ6c3hsYVRWejgxRXZXUzZKa3Q0dmZVVEJIakhJRE52TWh3VEZ1UnRTRG1IX1Ffb0tWbWtmVXZDdThXQWJlVDZEVjNES3FJMGtOTC1CTTNSWmFUSTRPM0Q4SV9LVEhVczk1QWdUTFVvSXM0MlVTTmtCUWxBZDA3ME9yaTFoYWtVMmpzd1owNC11akZma2xIWjBkOVJDdjdGZmw0Ul9zR3JaOEdUWTluM2JMR0HSAeMBQVVfeXFMT09mZXZXZjZleXhoWWlob1lPaWRWZDYySjBSWG9WT0FZbU04WFBRX0tlbUpPTDlDbmVwMXA3REJjUk1HMWVTQ3FmOHVGMjRCZjBZcmtGelprYlNFTWlyNFNSV3lBTmstZ3luVTNCcDVhbzJRclczUTFfRlJiNTh0bXg4cURnMUIycjRzZ0kxbkRfM0tOWTF4bFkwYklCbHY3UzRQYkh4cUZteGRiMXRTWkRSaE8yZDlaOUQzTmlTZ3RjWU1XdzNLazNsZkJXYmJuVWhQTm5HWFpyOGJrWnBjSkRsVFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-015",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Form 4 Costco Wholesale Corp: Yoram Rubanenko (Executive Vice President) For: 22 December - Investing.com South Africa",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdkxoOE5jZ2U2S25qT0NTeWlFRkdUUHVVcWh4OVpBaTQxeXR1alBtVmdnSHdfTFpSNDQ2MFl5bVEtXzFqd2hWWnlKVmw5R3hyMENsV2V2V05ZZTBnRWx2bWlDV1UwVzlmMno1OXVKSk",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdkxoOE5jZ2U2S25qT0NTeWlFRkdUUHVVcWh4OVpBaTQxeXR1alBtVmdnSHdfTFpSNDQ2MFl5bVEtXzFqd2hWWnlKVmw5R3hyMENsV2V2V05ZZTBnRWx2bWlDV1UwVzlmMno1OXVKSkhKci1JcTRUbXo1OUZoQjV5eFhSS28yZFJYY3ZDaHBiSWVwbEptdXNqdmd6Vm1uNnJLQUpwVmlWTUt0X1lkZEZRd254LU8zbzBnRXJ4U3gxZ0NWcG81YzNJa0N3VzEybTZsb3FCODhBb3VPeWJOanJR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-016",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Wholesale (COST) EVP Yoram Rubanenko Sells 2,473 Shares - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOTHJVRllnVlB4Yl93SWhLbVYzdnhrNDhiWWdXb2RVaUk0SWpiczNCQ05jNkZOWDRjREhnNE1rd2NVczMyNF8xNDM0bV9OVzV2aHJrZEItMTBHNVFYeVFWM01rRFNBUTRLM0w3SFJNZH",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTHJVRllnVlB4Yl93SWhLbVYzdnhrNDhiWWdXb2RVaUk0SWpiczNCQ05jNkZOWDRjREhnNE1rd2NVczMyNF8xNDM0bV9OVzV2aHJrZEItMTBHNVFYeVFWM01rRFNBUTRLM0w3SFJNZHl4b29nUHNWbjR1Z2ZKM3RrMXpodnA4TFR3VzRIRmdJd2ttN0lhMnE1V3RJMFZBYVE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-017",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US prices, China exports, M&A: Petfood Industry News Quiz Dec. 18-24, 2026 - PetfoodIndustry",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRFJuZG1taDZHRFBuNkp2NmlPYWVoZWd0Vnh3MlBsNktrRVVqNHVQN2tnSnktU2hzdFo5NlBEXzF1dWNmdHZ5S3hkNUVITXNwTUJzZXJiODdDOWlzcDFDeXBydE9TZk1fTFN4eEJIc2",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRFJuZG1taDZHRFBuNkp2NmlPYWVoZWd0Vnh3MlBsNktrRVVqNHVQN2tnSnktU2hzdFo5NlBEXzF1dWNmdHZ5S3hkNUVITXNwTUJzZXJiODdDOWlzcDFDeXBydE9TZk1fTFN4eEJIc2JfSFM0T2MtM00xVWJ3STR5dnZtOHQ5NkMxbTFQT3g0QkRQcm5XOTB0a2tjd2kzc1BRTzItT21RcnpRdzRzbHkwZllWWENjN1BQdTFqTnMzZ3BZay0xWlZSeXk1bi1Ra3lGQzc2NA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-018",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hawaii restaurants push ahead in 2026 despite rising shipping, food and labor costs - Pacific Business News - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3dMZzNDZW9GYzhUTDlKUTVpWjlqTW9iZWZtdmpPTE4yLUpGRWd0b2tJY01FVzZlTnNHd0hrU0Jmd3J3eEJ6WjFuYVFfaU80YjNDdUxLLXZmSENQT1hQUG1iMmVrc2JHeXdITWc4Y2",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3dMZzNDZW9GYzhUTDlKUTVpWjlqTW9iZWZtdmpPTE4yLUpGRWd0b2tJY01FVzZlTnNHd0hrU0Jmd3J3eEJ6WjFuYVFfaU80YjNDdUxLLXZmSENQT1hQUG1iMmVrc2JHeXdITWc4Y25oSGN6Q29HSlplREp4UHg4RUFkRlRXS05mc3ZrM0NlRHNITmJVTDUzYjI1SUZSQkJVLVM0RUlkSVM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-019",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From GLP-1 to M&A: Just Food’s top ten most-read interviews of 2026 - just-food.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTZTWVUzenRZbnRjUFRIYmc0eGpCMnNlVTZJN0NBZ0NwWjF0ei15a3N3RVgwci1kenNUYzdiZnJQV0Zsd0VJak9XRlVxRk9oV0xKMHJnTFdBdW1kc09wVXVORDNCZUdMZHFZNTliNj",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTZTWVUzenRZbnRjUFRIYmc0eGpCMnNlVTZJN0NBZ0NwWjF0ei15a3N3RVgwci1kenNUYzdiZnJQV0Zsd0VJak9XRlVxRk9oV0xKMHJnTFdBdW1kc09wVXVORDNCZUdMZHFZNTliNjhyUnJMYlp3RDhGc0NRelZWZVpCeC1WZDVMMEp3YldHRUZaY3dTQU9EclhuRDBiTE9Cd1kwUA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-020",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "health_wellness",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Functional food market grows in Switzerland - SWI swissinfo.ch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPalFVc01aZzdkcEwxNHZxVWRXV0ZNbjdOS3l2V0hUQmdHeFdGMTZ0bnZDaF80RExFNF9DLWRkMXdCTzVyeERWaGlUZG1Uc0wtSVhvSTZnakZmbU9nSHFnYkpweHpGV2FOZ3BST1hEcj",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPalFVc01aZzdkcEwxNHZxVWRXV0ZNbjdOS3l2V0hUQmdHeFdGMTZ0bnZDaF80RExFNF9DLWRkMXdCTzVyeERWaGlUZG1Uc0wtSVhvSTZnakZmbU9nSHFnYkpweHpGV2FOZ3BST1hEcjhyQ1A1TWVBZ2hKcEdkNDlaWW9jWkhaZk1LQlVpY2F2R3dMU0xyV2xwa2cydDVYZnJJUUJ3bWUtSEpoQ285MlFMQ1FGSXI5VjliMS1DaE1kRHNGRzYyLVBxbWhuVW9VbUtLaWNwblRPWjBobWkxN3lsRFRLQjhjOFNoTW01amM5V1Z2X0tXZlNkQXBHWlZUUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-021",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "food_safety"
+    ],
+    "impact": "neutral",
+    "title": "Publisher's Platform: Here's what would have stopped the Top 5 recalls this year",
+    "summary": "None of the fixes is new. Test for the hazard you actually have. Make traceability enforceable. Tell the public when the recall starts, not when the paperwork is done.",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/publishers-platform-heres-what-would-have-stopped-the-top-5-recalls-this-year/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-022",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "food_safety",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FDA investigating new Salmonella outbreak; work on other outbreaks continues",
+    "summary": "<p>The Food and Drug Administration is investigating a new outbreak of infections from Salmonella.</p><p>The Salmonella Muenster outbreak has sickened four people but the FDA has not reported the pati",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/fda-investigating-new-salmonella-outbreak-work-on-other-outbreaks-continues/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-023",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Proper cooking temperature can reduce foodborne illnesses",
+    "summary": "Other tips: Eggnog is a holiday classic, but homemade recipes often call for raw eggs, which can carry Salmonella.",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/proper-cooking-temperature-can-reduce-lasting-foodborne-illnesses/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-024",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "food_safety"
+    ],
+    "impact": "neutral",
+    "title": "Church Brothers recalls bagged salad because of undeclared egg",
+    "summary": "<p>Church Brothers Farms of Salinas, CA, is recalling Little Gems Salad Kit Champagne because it may contain undeclared egg.&#xa0;</p><p>People who have an allergy or severe sensitivity to eggs run th",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/church-brothers-recalls-bagged-salad-because-of-undeclared-egg/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "walmart-2026-12-23-001",
     "date": "2026-12-23",
     "companies": [
@@ -391,6 +855,180 @@
       {
         "name": "food_safety_news",
         "url": "https://www.foodsafetynews.com/2026/12/fda-extends-comment-period-for-changing-cadmium-levels/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tyson-2026-12-23-022",
+    "date": "2026-12-23",
+    "companies": [
+      "tyson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "WA Manufacturer Chooses Montana for $800 Million Expansion + Tyson Foods Is Selling Its Pasco Plant - Yahoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXRsLWc2Y1JzVTNaMzE4bEc5d2xyTzQ1QmN0SmtfR3NuUDJ1UmpjRVlLUW9nQ2xvTTFSQXRWeVdMODNDVi1KckxYeGptWXdVdGlQTVhUZDdIdkpkSjdSR2ZFdmFFU25wVnFmUTBGM3",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXRsLWc2Y1JzVTNaMzE4bEc5d2xyTzQ1QmN0SmtfR3NuUDJ1UmpjRVlLUW9nQ2xvTTFSQXRWeVdMODNDVi1KckxYeGptWXdVdGlQTVhUZDdIdkpkSjdSR2ZFdmFFU25wVnFmUTBGM3R1RGVwZkFjLWdYazZUTGFxZGxiaVBEallvODVqcg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "uni_president-2026-12-23-023",
+    "date": "2026-12-23",
+    "companies": [
+      "uni_president"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Uni-President China Holdings Ltd. Market Cap – LSX:A0M8X2 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5WU3Izelk4c2hxMHE5bXF0RHlNZXZjN19Zc1A2TEhSdUFGYkt1UXViM3BHZEdSX2ItRm56NVhvSURtWUpoNnhSOFI3YXptWkxZWXhhUjRuTTBZSFdfVkRqWDJoRlBMYzBXT2J3NVN1YV",
+    "sources": [
+      {
+        "name": "uni_president",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WU3Izelk4c2hxMHE5bXF0RHlNZXZjN19Zc1A2TEhSdUFGYkt1UXViM3BHZEdSX2ItRm56NVhvSURtWUpoNnhSOFI3YXptWkxZWXhhUjRuTTBZSFdfVkRqWDJoRlBMYzBXT2J3NVN1YVZoeWhSZW94NQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-23-024",
+    "date": "2026-12-23",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs - PBS",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHdLTW10SGRqbGRwQ3FWNkY2Ym84b0NJTjVsSXg5TWNEY3Zhc0I4SXdodUJsd29tWXUtR3FtX0pvMUk2N2liZjYxbU5ybktfUHMya2dwMzJsSU1DY1hzajdKaUtkRWhKOUR6TFg2WE",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTHdLTW10SGRqbGRwQ3FWNkY2Ym84b0NJTjVsSXg5TWNEY3Zhc0I4SXdodUJsd29tWXUtR3FtX0pvMUk2N2liZjYxbU5ybktfUHMya2dwMzJsSU1DY1hzajdKaUtkRWhKOUR6TFg2WEZxM2pGR2JxdXM4UWpGbGNEU0w0TGF5b3hhaXRfSy15aWdYTXV6Z2lsUmJiMnF6di1KS21nd2FFWHpXOW5GeGxfOElOYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-025",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A Full List of Stores Closing Early on Christmas Eve 2026, Plus Hours - TODAY.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQOHhzbEhRaHRpdEM1YjBlZUlaLTRneERUb05oS2pzV2dIUEJSTnYzWjdXOGVmbkdJUUZCLXhYWi1pY1J2elM5VEZ5QjJGcnFxeG5xMTdIYTNNckRic21TZ2hiRkw4MV8zeVVOUWtWU1",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOHhzbEhRaHRpdEM1YjBlZUlaLTRneERUb05oS2pzV2dIUEJSTnYzWjdXOGVmbkdJUUZCLXhYWi1pY1J2elM5VEZ5QjJGcnFxeG5xMTdIYTNNckRic21TZ2hiRkw4MV8zeVVOUWtWU19IeldfeWNLNUlsc1d6TVgtb2FYMDYta2ZzVzJ1SW5tRkpOZXMxQUl2VWJMMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-23-026",
+    "date": "2026-12-23",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Walmart, Kroger, ShopRite Among Most Trusted Grocery Retail Brands - Progressive Grocer",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQWGFmN3ZkMmVld1hQNzdtWUhLaXFvV3R2SFE3YW83WjlLbmYwOE1YRXdiR2l2V0NrWW1ONkNYTllMSW4ySG9tMHJlWFpBTmVZODRsR283Mnl4d1J3bUdHZGlIcWItM0ZJSmNKX1k5M3",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWGFmN3ZkMmVld1hQNzdtWUhLaXFvV3R2SFE3YW83WjlLbmYwOE1YRXdiR2l2V0NrWW1ONkNYTllMSW4ySG9tMHJlWFpBTmVZODRsR283Mnl4d1J3bUdHZGlIcWItM0ZJSmNKX1k5M3VEbUg2WmNubkpGdHRSOHNoUkUxVzR5Z2hBM2JkVENBMnVVQmpkRnFHUjd3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-23-027",
+    "date": "2026-12-23",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "8 Costco Deals Worth A Warehouse Run Before Member-Only Savings End On January 18 - Southern Living",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5mcHpwNHNqWlJxLXA2WjBzazhaR05pY0p3RXRadDdETjByTXVhbjEyRzd0QXpmSmtPVWNHckpndU4wMjM1RTB0cU5xbUlFSTU0aHkteVJMWnV4VzlMLUs2TXctVGNPN3VLVVFMV0F2Rj",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mcHpwNHNqWlJxLXA2WjBzazhaR05pY0p3RXRadDdETjByTXVhbjEyRzd0QXpmSmtPVWNHckpndU4wMjM1RTB0cU5xbUlFSTU0aHkteVJMWnV4VzlMLUs2TXctVGNPN3VLVVFMV0F2RjNZSkdL?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-23-028",
+    "date": "2026-12-23",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Wholesale Insider Sold Shares Worth $2,579,924, According to a Recent SEC Filing - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVVJYUmkxYWxLcFY3Ukd2cTluVGRQZ215a08xeXFWMGlUWHhKdktVWkF2aWd3dGlERjJqcjVScXo1bnhVbFhkRWFRR21kQ3E1VFdKRDVqaGY2QTNia2NJdURBeDd5NkdkTy1xVDZyUl",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVVJYUmkxYWxLcFY3Ukd2cTluVGRQZ215a08xeXFWMGlUWHhKdktVWkF2aWd3dGlERjJqcjVScXo1bnhVbFhkRWFRR21kQ3E1VFdKRDVqaGY2QTNia2NJdURBeDd5NkdkTy1xVDZyUlFDR1Y2eDJtR2RnZkFkbFFJdV9KeXlKRnIxbElEQmdBZUhBUmgyVnJ5LUpZd0dPYzR5bk1NMmcyQXg2QlNEZHJUU1dkZVBRcHFSQTktNE9TbFJLemRTM0oxUHBEZkVLTUt3ZFh2eA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-029",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "These well-known retailers arrived in (or left) Buffalo in 2026 - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTI5VGNPak1tdVU2THlYM2hJN3A4bV9Va0sxZ2tsaUlXQVdwYVZLSlVQdmNHT3dhWW94LUtveVRsTWRQOXJkazh6anV4R0hUYXRuUDVNWUNsZFFBQ00tQmpNV0doSEk3QXVvWmo2aD",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTI5VGNPak1tdVU2THlYM2hJN3A4bV9Va0sxZ2tsaUlXQVdwYVZLSlVQdmNHT3dhWW94LUtveVRsTWRQOXJkazh6anV4R0hUYXRuUDVNWUNsZFFBQ00tQmpNV0doSEk3QXVvWmo2aDRlSmdPZHY5T1lJZFBiWDZjall2WlJ2TW5va3JUQ3o3MDY1TVlYcFFWemlPT1JMa2dwLVVNNQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-030",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US Farm Bill 2026: What It Means for the Future Food Industry - Green Queen Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGhtZ0VkWjBqeml4SmZ5UjFKQ0U4dGgwenBEX2lDbEE2NkotNWh0ZVJSU2pUTENydkFady1IcDhBNkxPR1Z6VGZTMjgzNkVnTU5xbjdnQWJzOGJvYWlIeUNqVmpSM1ZIQ2h1QXRWSi",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGhtZ0VkWjBqeml4SmZ5UjFKQ0U4dGgwenBEX2lDbEE2NkotNWh0ZVJSU2pUTENydkFady1IcDhBNkxPR1Z6VGZTMjgzNkVnTU5xbjdnQWJzOGJvYWlIeUNqVmpSM1ZIQ2h1QXRWSi1OSUhjQW1lbmw2b2h2emdMTGQ4a2lXbElyakFJTk9nT0Y4N3NaOGxPcTFPMi1Yb25JblE2S0hOZkVVcVU?oc=5",
         "type": "rss"
       }
     ]
@@ -1124,6 +1762,46 @@
     ]
   },
   {
+    "id": "tyson-2026-12-22-040",
+    "date": "2026-12-22",
+    "companies": [
+      "tyson"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Will a Beef Recovery Be Enough to Fuel Tyson Foods’ Turnaround? - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGlpT1ZCcVVOaGdvQng0MF9sMTloYXZHM1AydzRRUTI5bGJYb1NXSDhQVWRXTFBzdG5uaG9lT3lCeVFGR2RzdFRjLVpnLUpnMzlQS3lIM2dvM0lNLVlHcWdETFVMeHJmbHhpMHdtZ0",
+    "sources": [
+      {
+        "name": "tyson",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGlpT1ZCcVVOaGdvQng0MF9sMTloYXZHM1AydzRRUTI5bGJYb1NXSDhQVWRXTFBzdG5uaG9lT3lCeVFGR2RzdFRjLVpnLUpnMzlQS3lIM2dvM0lNLVlHcWdETFVMeHJmbHhpMHdtZ0hXWkVkblJ5dEFmc0RCTVRUc243eC16N001Zk95bjAxRFM1RmNMUTdzN0Fmeno?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-22-041",
+    "date": "2026-12-22",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Costco Tariff Refunds Pass on Lower Prices to Customers: Shoppers Save on Coffee, Beef, Christmas Trees and More - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxOazUybU81ZGYwNHVZZWt6eGdRTm9WbGxFc01DRHp1aGZuZllyUG5zakNWZmE2Y2Jna3lyVWJzX3lqXzQ0Q0ZybTZ1aU5CT3RTNkc0SHZIdmhFNlRYcElfVTNIMGh1UnBpUjl6aE1oV2",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOazUybU81ZGYwNHVZZWt6eGdRTm9WbGxFc01DRHp1aGZuZllyUG5zakNWZmE2Y2Jna3lyVWJzX3lqXzQ0Q0ZybTZ1aU5CT3RTNkc0SHZIdmhFNlRYcElfVTNIMGh1UnBpUjl6aE1oV2h2TFlFdEg2T3VXQ2ZGUUllTFhDaFZMd2IwOFd1Nm5rOTF1YlRmU1Y4ZC1DdnJsWG5YZnF3aWFUdVdYSmRNUzRsc2lCS0J2LW5IblNKa2NVWUUzMWVQNTVMcENIc0RaSm9VbTJ1YkMtNHhYTEVhWHJneTY1aE5lVEdzN0VlcWlHNkxtWk5WbjJPbnlIN25qRldiLWRzRw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "walmart-2026-12-21-001",
     "date": "2026-12-21",
     "companies": [
@@ -1772,6 +2450,24 @@
       {
         "name": "walmart",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84WTVhQ2UwR0hHckwwSFZiMkRZWkx1ekQ0MTVxZXBBSkxKTmR3Y292UnJCNjY4MThlVzFOX3ZXRjVBamZGNWpDOW82MGRtMTFwZ1NfcHlLSnVkZUpDNWw3dm0xakV6eXpXNDJXWUQ2b3lsZFh3cDJWT2JB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-21-036",
+    "date": "2026-12-21",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Walmart Express Delivery still offered for holiday gifts: Here’s the latest you can get it - Cleveland.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUl2YXRiSVRFSjM0aTRZUTR0MGcxZDV0REZhTmszSGFnRTBVZFBuVVhwTE5WSnQ1NUJvUGpGOElpb01pcjQtbU9GbVNpMjJLMW00dXU4LThweVJhZDZHUEl0UUtwbm85dmJocUdmSk",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUl2YXRiSVRFSjM0aTRZUTR0MGcxZDV0REZhTmszSGFnRTBVZFBuVVhwTE5WSnQ1NUJvUGpGOElpb01pcjQtbU9GbVNpMjJLMW00dXU4LThweVJhZDZHUEl0UUtwbm85dmJocUdmSk9feUgyZ2FGdllTdFVzYmFGdmVlR1NTdEdCeUFHZjg2SXFPazBodDIzLXkyRXcwbThlVFdqMzMtS05fY3NjSFA2Q2kzUFFGT0R5V1RBMVQ1eTUzUnNYWGZXVWwwNFfSAeABQVVfeXFMUG8tYUJlaWIzOEJraVJlWHRhLWFyWmJiQUI5UmtkbkRBN282ak5PUG1mNDg4dkFDSU15RTVmTUlTTGZid3FkMmczQWg0Rm1qMHZqSWVpZDFHaEwzRDhILXFoWEtUSHVuVVhLeEdGdG53Y2ZUcXRXaHdoRElUbWIxX09scVJKWTJiRi1MSUY2ZGRSWl9JcHlyekZFZ0Y5RXlESUZ5RVlwZmJ2RS1RZmdtczFDdkhpOElNQWpVTjBmSFJQZno0WUU3SjNBSnpLdWZXa3NPb0hlMjUyRVdJcl9neXQ?oc=5",
         "type": "rss"
       }
     ]

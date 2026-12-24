@@ -1,0 +1,16 @@
+{
+  "total_raw": 268,
+  "dup_title": 111,
+  "no_date": 0,
+  "too_old": 89,
+  "gate1_fail": 13,
+  "gate2_fail": 19,
+  "passed": 36,
+  "gate2_samples": [
+    "Archer-Daniels-Midland Company Market Cap – HAM:ADM - TradingView",
+    "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+    "Archer-Daniels Analysis - Is ADM About to Rally? - Archer-Daniels-Midland (NYSE:ADM) - Benzinga",
+    "Archer-Daniels-Midland Company (ARDA.VI) Seasonal returns chart - Yahoo Finance UK",
+    "Archer-Daniels-Midland Company (ADM) options chain – Yahoo Finance - Yahoo Finance Singapore"
+  ]
+}
