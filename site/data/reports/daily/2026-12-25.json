@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:21:59.175857Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "bunge-2026-12-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bunge: Cheap Earnings, Expensive Working Capital (NYSE:BG) - Seeking Alpha",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFVQM2ZjaF9ReEU3eHJDNjlfcDJ5VGZYRlVkak1uTmhnaUJVWjlyZGNYdUNLY09ZR0ZCbkE2cG5leVJfYjdhSHZaRXZreDFhX3ExUzllQUVMdlFqNEJYd3V4MmZTM0R3WXc0UGVRb2RhVk1tcmxJNG53YXV4MjZRYkFDbVEtM2lMY2k1OWV4YXQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-25-005",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "'Palm Oil Free' labels misleading consumers? Food industry seeks regulatory intervention - Livemint",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "raw_material_cost",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc3V6bDJMZ3JvRWJjRUdhZmpLOWdGVEQtVGwzbmlZYmxzcWtZandEQ041QW8yOE9fdWEzME1nMFVEMHU2UERjbFpNWFBSdmJuV2UyekJZWHpYMFUyYzV0MWFWZmsyR2VVRlE3RVFpS1JQUGVqakdyZ040WjdjenpUYW1tVERjbmV2RHFaS0JvVFdwX24wZDExVC1TaFBnbVg4UVpXRjZPcFN2V0hwMVB1enBxTDdadldaNEVwR1FRTWxqXzE0bndhaUpFX0NYa2NIcVQyZ1lFM0rSAd4BQVVfeXFMTUxScmhXbGd1aTZ5Yk96OV9seXRRWk5MWVZiREc3VDBZTUVuOU1ybU1yUkdEUEh1VkNXLVpMSUxJbEVsd29xVjVudnRZTWtsRUhKRHNmUjdYU0toaDE4UUM1OF80a2d4U0dDN2RuQ2dRU0N3SWRlalEycVBodTBVNWtLak5lbFJTQXhLeVp3THdUTG5zdThFX2pNU05VcC1qbFA0RlZMaFJ4dW03ODlFSjdtQTBGNFpweTFxbGNoVW9Fbi14YURHWWJ0Szg2S3dFSWRDOW9SNFFnaHFxRTV3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "walmart-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 - Digiday",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "costco-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "6 Refrigerated Pastas From Costco, Ranked - Tasting Table",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96WGNDX3o4Z0VkbUFIYzBLTlRVYUVaZjUycHZ5YjZ3b1htVlhyMFZUWmNnOEJVNlI0dzJoTkUxUVB0S2wyWlZkTWVvdFd2cHE0YjZFekhwZk1vaUg0d2RVQ2pYVWsyR0FZVWFQUzl2MHpGNHBxT25aUmxn?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "costco-2026-12-25-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "10 Trendy Snack Brands to Look for at Costco Right Now - Martha Stewart",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QTWs2OVB4Y2hPb1RZNnduYTBXajkzbW15UFBWZzBvN0ZXcWcyZWo5VVYyNTB0MUVuNWpCNkgtRjlsOWFuclRPYWlJRVU2Z254T3JkMVFjcGZBOGZ2dk40NUtJakVwcnZaYzNucHhWN3RoT0V3OVBV?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.38,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 2
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      },
+      {
+        "id": "walmart",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "raw_material_cost",
+        "count": 1
+      },
+      {
+        "id": "food_safety",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 268,
+    "dup_title": 121,
+    "too_old": 94,
+    "gate1_blocked": 11,
+    "gate2_blocked": 19,
+    "passed": 23,
+    "pass_rate": "15.6%",
+    "gate2_block_rate": "12.9%",
+    "gate2_samples": [
+      "Archer-Daniels Analysis - Is ADM About to Rally? - Archer-Daniels-Midland (NYSE:ADM) - Benzinga",
+      "Archer-Daniels-Midland Company Market Cap – HAM:ADM - TradingView",
+      "Archer-Daniels-Midland Company (ARDA.VI) Seasonal returns chart - Yahoo Finance UK",
+      "Bunge Global SA (Q23.SG) Seasonal returns chart - Yahoo Finance UK",
+      "TTET Union Corporation Market Cap – TWSE:1232 - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為好市多、Bunge、沃爾瑪相關動態：「Bunge: Cheap Earnings, Expensive Working Capital (NYSE:BG...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Bunge: Cheap Earnings, Expensive Working Capital (NYSE:BG) - Seeking Alpha（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "'Palm Oil Free' labels misleading consumers? Food industry seeks regulatory i...（原物料成本、產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "原物料成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

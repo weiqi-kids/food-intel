@@ -1,0 +1,16 @@
+{
+  "total_raw": 268,
+  "dup_title": 121,
+  "no_date": 0,
+  "too_old": 94,
+  "gate1_fail": 11,
+  "gate2_fail": 19,
+  "passed": 23,
+  "gate2_samples": [
+    "Archer-Daniels Analysis - Is ADM About to Rally? - Archer-Daniels-Midland (NYSE:ADM) - Benzinga",
+    "Archer-Daniels-Midland Company Market Cap – HAM:ADM - TradingView",
+    "Archer-Daniels-Midland Company (ARDA.VI) Seasonal returns chart - Yahoo Finance UK",
+    "Bunge Global SA (Q23.SG) Seasonal returns chart - Yahoo Finance UK",
+    "TTET Union Corporation Market Cap – TWSE:1232 - TradingView"
+  ]
+}

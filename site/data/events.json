@@ -1,5 +1,121 @@
 [
   {
+    "id": "bunge-2026-12-25-001",
+    "date": "2026-12-25",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Bunge: Cheap Earnings, Expensive Working Capital (NYSE:BG) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFVQM2ZjaF9ReEU3eHJDNjlfcDJ5VGZYRlVkak1uTmhnaUJVWjlyZGNYdUNLY09ZR0ZCbkE2cG5leVJfYjdhSHZaRXZreDFhX3ExUzllQUVMdlFqNEJYd3V4MmZTM0R3WXc0UGVRb2",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFVQM2ZjaF9ReEU3eHJDNjlfcDJ5VGZYRlVkak1uTmhnaUJVWjlyZGNYdUNLY09ZR0ZCbkE2cG5leVJfYjdhSHZaRXZreDFhX3ExUzllQUVMdlFqNEJYd3V4MmZTM0R3WXc0UGVRb2RhVk1tcmxJNG53YXV4MjZRYkFDbVEtM2lMY2k1OWV4YXQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-25-002",
+    "date": "2026-12-25",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 - Digiday",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdW",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-25-003",
+    "date": "2026-12-25",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "6 Refrigerated Pastas From Costco, Ranked - Tasting Table",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE96WGNDX3o4Z0VkbUFIYzBLTlRVYUVaZjUycHZ5YjZ3b1htVlhyMFZUWmNnOEJVNlI0dzJoTkUxUVB0S2wyWlZkTWVvdFd2cHE0YjZFekhwZk1vaUg0d2RVQ2pYVWsyR0FZVWFQUzl2MH",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96WGNDX3o4Z0VkbUFIYzBLTlRVYUVaZjUycHZ5YjZ3b1htVlhyMFZUWmNnOEJVNlI0dzJoTkUxUVB0S2wyWlZkTWVvdFd2cHE0YjZFekhwZk1vaUg0d2RVQ2pYVWsyR0FZVWFQUzl2MHpGNHBxT25aUmxn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-25-004",
+    "date": "2026-12-25",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "10 Trendy Snack Brands to Look for at Costco Right Now - Martha Stewart",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1QTWs2OVB4Y2hPb1RZNnduYTBXajkzbW15UFBWZzBvN0ZXcWcyZWo5VVYyNTB0MUVuNWpCNkgtRjlsOWFuclRPYWlJRVU2Z254T3JkMVFjcGZBOGZ2dk40NUtJakVwcnZaYzNucHhWN3",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QTWs2OVB4Y2hPb1RZNnduYTBXajkzbW15UFBWZzBvN0ZXcWcyZWo5VVYyNTB0MUVuNWpCNkgtRjlsOWFuclRPYWlJRVU2Z254T3JkMVFjcGZBOGZ2dk40NUtJakVwcnZaYzNucHhWN3RoT0V3OVBV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-005",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "raw_material_cost",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "'Palm Oil Free' labels misleading consumers? Food industry seeks regulatory intervention - Livemint",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc3V6bDJMZ3JvRWJjRUdhZmpLOWdGVEQtVGwzbmlZYmxzcWtZandEQ041QW8yOE9fdWEzME1nMFVEMHU2UERjbFpNWFBSdmJuV2UyekJZWHpYMFUyYzV0MWFWZmsyR2VVRlE3RVFpS1",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc3V6bDJMZ3JvRWJjRUdhZmpLOWdGVEQtVGwzbmlZYmxzcWtZandEQ041QW8yOE9fdWEzME1nMFVEMHU2UERjbFpNWFBSdmJuV2UyekJZWHpYMFUyYzV0MWFWZmsyR2VVRlE3RVFpS1JQUGVqakdyZ040WjdjenpUYW1tVERjbmV2RHFaS0JvVFdwX24wZDExVC1TaFBnbVg4UVpXRjZPcFN2V0hwMVB1enBxTDdadldaNEVwR1FRTWxqXzE0bndhaUpFX0NYa2NIcVQyZ1lFM0rSAd4BQVVfeXFMTUxScmhXbGd1aTZ5Yk96OV9seXRRWk5MWVZiREc3VDBZTUVuOU1ybU1yUkdEUEh1VkNXLVpMSUxJbEVsd29xVjVudnRZTWtsRUhKRHNmUjdYU0toaDE4UUM1OF80a2d4U0dDN2RuQ2dRU0N3SWRlalEycVBodTBVNWtLak5lbFJTQXhLeVp3THdUTG5zdThFX2pNU05VcC1qbFA0RlZMaFJ4dW03ODlFSjdtQTBGNFpweTFxbGNoVW9Fbi14YURHWWJ0Szg2S3dFSWRDOW9SNFFnaHFxRTV3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-006",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "food_safety",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Keep the holiday meal safe for the day after with leftover food safety",
+    "summary": "<p>Holiday leftovers are often just as cherished as the main meal itself, but they must be handled with care to avoid foodborne illness. The USDA recommends refrigerating leftovers within two hours of",
+    "sources": [
+      {
+        "name": "food_safety_news",
+        "url": "https://www.foodsafetynews.com/2026/12/keep-the-holiday-meal-safe-for-the-day-after-with-leftover-food-safety/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "adm-2026-12-24-001",
     "date": "2026-12-24",
     "companies": [
@@ -459,6 +575,247 @@
       {
         "name": "food_safety_news",
         "url": "https://www.foodsafetynews.com/2026/12/church-brothers-recalls-bagged-salad-because-of-undeclared-egg/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-025",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Stores open on Christmas 2026: Where to find last-minute groceries and gifts - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGEwaVc2TUJyZGNxTFZtd2FzTldnZDl5b3RmME9vbmFHTWM5NEJmLUlXZnh1VHI3SWt3QUc2Ymp1VlotNXZSRDlwSHJtTDBKSzRYSmRpTzYzYWxzMWx6SDRlTG1aYVh2Tm1JaTZ6VH",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGEwaVc2TUJyZGNxTFZtd2FzTldnZDl5b3RmME9vbmFHTWM5NEJmLUlXZnh1VHI3SWt3QUc2Ymp1VlotNXZSRDlwSHJtTDBKSzRYSmRpTzYzYWxzMWx6SDRlTG1aYVh2Tm1JaTZ6VHdLUU10RE9jY2hDSENjMHRBNjR4a3BOUHZ1eGpiN21uZjVMSWM0TUlJcHI2aGg5SFU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-24-026",
+    "date": "2026-12-24",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Two Walmart employees face felony charges after alleged theft at Lake Worth store - WPEC",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxON3JQR3QzUVJ1MHAwODE5U0ZsR2dQZ3RSMmcySFZyMk9IQlRjY3NxOTh4aFhlWktyLVZzU3VvNnFvMVpfcGdZc05XSDY5MWM3ZHAzalJhZ3lKZTZiVDVBVTVFbFU4ZVBORU1vTldhdV",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON3JQR3QzUVJ1MHAwODE5U0ZsR2dQZ3RSMmcySFZyMk9IQlRjY3NxOTh4aFhlWktyLVZzU3VvNnFvMVpfcGdZc05XSDY5MWM3ZHAzalJhZ3lKZTZiVDVBVTVFbFU4ZVBORU1vTldhdVgtaVo0M3I4cDlOMFJoWFdHX290cVA2Tl9ya21iMWRJbjNEMUxuZUx4b052M0Noa2hra0dtZ2cySFh1ZGNPcS0wZ3M2UkIxSVluRC1YeWdvRXNCNVJjVDM3VWw3dlc4N3dWclB4NHZhRWQxSllGUE5tdXhn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-027",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What's open and closed on Christmas Day 2026? Stores, banks, more - USA Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2V6M1A4azZUeVdMLWxNS21mQ0dTWUQxbEtxOE9lWFdKbWZlTDlJbUtwV05MRFczZk9CZjhNT01lTFF6cTF3blUtZTk4RzFiSE1kcEhQT1RGQV9ycFFTcThDMDVrLTZ5QlFyY2dQd2",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2V6M1A4azZUeVdMLWxNS21mQ0dTWUQxbEtxOE9lWFdKbWZlTDlJbUtwV05MRFczZk9CZjhNT01lTFF6cTF3blUtZTk4RzFiSE1kcEhQT1RGQV9ycFFTcThDMDVrLTZ5QlFyY2dQd2FFNWZhcmxJVFVXV2tPUWN6UlpvcEgyV05BVmtzZXdCSU1hMm1MZVJsRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-24-028",
+    "date": "2026-12-24",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2 taken to hospital after car crashes into Las Vegas Walmart store - KLAS 8 News Now",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmVqTHNmRUoxeFp4NGxhcWVhdFNSYjdyX2ROaVhqNWhwWWZtMlB4R0xGaE5acVpHZWhsdWoxdmowQmRKUFdiUFpQQ1F5alozQUR1ZjZwamhZQWljdFpJeVpmUUpXb1FkVFlISnRFeX",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmVqTHNmRUoxeFp4NGxhcWVhdFNSYjdyX2ROaVhqNWhwWWZtMlB4R0xGaE5acVpHZWhsdWoxdmowQmRKUFdiUFpQQ1F5alozQUR1ZjZwamhZQWljdFpJeVpmUUpXb1FkVFlISnRFeXZOWWNRQlRTOF9JR09YN3RFMkZKallETVFYSHVKeDFjLXp0RUdOWFpETFU3Wnh5X0JMbnM5YTdHanF3VUdl0gGyAUFVX3lxTFA5eUZWbkxKMV93R1pmelp1SzZmWG5UQ096VjhFaGdKcDNDVkROWXhuNUJ0Nzd1aFdnZzFuWXdQQS1SNDJtbEw4dGU2czRqdkc2cjAwaktCeUd0NDQ2T0VPaTNHcnNGbXhlTXlQY0Y0bXVVU19DS3VvQW9jM3RVaUMyMkhJcTB1eDZNSWpsNUJIMFVsSlRIenJhWFZQZG8tb3R5Qm5FNDloRlZnVk12X1BTY0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-029",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What’s open on Christmas Eve and Christmas Day? Grocery store and fast food hours revealed - New York Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0UzcHNIRXR4OHQ0MXc1ZWRiOGRWYzE2QmFqdXA2YjBmaUx4NWpmZ05vd0IzMkEyMjJCZHl2ajFDaGoyWGQ4UWNwQlVBb0tQS21HODhLeUNLMGtia2l2LWY0NmpqT1Y2ZkhHTzk2RE",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc0UzcHNIRXR4OHQ0MXc1ZWRiOGRWYzE2QmFqdXA2YjBmaUx4NWpmZ05vd0IzMkEyMjJCZHl2ajFDaGoyWGQ4UWNwQlVBb0tQS21HODhLeUNLMGtia2l2LWY0NmpqT1Y2ZkhHTzk2RExyQ0JNWWw2ajFlTkZXN001allEbzRRTFZZR1JCVHBaZldjakllOWI4WkNMdktKZzd6dllV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-24-030",
+    "date": "2026-12-24",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What’s open on Christmas 2026? USPS, Walmart, banks, mail delivery, stock markets, restaurants - Cleveland.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnF3Zi1jaVluTTlHNTAzWk9WSFhtNWR6aEdGVVpwTkNMRFhENXJqYXdqZlF4WlF4RkdZQjNNSktzTWN5YlJOMHg3R3dZcGZySW1pYTY0NzN5YUFKSFRaSy1FejVMTklqR3lTbEhxaX",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnF3Zi1jaVluTTlHNTAzWk9WSFhtNWR6aEdGVVpwTkNMRFhENXJqYXdqZlF4WlF4RkdZQjNNSktzTWN5YlJOMHg3R3dZcGZySW1pYTY0NzN5YUFKSFRaSy1FejVMTklqR3lTbEhxaXhDdHprMG1rME5Va1hwUXQ4c05iMnRBU0Y1aU5ON3duTFM4SzFrODM4T3NGOWs4XzhyeWpGbUdLTzBqaTB3UzNHZVd4RnhwaVdRR2JVQ3F4THhROUFQaXBYRXNWONIB3wFBVV95cUxNV096LUZLcUQ5RGl6R0RXeEtWYUF5RTlKYXdIOXJSTHJUSjFUTllWMGFxX3dSYWRERWtiRzdHSEZOTGZTSTZLS2lXUHhONzBJNGdkYUVnVXlIVllNUlpaUklkVk9TUWU5Y3JGS09tdmNhdktta1VaTnVRS0dqUnREcC1wdzhXRkhieUdIeTlDMEJvaDBYOWRSQkszMWlMMWlGSnNoR05pMER3TVhNalJLNVBhMHRQNGRSX205ZEhZaUtzMkczWWMwVF9BV0hRRmtVLTltSlVqQUI5ajVqeVRR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-031",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Major grocery chains shorten Christmas Eve hours ahead of closures - TheStreet",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9YRDZJYWpYd3IwUVBuam53NVJVbjBHYldtRDhmVGNvNGVQNGJ5cDJSTXJJcXB1QThhRDhzQWRaQ0tfQS12ai00c3NnMDFvNDR2WmpuNkFXdGo1WXdac1pzZGNtc3Z4dnVVWEw1ZGNrOX",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YRDZJYWpYd3IwUVBuam53NVJVbjBHYldtRDhmVGNvNGVQNGJ5cDJSTXJJcXB1QThhRDhzQWRaQ0tfQS12ai00c3NnMDFvNDR2WmpuNkFXdGo1WXdac1pzZGNtc3Z4dnVVWEw1ZGNrOXRKS1VJTGhyLS1Wcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-032",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco will lower prices on some items after receiving millions in tariff refunds - KSL News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFVOTHhpdUxkNHYwc0ExWUJUdEZLWkczQUNUWnBJbm1uTXhsak9hNG8zZEhSNms0MFo2LXdVNXdHWWtYV09UcXUtZ3R4cHRwLVRfNWxPWnUxbk1mcVlKaTF1dEJDSERiUFQ2TEFzR1",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFVOTHhpdUxkNHYwc0ExWUJUdEZLWkczQUNUWnBJbm1uTXhsak9hNG8zZEhSNms0MFo2LXdVNXdHWWtYV09UcXUtZ3R4cHRwLVRfNWxPWnUxbk1mcVlKaTF1dEJDSERiUFQ2TEFzR1hySmVWOHR1SU1TWDFBRjZXVVYyRXdiNG1tR3pqd3I3dEVsS1dTLTRSMjNDV2lTbUdrY3lRTTJfN0QwXzZfY3ZOZVUtRFVfTTNfOWc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-033",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco Now Has the ‘10/10’ Product That Sold Out at Trader Joe’s - Allrecipes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5ndTBQMGpzOEFVTXhIZW1Cd1RoMlJoQ3g3NG5DQXZNNnVkMkdmNklkcV9HNFI3SlRQcUtHWFBtV2pZRHg5TjR3cHZuTVlHSEF5bmxHTm1SY0FHMjRfbFBJa1BhcUpIZUdlN01PWA?oc=",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ndTBQMGpzOEFVTXhIZW1Cd1RoMlJoQ3g3NG5DQXZNNnVkMkdmNklkcV9HNFI3SlRQcUtHWFBtV2pZRHg5TjR3cHZuTVlHSEF5bmxHTm1SY0FHMjRfbFBJa1BhcUpIZUdlN01PWA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-034",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco’s KS2 Mallet Putter Is Finally Here, Nearly Three Years After We Spotted It - MyGolfSpy",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQOVM4TW5BN1NtRWRHcnNLS3JVMFRxZTJTczJ0Nkpkd2s3T3ZnMzhRUnFXZkJtTEFObGxZdjNqWjFwUmpCTHFMSUttQTUyOUlra1hKQWYxVmdQVWZ1bVlUZWJVTHNYSENTOWgwemFvNT",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOVM4TW5BN1NtRWRHcnNLS3JVMFRxZTJTczJ0Nkpkd2s3T3ZnMzhRUnFXZkJtTEFObGxZdjNqWjFwUmpCTHFMSUttQTUyOUlra1hKQWYxVmdQVWZ1bVlUZWJVTHNYSENTOWgwemFvNTJyektVRnNhcUNJZjhiQ0lZXzlVSUluRnlXRlotbDBlYTBSNHRvTGdUOU5MRVRLRXdCWUJSU3EzWDB4LVhMd21PVmtIM3ozRjQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-24-035",
+    "date": "2026-12-24",
+    "companies": [
+      "costco"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Costco, Nordstrom jewelry supplier files for bankruptcy - Puget Sound Business Journal - Howl.link",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pWHNfWmdpSGYtRXJ0WmxKY2k4Rks4MlFId3JnblRBZzVZSjdISGZfa0tvU18yMXhRbjhR?oc=5\" target=\"_blank\">Costco, Nordstrom jewelry supplier files for ba",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pWHNfWmdpSGYtRXJ0WmxKY2k4Rks4MlFId3JnblRBZzVZSjdISGZfa0tvU18yMXhRbjhR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-036",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Malia Spencer's stories of the year in food, restaurants and startups - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNd1VmUjdvYU1CZmdYczN0M3ZOd1d4bWNIRWZaa2hZNjJZTDgyMDBFUThuZERGV2JKdXY2djlkU3B1bmVnbU1aWHBmVndjZ1lVek1pQ1NBQTlhdjBvaEFRc1RiOEFLMVljX0dWMVFQTl",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd1VmUjdvYU1CZmdYczN0M3ZOd1d4bWNIRWZaa2hZNjJZTDgyMDBFUThuZERGV2JKdXY2djlkU3B1bmVnbU1aWHBmVndjZ1lVek1pQ1NBQTlhdjBvaEFRc1RiOEFLMVljX0dWMVFQTl9tOHE1Z09QMTJTQTd1b054OVVhaDBONnlGV0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-037",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Winning The Restaurant War: The Secret Sauce of Acing the Food Industry for Profit and Recognition - LoudounNow.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxQR1N0RWNadnRsV3N2QnkxeXhKODVib0ZyZjVvYXhqb09KN2ttV3VjZHRfRWhaa18xcUIyNTF0WGEzUnhBMzE0ZjY1bkRHeGxIZHdCWjJwUlRlNThFdE1tTkRsSnJ1NHVRTWpNcmdxRG",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQR1N0RWNadnRsV3N2QnkxeXhKODVib0ZyZjVvYXhqb09KN2ttV3VjZHRfRWhaa18xcUIyNTF0WGEzUnhBMzE0ZjY1bkRHeGxIZHdCWjJwUlRlNThFdE1tTkRsSnJ1NHVRTWpNcmdxRGFrTUFXWVVscUM4QmVuem56RlBiQkF4OHFaenRUNDhGcjZtbkNCeFV4WkdOcGNuYk1zUkVteUQ4M3V6ZURuN21Ybk93TjZSekU1WUxOVTFBbGdDV09IcF9XZGRyQ2tqeU1QeVJiX1YtVXpsRG16UWJPNU5lNFlYbDZKMXhkeVoyZnJEcE53azM5b25aMU5FSzBHcmU3eDlTbmpvbm5pWFh6aVR6dUxfa1JESFJwd2x3?oc=5",
         "type": "rss"
       }
     ]
@@ -1029,6 +1386,83 @@
       {
         "name": "google_news_food_industry",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGhtZ0VkWjBqeml4SmZ5UjFKQ0U4dGgwenBEX2lDbEE2NkotNWh0ZVJSU2pUTENydkFady1IcDhBNkxPR1Z6VGZTMjgzNkVnTU5xbjdnQWJzOGJvYWlIeUNqVmpSM1ZIQ2h1QXRWSi1OSUhjQW1lbmw2b2h2emdMTGQ4a2lXbElyakFJTk9nT0Y4N3NaOGxPcTFPMi1Yb25JblE2S0hOZkVVcVU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "walmart-2026-12-23-031",
+    "date": "2026-12-23",
+    "companies": [
+      "walmart"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Walmart closes $85.6M land deal, its largest of three Buckeye purchases this year - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmVHalVUV2lfS3piWXFXZFBvZ20zTnNINURjRk5BT3NSczJvX0NyT3R2NWgxR296WmdYOXBZaFF1T3o3ZnU1aEtrcEI2ZzN2cXVfR21JUXBoTFpzUDF1dWpyZUQ3dnJTWmFTT3pIX2",
+    "sources": [
+      {
+        "name": "walmart",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmVHalVUV2lfS3piWXFXZFBvZ20zTnNINURjRk5BT3NSczJvX0NyT3R2NWgxR296WmdYOXBZaFF1T3o3ZnU1aEtrcEI2ZzN2cXVfR21JUXBoTFpzUDF1dWpyZUQ3dnJTWmFTT3pIX2dHcU4tNWdTbVNYaWI1a3ZDeDRaaktneTNMR0JENENsNVdXQU5IeTEyZzczUVVrTjJO?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-23-032",
+    "date": "2026-12-23",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bought something at Costco recently? This 30-day rule could put money back in your pocket - ConsumerAffairs",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjRYd1AxQ2I5NHNfWG4yNnRoMFhOMXN3UkpRdlJnMHUycmZaTlM3SEFVZ2pNdlF5MlMzS0pJc2s5cW1Xa2tFeFp0dnR3aC1iQVZpakp3UlhYRXZPeWVvdXJEYmRqSEFhVWN5dGU3SX",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjRYd1AxQ2I5NHNfWG4yNnRoMFhOMXN3UkpRdlJnMHUycmZaTlM3SEFVZ2pNdlF5MlMzS0pJc2s5cW1Xa2tFeFp0dnR3aC1iQVZpakp3UlhYRXZPeWVvdXJEYmRqSEFhVWN5dGU3SXZQLXRDc0xKeHBPaXBOY202a2t2emlpbUg2aUlBakxIRHFfWTZxN0Rwck1pTHhxQmtKczBadVpHeHNuNzFYNlNZekhEa3NzTmtxblNicGVzRWw0dlhWbGdGREF2UmlFQlRKSVYw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "costco-2026-12-23-033",
+    "date": "2026-12-23",
+    "companies": [
+      "costco"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Deutsche Bank Adjusts Price Target on Costco Wholesale to $1,155 From $1,082 - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEVTaHFrdFNfZUo2eGJWV0cxOWt2dTluU3J5VTE1emVYWk9jRXBROHZ1OWR1RzBicWpRQWdxelhkZEh5WEh6ZzNfUm5lVm9GbmN6OWtWMDE0bDI0SXUzc0ljTlplYWlZZWZxLUVlTE",
+    "sources": [
+      {
+        "name": "costco",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEVTaHFrdFNfZUo2eGJWV0cxOWt2dTluU3J5VTE1emVYWk9jRXBROHZ1OWR1RzBicWpRQWdxelhkZEh5WEh6ZzNfUm5lVm9GbmN6OWtWMDE0bDI0SXUzc0ljTlplYWlZZWZxLUVlTEJkcXJWRXF6bzZ6NGNCc3RWNUNGX2ZPMXhaTkZBZkZ5UUVsS3JtQmhTOFNkcXR0aXJUWkQ2TW8tMmV1RjJWM0tiTzU4eEtxZmUzN2hlemV2bkRJUzg0X0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-23-034",
+    "date": "2026-12-23",
+    "companies": [],
+    "topics": [
+      "raw_material_cost",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Food industry body seeks regulatory clarity on 'no palm oil' claims - The Hindu",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNeFhMX1NRZmhzSjg2SXI2OFM4LVBfaXRYMk1HZVAtcThBMXhJY29uaEU0MDk5YkFZMllTS2RsdktQYzBfQ3FuSUg4aXZXQVAtQTEtSHdkaGpTNG5odDFiVWNJVjdGQzl2VENFZ0VHMT",
+    "sources": [
+      {
+        "name": "google_news_food_industry",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeFhMX1NRZmhzSjg2SXI2OFM4LVBfaXRYMk1HZVAtcThBMXhJY29uaEU0MDk5YkFZMllTS2RsdktQYzBfQ3FuSUg4aXZXQVAtQTEtSHdkaGpTNG5odDFiVWNJVjdGQzl2VENFZ0VHMTVrOThhNmYzdnAtZi1URFEwNHR6eC1Pekp0VXVmNEFRTkllR1FjU3JoUHgwblJBRU5Eem5BTEpKUV90dlR1b2dOVEdBeWJnQ282dDNOSTdXVi1sTkhQ0gHLAUFVX3lxTE1URlNDaGhkbUtJSG1BWThmbEhLcFZHajJFSndwNWl3Q1JVbDJBbkdkbFVpZmxtcHBiRGw1eWpiSGtwQm5LNURiNTdRQVRKNnpQMmNsaDM4S3RXdVhEc2RaNzlvSlJUVU9ZY0lJb0xSV2dqVXZ1dG5uQ0NqNXNrdWR4R1FqZnJaQ05WTE03RXYtbGFCcmJ0b0x6cWM3U05wLW95RVBZeXhvcktBamZ4MkpFaHZiUDZ3dmdmTWJRN3RJR0RtdWhMRFpVLVdr?oc=5",
         "type": "rss"
       }
     ]
