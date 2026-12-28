@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-28",
+  "total_events": 25,
+  "by_company": {
+    "tyson": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "walmart": {
+      "count": 3,
+      "sentiment_avg": 0.33
+    },
+    "costco": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 22,
+      "sentiment_avg": 0.09
+    },
+    "food_safety": {
+      "count": 4,
+      "sentiment_avg": 0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
