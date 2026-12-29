@@ -1,0 +1,16 @@
+{
+  "total_raw": 269,
+  "dup_title": 115,
+  "no_date": 0,
+  "too_old": 95,
+  "gate1_fail": 7,
+  "gate2_fail": 24,
+  "passed": 28,
+  "gate2_samples": [
+    "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+    "TTET Union Corporation Market Cap – TWSE:1232 - TradingView",
+    "John Tyson, Wayne Callahan to join Arkansas State Golf Association Hall of Fame in 2027 - The Arkans",
+    "Uni-President Enterprises Corp. Market Cap – TWSE:1216 - TradingView",
+    "Walmart’s holiday return policy has a costly catch - TheStreet"
+  ]
+}
