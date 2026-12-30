@@ -1,0 +1,16 @@
+{
+  "total_raw": 268,
+  "dup_title": 108,
+  "no_date": 0,
+  "too_old": 98,
+  "gate1_fail": 7,
+  "gate2_fail": 21,
+  "passed": 34,
+  "gate2_samples": [
+    "Archer-Daniels-Midland Company (GEM) Statistics – EURONEXT:1ADM - TradingView",
+    "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+    "What Could ADM's (ADM) Eighth Year Of Ethanol Litigation Mean? - Simply Wall St",
+    "Archer-Daniels-Midland Company (ADM.F) Seasonal returns chart - Yahoo Finance UK",
+    "TTET Union Corporation Market Cap – TWSE:1232 - TradingView"
+  ]
+}

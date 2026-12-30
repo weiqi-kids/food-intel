@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:40:52.911549Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "tyson-2026-12-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Allied Beef, Tyson Finalize Amarillo Cattle Supply Deal - American Ag Network",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1dHa2FuR2VOYTBzWV9NNkxKMWNkcGQxMkFGU1RndUMwdEhZV21LT0cyTi1BZzJ3OXZ5QTZIT0lhV2N4NS0xSHJZRkVzVkYwcW9OTkhpcng1QWNKUUgxQ0hPbnYtSVlWRUswSm9rSVRIYlVsRVoxYlcxNFhiNk9VdFB2bkRjaVlyRFFZb1R0RkxPWVlRVGtQcjh4YTBTdXlpdXc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "wei_chuan-2026-12-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Taiwan's Wei Chuan Foods shareholders approve Songjiang headquarters urban renewal project, estimated allocated rights value NT$3.863 billion - BigGo Finance",
+      "companies": [
+        "wei_chuan"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5LWgzU1p4MHVsTDJxY19FMmRMSjY4eXRrczdjUUpHbC1Fc2g4OVdJY2Rfb0pIRHcxUTZ2YVR4SzJSTDNRcERJMzhoOEw1Y3F1azJrYi0wUGl5VVpIX0FHa0wwWkJaLWM3dGk3MkdrQV9FWmJWMFE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "walmart-2026-12-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Popular frozen pizza sold at Walmart, Kroger-owned stores recalled over safety concerns - TheStreet",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "food_safety",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHlHTUZYOVotNHpGLVZQdHF0ZWF1WV90UGVfV2NzM1UwX2lVUURXSjJfTnRib0k1TmdmbGh5R2lKUDF3VF92VjhaM09Tc3R1c2ZLUGhBcFZfY0hfV1BUUWktMGxsTGMzMU1KaWtnTXVBby1MbE5IbGdyQ1RpdVFCSS1sdDBMZ25PTW9IU0FCYmN3cDJGeTUtZFlSYkRVU0sxTzVJdDNQa0I0eFh5QmpJaUtNSzB0NGpGaUxJ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "walmart-2026-12-30-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "New Year’s Day 2027 store hours: When do Walmart, Target, Home Depot, Whole Foods and more stores open? - Yahoo",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXJWMTVmRlhSRWhpRmJXMU5kblZOcDhfcEZfdk04U2l1Q1hFQVU4SkR6a05oMzYxbGFLNzBCMUVVWXJMRUoxSTNzVU9VQTJGOTJUYmhqUXZabnZuWEUtZ3BpUFlWXzRiZGFsSUNucEhESnpYUndtU2RxZkZTbWIyRlhEekVybTdqbXdlOVNtdDZrbGhDa0hGV0Y1VEx0dmdXOXBCb182Y1puOVFqelN3OHdaX0ZKV09PYmF6VjZaR0J4N3F5UUZ4QWtrcDFPWWN6WDkzMU42VzA5dkNVRk1zc0Q0OW1fVS1wNWZz?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "walmart-2026-12-30-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Live shopping, drone deliveries, supply chain automation pushes see Walmart named among RTIH's Retailers of the Year series - Retail Technology Innovation Hub",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLTJqMGNpQjdYODZkOEhsSkFHZ1doa2NHQkRxQnd6dXF6dWhGbU50ZS1lOU85T1U2V1ZrSU9vekk0TjdsSmJfcTBzbHpVaUlZUUpYWU1ScjNCSWFNTGJKcUpWWjdQN3JIRUxjQzMySEtjSTgyU09mU1h4T2N1cDdWaVk1T0RlSnA0NFBjMFNoaEVHNDF5ZGFNRmFDSkl3cExmVVZrLVJlR1l2TDhtWmk4bHJVYWVqeWhsaHpnQ2RtWjBOamk4dmlRR1FGeDNqcnByR1B1bkMzMVJDOUJycnV6alJaME8yeXd1aG9vQXdrb0NJNEtWMlRHUndtbFMzMUNaZWc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "food_inflation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "raw_material_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 17,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "walmart",
+        "count": 3
+      },
+      {
+        "id": "costco",
+        "count": 2
+      },
+      {
+        "id": "tyson",
+        "count": 1
+      },
+      {
+        "id": "wei_chuan",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "food_safety",
+        "count": 4
+      },
+      {
+        "id": "food_inflation",
+        "count": 1
+      },
+      {
+        "id": "raw_material_cost",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 268,
+    "dup_title": 108,
+    "too_old": 98,
+    "gate1_blocked": 7,
+    "gate2_blocked": 21,
+    "passed": 34,
+    "pass_rate": "21.2%",
+    "gate2_block_rate": "13.1%",
+    "gate2_samples": [
+      "Archer-Daniels-Midland Company (GEM) Statistics – EURONEXT:1ADM - TradingView",
+      "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+      "What Could ADM's (ADM) Eighth Year Of Ethanol Litigation Mean? - Simply Wall St",
+      "Archer-Daniels-Midland Company (ADM.F) Seasonal returns chart - Yahoo Finance UK",
+      "TTET Union Corporation Market Cap – TWSE:1232 - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為沃爾瑪、好市多、泰森食品相關動態：「Allied Beef, Tyson Finalize Amarillo Cattle Supply Deal -...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Allied Beef, Tyson Finalize Amarillo Cattle Supply Deal - American Ag Network",
+        "level": "green"
+      },
+      {
+        "text": "Taiwan's Wei Chuan Foods shareholders approve Songjiang headquarters urban re...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "原物料成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
