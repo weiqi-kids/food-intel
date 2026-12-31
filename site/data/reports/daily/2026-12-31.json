@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:54:03.150271Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "walmart-2026-12-31-013",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Coca-Cola launches exclusive new beverage line at Walmart - TheStreet",
+      "companies": [
+        "walmart",
+        "coca_cola"
+      ],
+      "related": {
+        "customers": [
+          "walmart"
+        ],
+        "suppliers": [
+          "coca_cola"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMm9fUi11Q0hTdW1WWGpKVkJXLU5lSmdPdXh6cXRiSEJMZDBrMGZOcW15WFFYSU1fSnhHS3B5U1huS3VmNDc0QV81eG5ZU3JlR0RGbFl5UDBuSnllcFdkTlBrU2FUd3pMTi11ZDhjVFV0Y2R5bnUzNTlBbWx0SDhzYXBSUjloVjkzUzd5bUVVM1RqNFZG?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "tyson-2026-12-31-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "What to Expect From Tyson Foods’ Q1 2027 Earnings Report - Barchart.com",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWC10cmV1ZFNRRnlDcEt0clF0NmNYWEJwamQ0V0s0ZE5EVDNqWXl4U3pFZkFlZkxoYm5ndFFJRlRfRzdlanNjSHJwRlBCSmJwQ2dfankxYmFZWHlLTFFLRV9RWFBBRDVjNlYwcGJMNVA2M0g5WGQxTVBWOXRVWU5KLXFMNktBU2ZwTmlaYnRLV1piSlhacWQyMXZoaDctUTF6?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "costco-2026-12-31-014",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Are Stores Open on New Year’s Day 2027? Hours for Walmart, Target, Costco, Banks, and USPS - Clarin.com",
+      "companies": [
+        "costco",
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMUhHWE5qYWhKdGJmRndBazlfc0FXQlI2RUxzUmVzU2RkMjVXUnRiSEdnZlo3UmRZYkUtaFlLNTNkRm01ckh4d3IwdHo4cG9oS3RveTBacWw5SjJxYUc4T1JYeWVOLUpVOUNhQzNObnhVWVNDNXZsM0M0S2p5NVBHUDZ2WjJET0pMSDRPQmtjb2JaWV9wUGhQc1R1cGZfLUp0T2dpamNTeG03UjNHUGkyNU1lX1dHekEtOUg5NjRXWmV4Ym1BQXhGVEZDMThIQdIB0wFBVV95cUxQcVNZRDFEV0tLYW1LallDSEJjZTZZaWkzREdOOEEyUnZZbnY2aWc5bzc2QTVWWXBBOXVoZFd0TFB5OXU0RjVzeURRZi1KSl9lRTd1d29TMGg3RDRad3JZUUR3WXluM2M1bDdHS21ZV1AzQU5jdEg0bU5ZM1hLeG9mR2MzaUtVTGF4WV9kQUtYeDU3V3h5cjRrXzdobGk1X0kyNVY1bHVpb1dRb3phdTY4LUVjRjNRSnZ4VGN5YTlha0dQTDlqbGlDSE53RFBkeHE4U05j?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "costco-2026-12-31-017",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Are Banks and Stores Open on New Year's Day 2027? Walmart, Publix, Costco and New Year's Eve Hours to Know Now - International Business Times Australia",
+      "companies": [
+        "costco",
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcTFMUTJhdGh4N2tjTU5kd1lFMm4taW13Z0JYbVR6NWR6M0hZWktRODhldkhfUExoLVBpRlpaTWRDVENwWElkMVpMWDhpam1KV2hxbXFlTl9oYU1CbzAyeGcxVGtCMmJSRnc2c1hCd29XdmdyNmRCTDVVWjZsVlRZSzVianBQZw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-31-015",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "BBW Shareholder Alert: Build-A-Bear Workshop, Inc. Securities Class Action Lawsuit - Investors With Losses May Contact SueWallSt - Morningstar",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQRWF0cExKcDZvMEtES1hsdXBOeC1IY25XMXFOamxiMHBuZnFPb1JwV0piR0Iya0pHVExSNm9zd3BnSXpqTEQzaWhDUGpMQlBLaWlMRTBZdjhsYmdoNXlGaUpxUnRFS1J5RmdDX0lRTE5nanJIeUtSRFNSVXlJbWNKVVluNzlDNHpaQkZUYmc2ZG9IWGdmXzI1dlhWWl9DeTVacmpjNnIwbnpjV2VqOW9DaXBsNDcwTzE3NzBNVlBDbUR0aEhXMDc2Rk5XTTRUMXkxZWpSeURHSjhpZXpGa19TdHp2UXQ2NGJnXzg3bElzQnNhS2w5YzlpQ19naVdDOXUtYWJJZnZXdDMzaXE2NlB2OHpR?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 27,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "costco",
+      "to": "walmart",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 31,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 29,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "walmart",
+        "count": 8
+      },
+      {
+        "id": "costco",
+        "count": 4
+      },
+      {
+        "id": "tyson",
+        "count": 3
+      },
+      {
+        "id": "adm",
+        "count": 2
+      },
+      {
+        "id": "bunge",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 27
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      },
+      {
+        "id": "food_safety",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 271,
+    "dup_title": 101,
+    "too_old": 94,
+    "gate1_blocked": 7,
+    "gate2_blocked": 22,
+    "passed": 47,
+    "pass_rate": "27.6%",
+    "gate2_block_rate": "12.9%",
+    "gate2_samples": [
+      "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+      "Archer Daniels Midland (NYSE:ADM) Now Covered by Freedom Broker - MarketBeat",
+      "Archer-Daniels-Midland Company (GEM) Financial Statements – EURONEXT:1ADM - TradingView",
+      "Archer-Daniels-Midland Company (GEM) Statistics – EURONEXT:1ADM - TradingView",
+      "Archer-Daniels-Midland Company (ADM.F) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 31 則事件，焦點為沃爾瑪、好市多、泰森食品相關動態：「Coca-Cola launches exclusive new beverage line at Walmart...」。主要關注主題為產業通用、法說會、食品安全，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Coca-Cola launches exclusive new beverage line at Walmart - TheStreet（產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "What to Expect From Tyson Foods’ Q1 2027 Earnings Report - Barchart.com（法說會、產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 271,
+  "dup_title": 101,
+  "no_date": 0,
+  "too_old": 94,
+  "gate1_fail": 7,
+  "gate2_fail": 22,
+  "passed": 47,
+  "gate2_samples": [
+    "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+    "Archer Daniels Midland (NYSE:ADM) Now Covered by Freedom Broker - MarketBeat",
+    "Archer-Daniels-Midland Company (GEM) Financial Statements – EURONEXT:1ADM - TradingView",
+    "Archer-Daniels-Midland Company (GEM) Statistics – EURONEXT:1ADM - TradingView",
+    "Archer-Daniels-Midland Company (ADM.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
