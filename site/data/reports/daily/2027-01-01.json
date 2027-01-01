@@ -1,0 +1,204 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:14:46.478480Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "This Dividend King Has Raised Its Payout for 54 Straight Years and Its Stock Just Got Cheaper - 24/7 Wall St.",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObHpvTEJpRDRjamt4RC1adURic0JDMUpvU1N1UHV1dzZ3ZUlvQXNOd09zcnlJWHcxb0dOeDE3V042aUJYUElpMlN6Zi1kMGJSNkVyWjAxQkNHZzB4T0MzR1A5Zzc3a0RZMjZBOXVsRnlodVFKRWZDWTI4b1N0NDJSZXhBd1o0VFZldFdHOEM2bnFBTmhUN2JvTzZwSWhycm5rUXhEVF80cVhVMUFZQUtqNmNXUkYyUWpQcXY1dmVKM2ZldG9vQzhWblI0eDFVcDQwWUJoYmFSaDZta3ZnLU1pdDF3djRCazZwV2EwN3NjNUEzekd4ZlI1eXpwX1BaUnBFTGc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "bunge-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bunge Global Rises After New Buy Rating Highlights Valuation Upside - Quiver Quantitative",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUFIcnhPaldNNWpadTE1MUdJbXdpakdDTzNBVm9JME5jRTVBNG5tR0dvaGpaSFYzRmNPZHB1bTlVWHRRbW1teDdrUmlsTzhDZlhpTm5YYTNYdHpXS3FDY0hldHRPaEZiLXcwbG1qRWtBbnhBZ0N1TnhLdm9rQUVmSDRmY1N0UzhoME1SYkdCWjhHa2RsYS1kQ2p5MGRpNjdoTXc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "tyson-2027-01-01-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Fire damages Tyson Foods truck garage Thursday night - Shore Daily News",
+      "companies": [
+        "tyson"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXNFZGE5WGJSYURXYVNxbkVibDlONHF4cjQ4N2dsTnJMSVhKYmtPRTM3d1VNQVRNNTliQmE0UWF1eE12NHNsVVhqejRXTUNQX0F0emR2QU81SDJoRU55U3VSSUdlZ1BHdlQyTFp6WFJyN2JUblZMODBDVkNXZzRQSGNTVkwtNmpxRTE5UVJ1NHlZQjdYZDU4N1Bhcw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2027-01-01-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "New Year's Day 2027: What's open and closed among major retailers, grocery stores and restaurants - Fox Business",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYS1hSGU2ajJFUUlJSW52aDVKbHEwZXhGM0doZDA3dWFNUGxETEtBM3FOQmZIckxldGJRcExUQ014NnU3RmtKQXh5N21FeWYtbDNaLTJFWGNVTlRrVmQ0YkhJdWx4OWgwVElBQkstMDNQa0h6ZGE3NE5pdkdMZzEyZUZ2LTN2QVM2S1IzMzkwNGhRLXdjSGV5b0p3UFF6QXJYSWNFLWcwT1BVMUZhRXNYMXdNXzFnbmtl0gG-AUFVX3lxTE1MbGtCYW5kY0pkSEJFcEhZSGd0R082UTBlbVdZeklrNE1wN3N5SVptZW1pM0tZTVVBRlVXV3Jpa3JpdHpqQjBwdTVGQ1V4YTJKYVFDUTVMN0xuYWZ2V2swV2MwZHJNLXhQVi1MLXpqSnhEWjB3b1VHSl9lUUtlb01Sbno2eXhNMXVHWjFJVjRaMDRZbnhVeFFXejVQUW9MOWM1WWVoa0UzV0VaQWxRMmdlM05yQXdaUG9TelB2Y1E?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "walmart-2027-01-01-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Man struggles to scan tomatoes at a Walmart self checkout, then says missed dog food got him a retail fraud charge: ‘It was a simple mistake’ - Yahoo",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1pDblRQQXhXNFlRWmEzUmRmUW9XQ1VnVEN0NDgwdDNibGJHRzJmaUhCVlJsSGFPbGtBTVltVEVsdVBhTElXaVRPYkQ0ajlsWUxRZmtUeHJXZXVGeGFLeTcyM1BCRGRRaXBYbHl4QVZHdFQ0VHpyRUQwZDJDelctdXhjSzlYaVVkZ1lsdGN1aF9VdjQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "food_safety": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 11,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 5
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      },
+      {
+        "id": "tyson",
+        "count": 1
+      },
+      {
+        "id": "walmart",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 10
+      },
+      {
+        "id": "food_safety",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 270,
+    "dup_title": 109,
+    "too_old": 93,
+    "gate1_blocked": 8,
+    "gate2_blocked": 21,
+    "passed": 39,
+    "pass_rate": "24.2%",
+    "gate2_block_rate": "13.0%",
+    "gate2_samples": [
+      "Freedom Broker Starts Archer Daniels Midland (ADM) at Hold - StreetInsider",
+      "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+      "Archer-Daniels-Midland Company (GEM) Financial Statements – EURONEXT:1ADM - TradingView",
+      "Archer-Daniels-Midland Company (GEM) Statistics – EURONEXT:1ADM - TradingView",
+      "Archer-Daniels-Midland Company (ADM.F) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為好市多、Bunge、泰森食品相關動態：「This Dividend King Has Raised Its Payout for 54 Straight ...」。主要關注主題為產業通用、食品安全，市場情緒中性。",
+    "signals": [
+      {
+        "text": "This Dividend King Has Raised Its Payout for 54 Straight Years and Its Stock ...（產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Bunge Global Rises After New Buy Rating Highlights Valuation Upside - Quiver ...（產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 270,
+  "dup_title": 109,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 8,
+  "gate2_fail": 21,
+  "passed": 39,
+  "gate2_samples": [
+    "Freedom Broker Starts Archer Daniels Midland (ADM) at Hold - StreetInsider",
+    "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+    "Archer-Daniels-Midland Company (GEM) Financial Statements – EURONEXT:1ADM - TradingView",
+    "Archer-Daniels-Midland Company (GEM) Statistics – EURONEXT:1ADM - TradingView",
+    "Archer-Daniels-Midland Company (ADM.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
