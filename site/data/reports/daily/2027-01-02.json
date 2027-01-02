@@ -1,0 +1,203 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:58:19.787582Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "adm-2027-01-02-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "How Investors May Respond To ADM Stock Ahead Of Strong Earnings Expectations - Simply Wall St",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbWpBOS1sVnFvMlJsdzE5ZW1SR1NLV2JIZDQ1bHMxVkx0TGhBMldROFdySkVuYVV4M1ZMQWZXUmYtUTEyWlNJblo0eV9UdXlvb2lXREZ3bzdaVlZtWDB5amVTaERObk9pTTdGaTlrNnpoQnF5Y1NEcHdmSUI5SHZHaElZTmpteHpmVG9yMThHbEV4d1VNQ293N0UyRkNoUVhoOFZtemVxdG9HUkp6M0FkMGdSbU1SRTNVcV9TdWZ4cm9kQUFROVQ4RVVkd3JtNnYwcnhDM2loTWxZN3pXNVloT0RlT20zQdIB6wFBVV95cUxOVUR6cTQyNFN2M2RFZERNVmFRYkdNSWFqeEh0c1JLdUliWFZJaXhzS2M0S1dYaWl2UHhfV2pGZG5yeExyZzF6OWlvQklyeXJ0M0xiQTFUMm4wZW1rSERCUGk3WVplN19DS2o5VmR0ZGxFYm11cVZpMmtVdm96U2t1S1dmbWdQV2U2WEpYZ0tBM1NiTmZ6Ul9ja0Q4b2VVbGxlamVmOHZzblFSbnNMc3lPcGR4THowb0NPVVdxRlF4ZmQtbGdSQUtyaUF6eDVLeDdTTjFDV2F6ZzBIOEhXVVphU2h4WTVXOHpRcXln?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "walmart-2027-01-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Walmart Owes Its Suppliers More Than Everything on Its Shelves Is Worth - 24/7 Wall St.",
+      "companies": [
+        "walmart"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzFtalhJWTJfQVpUZkllT25WMFRpZlZsY1dIVWpEZmpyYnAzdDVleFA2WUc0dnNHZDNZamZQM3FROW1od3MtZHo0cFM3TEpocjBoS3lnXzQzamVhcVJvaTY5VXR0UnBQdzcxbjZKeFpzWG9aZU1TeXhwT1BzeUJobWcxdWp2Y0VKNFdZeFJZMDlIMV9UTmtqYkVXQldhbkQtUHJlRXJTbnhlMzZUZkZBeDdpbVRGZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "costco-2027-01-02-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "10 Snack And Trail Mixes Worth Hunting For At Costco - Chowhound",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94UVRyU3o3MHN1U09DZmpMMU1JVjRmaDhUSWY4bXZYdDZkNWJGM2hSMXhTX1RkLUFjOXVOQ2I3Q0lMUEZEWmlzUkcxWUtoRzVXemRIaXVJa3FKWk5BcFZORDY3amFINkVs?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "costco-2027-01-02-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First. - The Globe and Mail",
+      "companies": [
+        "costco"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQkxwZXlBVER4M0xrX2cyWW0xWEd5a2RCWUZPQlViMl8yZklQaVhibDJqc1p3eGNSLW5lVWR0RFRlMUthSnQ1TFdfWVI4SmZTZDdOS3RoV1RRa3FzdU1ZajZOckRKazVhVVZsNksyRy14LTQ4ejlSYlRIRzNxaDFQVGt1YmM5Z3czS05uWlhyNWdWREJWZlZMUjBzclpEUU9FNUhIYTBTWGthdUZwMm1JRjJ2NjU3c2NHODJzMjdQZ2Z5ZXZ4d1BkdTA0d0hzT0dNUlRzYWhzTm9RZEJyd2Q3R3lCcFp3Y1NURjNFc1J2VkFBc1NNOWU5d0c5VEdKd0tselB5VmJ2aEE0SHJvSno0blNsRQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2027-01-02-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Car slams into food market in Camden, New Jersey - CBS News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUzJFYlpLa2VtYS1TRlNyeGZsNmpuMG1wcS1YMkNGb1kwWjZXbHVtRTVoTzlzdjFpVVhfWEdyZnBYdzJPOTVLS2hHOVhlRU1XeE9kMTFjWC1SUGlXVDlvYWNMUzRualRwdzdyb1VmdlI1QkhQclB2MkthcVl3ZUZXamZudkNPajZ0bGxRRGVhUGNySV9pMVE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "costco",
+        "count": 2
+      },
+      {
+        "id": "adm",
+        "count": 1
+      },
+      {
+        "id": "walmart",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 272,
+    "dup_title": 122,
+    "too_old": 91,
+    "gate1_blocked": 9,
+    "gate2_blocked": 24,
+    "passed": 26,
+    "pass_rate": "17.3%",
+    "gate2_block_rate": "16.0%",
+    "gate2_samples": [
+      "Freedom Broker Starts Archer Daniels Midland (ADM) at Hold - StreetInsider",
+      "ADM Ethanol Case Enters 8th Year as Fight Over Key Expert Continues Into 2027 - DTN Progressive Farm",
+      "Archer-Daniels-Midland Company (GEM) Financial Statements – EURONEXT:1ADM - TradingView",
+      "Archer-Daniels-Midland Company (ADM.DE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Cana",
+      "Archer-Daniels-Midland Company (ADM.DE) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為好市多、ADM、沃爾瑪相關動態：「How Investors May Respond To ADM Stock Ahead Of Strong Ea...」。主要關注主題為產業通用、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "How Investors May Respond To ADM Stock Ahead Of Strong Earnings Expectations ...（法說會、產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Walmart Owes Its Suppliers More Than Everything on Its Shelves Is Worth - 24/...",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
